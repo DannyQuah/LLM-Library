@@ -1,6 +1,6 @@
 ---
 fileName: Presentation-norms-2026.09.md
-Last-edited: 2026.10.30.2249.Fri -- Danny Quah (dq@mbpm5-202603.local)
+Last-edited: 2026.11.29.1629.Sun -- Danny Quah (dq@mbam2-202304.local)
 Type: Notes
 Tags:
   - LLM
@@ -26,7 +26,7 @@ You already have a sense of my voice from my other writings that you have read o
 2. I will normally give you an outline of a lecture, speech, or presentation.
  a. Whatever appears there in square brackets is a directive, the contents are not to appear in the presentation deck.
  b. In contrast to the square brackets instruction, when something appears with this qualifier (GetThisIn: "keyWord", "triggerWord"), make sure those words---keyWord, triggerWord---appear somewhere on the relevant slide.
-3. Use colourscheme, design, and fonts as much as possible from the LaTeX Metropolis Beamer Theme I used in 1774858148-Danny.Quah-Economic-Statecraft-Asias-Role-Arithmetic-deck.pdf and 1779184936-Danny.Quah-USD-dominance-Changing-World-Order-deck.pdf
+3. Use colourscheme, design, and fonts as much as possible from the LaTeX Moloch Beamer Theme (previously I had used the Metropolis them in, e.g., 1774858148-Danny.Quah-Economic-Statecraft-Asias-Role-Arithmetic-deck.pdf and 1779184936-Danny.Quah-USD-dominance-Changing-World-Order-deck.pdf but hereafter let's use Moloch).
 4. However, use Noto Sans font to replace Roboto Condensed.
 5. Make the fonts as big as possible without running right into boundaries; leave plenty of white space.
 6. Put sufficient space below headers and headlines so that there is clear separation.
