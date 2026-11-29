@@ -1,6 +1,6 @@
 ---
 fileName: Intellectual-framework-2026.09.md
-Last-edited: 2026.11.09.1829.Mon -- Danny Quah (dq@mbpm5-202603.local)
+Last-edited: 2026.11.29.1333.Sun -- Danny Quah (dq@mbam2-202304.local)
 Type: Notes
 Tags:
   - LLM
@@ -74,7 +74,7 @@ and conceptual vocabulary:
 | Epic-fail equilibria | the counterpart of Prisoner's Dilemma outcomes where, instead of the equilibrium being bad for the players but potentially good for society (the bad guy remains imprisoned), in Epic Fail the outcome is always bad for international society: countries going to war for avoidable reasons is an Epic Fail |
 | flexible topology | subsets of nations that come together and form a group as needed |
 | Fragmentation | Misleading because the term suggests an accidentally-dropped glass bowl. But reality for the international system is that the forces are two-sided; push-pull; supply-demand |
-| G-minus | institutions and behaviour remaining functional when Great Powers are not excluded but, at the same time, are also not required.  Look to G-minus especially when Great Powers are aggressive, obstructionist, distracted, or simply absent, or, alternate phrasing, inward-looking, unreliable, or unwilling to lead. |
+| G-minus | institutions, norms, and behaviours remaining functional when Great Powers are not required but, at the same time, are also not excluded.  Look to G-minus especially when Great Powers are aggressive, obstructionist, distracted, or simply absent, or, alternate phrasing, inward-looking, unreliable, or unwilling to lead. |
 | hyper-multipolarity | the extreme version of multipolarity where it's not just three or four or five poles of power, but everyone is a pole of power---the distribution is flat. Contrast, Buzan's own (2023) version which he and Acharya call deep pluralism, plus his 2023 catalogue of counterparts: plurilateralism (Cerny 1993), postmodern international system (Buzan and Little 2000), heteropolarity (Der Derian 2003), no one’s world (Kupchan 2012), multinodal (Womack 2014), multiplex (Acharya 2014), decentred globalism (Buzan 2011), polymorphic globalism (Katzenstein 2012), multi-order world (Flockhart 2016). |
 | incentive compatibility |  when the desired behaviour is also each player's best response |
 | inadvertent cooperation | the cooperative behaviour/outcome that a mechanism can induce |
