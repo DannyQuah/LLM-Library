@@ -1,6 +1,6 @@
 ---
 fileName: Presentation-norms-2026.09.md
-Last-edited: 2026.11.30.0916.Mon -- Danny Quah (dq@mbam2-202304.local)
+Last-edited: 2026.12.06.1639.Sun -- Danny Quah (dq@mbam2-202304.local)
 Type: Notes
 Tags:
   - LLM
@@ -31,7 +31,10 @@ You already have a sense of my voice from my other writings that you have read o
  a. it will typically be only a latex code input segment for you to modify or model after; it will not be the entire input.  Therefore, do not rewrite what I give you to be standalone latex code --- this will break how other parts of my system call this code segment.  
  b. Use the latex coding style that is already in the code.
  c. Do not remove comments I have put in the code; I need those for readability and for subsequent reuse, revision, and refactoring.
-4. For MS Powerpoint or LibreOffice Impress presentation decks:
+4. To emphasise phrases or words, I prefer slant over italics.  Therefore, when a choice is possible, use \textsl rather than \textit, \slshape over \itshape, and so on.
+5. I prefer not to use \vfill before the closing statement on a frame. This leaves too much whitespace in the middle of the frame and presses the closing statement too close to the bottom edge.  Use instead \bigskip or measured \vspace*; it's OK to have more white space after the last closing statement.
+6. I prefer opening and closing statements in a frame not to be centred but left-justified.  When possible they can be in the same typeface size as most of the text in the frame, and I prefer they are not made bold.  If the need for emphasis is strong, use \textsl.
+5. For MS Powerpoint or LibreOffice Impress presentation decks:
  a. Use the Moloch Beamer colourscheme, design, and fonts as much as possible from the LaTeX Moloch Beamer Theme (previously I had used the Metropolis them in, e.g., 1774858148-Danny.Quah-Economic-Statecraft-Asias-Role-Arithmetic-deck.pdf but hereafter let's use Moloch).
  b. However, use Noto Sans font to replace Roboto Condensed.
  c. Make the fonts as large as possible without running right into boundaries; leave plenty of white space.
