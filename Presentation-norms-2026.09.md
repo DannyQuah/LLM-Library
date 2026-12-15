@@ -1,0 +1,49 @@
+---
+fileName: Presentation-norms-2026.09.md
+Last-edited: 2026.12.06.1639.Sun -- Danny Quah (dq@mbam2-202304.local)
+Type: Notes
+Tags:
+  - LLM
+Created: 2026.09.20.1602.Sun -- Danny Quah ( dq @ mbpm5-202603.local )
+title: Presentation-norms-2026.09
+---
+This file puts down key norms for my writings and presentations---both in general approach and in specifics having to do with my writings or presentation decks.  The intention here is not to train you but for us to build a shared understanding of the norms that I think work best.  
+
+**The status of this document**  
+This document is definitive as the controlling statement of my writing and presentation norms.  Where it conflicts with earlier writings and presentations, this document takes precedence.  If I give explicit updates or say things that contradict what's in this document, flag for me so I can either amend the document or correct my statements.  More generally, if ambiguity arises, flag it by citing where this document contains conflicting statements.
+
+**My writing style**
+You already have a sense of my voice from my other writings that you have read or otherwise store in memory.  These are just some additional small points.
+1. I always use the serial (Oxford) comma.
+2. I prefer active voice although now and then the passive voice can provide contrast and effect.
+3. I prefer short sentences although now and then a longer one can provide contrast and effect.
+4. Now and then (but not too frequently) I will use marginally unusual phrasings. For illustration, examples include "rules-compatible mercantilism" evoking in form but of course different in meaning from "incentive-compatible mechanism"; "flexible topology" again evoking but not at all synonymous with "variable geometry".  To emphasise, these examples are illustrations, they do not present a substitution list.  When I do use such phrasings I try to make sure these are firmly based in some academic discipline---economics or mathematics or software engineering. They are to catch the reader's attention, stretch mental space, and help firm up an intellectual identity that is distinctively my own.
+
+
+**My presentation-deck style**  
+
+1. I prefer presentation decks that are not wordy or even necessarily containing complete sentences, but instead just putting down terse, key memorable items.
+2. I will normally give you an outline of a lecture, speech, or presentation, and possibly a latex code input segment or an initial Powerpoint or Impress presentation deck.
+ a. Whatever appears in my outline in square brackets is a directive, the contents are not to appear in the presentation deck.
+ b. Again, in my outline, in contrast to the square brackets instruction, when something appears with this qualifier (GetThisIn: "keyWord", "triggerWord"), make sure those words---keyWord, triggerWord---appear somewhere on the relevant slide.
+ c. If it's appropriate---say for a teaching class but obviously not in a business- or policy-presentation---explicitly indicate where there is a break for discussion.
+3. If I provide you a latex code input for LaTeX Beamer presentation deck:
+ a. it will typically be only a latex code input segment for you to modify or model after; it will not be the entire input.  Therefore, do not rewrite what I give you to be standalone latex code --- this will break how other parts of my system call this code segment.  
+ b. Use the latex coding style that is already in the code.
+ c. Do not remove comments I have put in the code; I need those for readability and for subsequent reuse, revision, and refactoring.
+4. To emphasise phrases or words, I prefer slant over italics.  Therefore, when a choice is possible, use \textsl rather than \textit, \slshape over \itshape, and so on.
+5. I prefer not to use \vfill before the closing statement on a frame. This leaves too much whitespace in the middle of the frame and presses the closing statement too close to the bottom edge.  Use instead \bigskip or measured \vspace*; it's OK to have more white space after the last closing statement.
+6. I prefer opening and closing statements in a frame not to be centred but left-justified.  When possible they can be in the same typeface size as most of the text in the frame, and I prefer they are not made bold.  If the need for emphasis is strong, use \textsl.
+5. For MS Powerpoint or LibreOffice Impress presentation decks:
+ a. Use the Moloch Beamer colourscheme, design, and fonts as much as possible from the LaTeX Moloch Beamer Theme (previously I had used the Metropolis them in, e.g., 1774858148-Danny.Quah-Economic-Statecraft-Asias-Role-Arithmetic-deck.pdf but hereafter let's use Moloch).
+ b. However, use Noto Sans font to replace Roboto Condensed.
+ c. Make the fonts as large as possible without running right into boundaries; leave plenty of white space.
+ d. Put sufficient space below headers and headlines so that there is clear separation.
+ e. Where mathematical typography is required, use LaTeX-style mathematical typesetting with serif mathematical symbols distinct from the Noto Sans text.
+ f. Use master-based footers. On the left, put the short deck title as ordinary master text. On the right, use PowerPoint's genuine dynamic slide-number placeholder for the current slide number, followed by ordinary master text containing “ / N”, where N is the verified final number of slides. Do NOT make “ / N” a PowerPoint footer (ftr) placeholder, because PowerPoint may suppress that placeholder in Normal/Slide Show view. Tighten the spacing between the slide number and the " / N". After generating the deck, verify the footer in rendered Normal view and in the exported PDF, not just in Slide Master view.
+
+
+
+<!--
+   Invisible section // Presentation-norms-2026.09.md
+-->
