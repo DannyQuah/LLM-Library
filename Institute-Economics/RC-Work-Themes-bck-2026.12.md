@@ -1,6 +1,6 @@
 ---
 fileName: RC-Work-Themes-bck-2026.12.md
-Last-edited: 2026.12.15.1541.Tue -- Danny Quah (dq@msm3u-202603.local)
+Last-edited: 2026.12.15.1707.Tue -- Danny Quah (dq@msm3u-202603.local)
 Type: Log
 Tags:
   - worldOrder
@@ -20,28 +20,6 @@ Tags:
 Created: 2026.12.15.1151.Tue -- Danny Quah ( dq @ msm3u-202603.local )
 title: RC-Work-Themes-bck-2026.12
 ---
-LLM Prompt // I am the Director of the Asia Competitiveness Institute ACI, and you are helping me as Co-Director (you have had, after your PhD, about a dozen years research experience in an economics thinktank such as the Peterson Institute of International Economics).  
-
-ACI has an intellectual history that goes back to Michael Porter's work on competitiveness.  I want the research centre to become the contemporary modern go-to economics thinktank of Asia.  I appreciate our foothold in the world of (Porter) competitiveness analysis.  We won't give that up but it is not central to our trajectory going forwards.  
-
-(To that end the folder these materials are in is not labelled `ACI` but instead `Institute-Economics/`).
-
-I want to reorganise ACI's work themes, considered in `Work-Themes-2026.10.md` into four distinct work themes.  For now I see them as
-
-1. Technological Transformation:  AI and the Digital Economy
-2. Trade and New Forms of International Exchange
-3. Climate Change and the Green Economy
-4. Economic Security, Geoeconomics
-
-but I am willing to be convinced that an alternative arrangement might work better.  I want deliverables to be high-quality journal articles or books; a project should not start out with the idea of ending at a webinar or working paper.  
-
-I want the research centre to shift in the direction of addressing clear relevant questions --- either policy-relevant or bluesky research --- than in churning out working papers.
-
-In addition to putting `Work-Themes-2026.10.md` in the folder `Institute-Economics/` I have also placed short writeups and responses from several of the centre's researchers Hang Banh, Parag Dass, Yijia Huang, and Bowen Yan.  Use those latter to flesh out more of the projects listed under each work theme, but checking on coherence and relevance.  Also reflect on the Driving questions under each theme; improve those questions by making them more succinct in statement but encompassing in intent.  It's OK to get up to five or six Driving questions for each theme but no more.  THe list of projects, on the other hand, can grow.  
-
-Return me a more comprehensive RC-Work-Themes
-
-
 
 ____
 
