@@ -1,6 +1,6 @@
 ---
 fileName: RC-Work-Themes-2026.10.md
-Last-edited: 2026.12.15.1540.Tue -- Danny Quah (dq@msm3u-202603.local)
+Last-edited: 2026.12.15.1745.Tue -- Danny Quah (dq@msm3u-202603.local)
 Type: Notes
 Tags:
   - worldOrder
@@ -33,7 +33,7 @@ A clear statement on work themes will help clarify our identity as a research ce
 
 # ACI Work Themes  
 
-The constant permanent work theme is our seven-books' annual delivery of competitive analysis.  This we will continue to do.  It is work that has its own logic and structure---QLID, MS, FBMC, GIS, counterfactual levelling up, and so on.  It is different in character from the other work themes that follow.
+The constant permanent work theme is our seven-books' annual delivery of competitive analysis: six regular ones (although that will change as, among other things, there's no reason to keep Nepal) and a thematic special.  This we will continue to do.  It is work that has its own logic and structure---QLID, MS, FBMC, GIS, counterfactual levelling up, and so on.  It is different in character from the other work themes that follow.
 
 On each of the remaining work themes, we need clear statements:
 1.  The key overarching questions:  What do we intend to find out?  How does knowing the answer relate to challenges of economic performance in the large?

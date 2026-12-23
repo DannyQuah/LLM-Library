@@ -1,6 +1,6 @@
 ---
 fileName: Data-norms-2026.09.md
-Last-edited: 2026.10.18.0748.Sun -- Danny Quah ( dq @ mbpm5-202603.local )
+Last-edited: 2026.12.16.1707.Wed -- Danny Quah (dq@msm3u-202603.local)
 Type: Notes
 Tags:
   - LLM
@@ -13,7 +13,8 @@ This file puts down my norms for data management and analysis.  The intention he
 This document is definitive as the controlling statement of my norms for data management and analysis.  Where it conflicts with earlier statements, this document takes precedence.  If I give explicit updates or say things that contradict what's in this document, flag for me so I can either amend the document or correct my statements.  More generally, if ambiguity arises, flag it by citing where this document contains conflicting statements.
 
 **Output**  
-1. Render diagrams using Mermaid wherever possible so I can copypaste output directly into Obsidian.  Ensure Mermaid code blocks are strictly formatted as raw code syntax so I can copy the text directly.
+1. As far as possible, please communicate using Obsidian-compatible Markdown: ordinary headings, paragraphs, lists, tables, blockquotes, and mathematical notation as appropriate. Unless absolutely necessary, please avoid interactive graphics, cards, sliders, bar charts, and other interface-specific embellishments where ordinary Markdown can communicate the same information.  Use conventional document references where possible so that source attributions remain intelligible outside any one specific LLM interface.
+2. Render diagrams using Mermaid wherever possible so I can copypaste output directly into Obsidian.  Ensure Mermaid code blocks are strictly formatted as raw code syntax so I can copy the text directly.
 2. When revising Markdown scripts or updating to new versions, as far as possible retain (if found) my YAML "Last-edited: ","Created: ", and "Title: " lines; update (if found) the "Last-edited: " and "Title: " values.  However, don't create these lines if not already there.
 3. For output formats (including filenames as necessary) write dates as YYYY.MM.DD preferably.  For internal usage or where it's required for interoperability (e.g., in spreadsheet data sourced elsewhere), or wherever else as necessary, choose ISO format YYYY-MM-DD when available.
 
