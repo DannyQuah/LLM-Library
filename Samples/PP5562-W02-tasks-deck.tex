@@ -1,0 +1,802 @@
+% @(#) PP5562-Week02-tasks-deck.tex
+% Draft: 2026.12.27 -- Week 02, Tasks, substitution, and complementarity
+% Input fragment only. Title, author, date, Moloch theme, fonts, colours,
+% and local commands (including \hl and \smallsource) come from the
+% existing deck driver. Modelled on DQ-World-Order-Hegemon-deck.tex.
+% No QR code or external graphic assets assumed.
+%---------------------------------------------------------------------%
+% TEACHING PLAN (minutes elapsed in the 180-minute class)
+% 0--15     Retrieval of Week 01; independent diagnostic and debrief.
+% 15--65    New mechanism, cost threshold, worked example, ILO evidence.
+% 65--90    New individual problem (16 min); feedback (9 min).
+% 90--100   Break.
+% 100--135  Philippine evidence, measurement, second worked example.
+% 135--165  Guided paired application: individual preparation 10 min,
+%           compare 12 min, instructor debrief 8 min.
+% 165--180  Quiet individual revision and synthesis (10 min),
+%           feedback/self-check (3 min), closure (2 min).
+% All exercises in this session are formative, not graded submissions.
+% Release prompts without solutions before class (or display in class);
+% release this complete instructor deck after class. No additional research.
+% Dollar amounts, task minutes, and output volumes below are hypothetical;
+% the ILO and ILOPH findings are empirical and attributed on their frames.
+%---------------------------------------------------------------------%
+\begin{frame}[plain]\titlepage\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: educational contract / Week 02 outcomes
+%---------------------------------------------------------------------%
+\begin{frame}{What we want to be able to work out today}
+
+When does AI reduce the demand for labour, and when might it increase it?
+
+\bigskip
+\begin{enumerate}
+ \item{Decompose an occupation into tasks.}
+ \item{Calculate when AI becomes cheaper than human task performance.}
+ \item{Work out how a change in output affects the demand for labour.}
+ \item{Interpret an estimate of occupational exposure.}
+\end{enumerate}
+
+\bigskip
+ \dqBeamerHL{The development question:} Can AI raise productivity without
+ undermining Asia's pathways into productive employment?
+\end{frame}
+
+%*********************************************************************%
+\section{ONE \quad Recall the analysis}
+%*********************************************************************%
+
+%---------------------------------------------------------------------%
+% 0--15: quiet retrieval 8 minutes, feedback and recap 7 minutes.
+% This is a Week 01 exercise, not a test of today's new tools.
+%---------------------------------------------------------------------%
+\begin{frame}{Recall Week 01: Growth, employment, development}
+
+A hypothetical economy has 100 workers, each producing 10 units of
+ output. After a technological change, productivity rises by 25\%,
+ but employment falls by 20\%. Hours per worker are unchanged.
+
+\bigskip
+\begin{enumerate}
+ \item{Work out output before and after the change.}
+ \item{Has development necessarily improved? Give one reason.}
+ \item{Draw a causal chain from technology to household welfare.
+  Identify one link for which you would need evidence, and specify
+  a relevant counterfactual.}
+\end{enumerate}
+
+\medskip
+ \textsl{Work independently (8 min). We will compare reasoning,
+ not just numerical answers.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: feedback to retrieval. Do not reveal prematurely.
+%---------------------------------------------------------------------%
+\begin{frame}{Recall Week 01: What did the arithmetic establish?}
+
+\[
+ Y=\frac{Y}{L}L\qquad
+ \frac{Y_1}{Y_0}=1.25\times 0.80=1
+\]
+
+\begin{center}
+\begin{tabular}{lrr}
+ & Before & After\\
+ \hline
+ Workers & 100 & 80\\
+ Output per worker & 10 & 12.5\\
+ Output & 1000 & 1000
+\end{tabular}
+\end{center}
+
+\bigskip
+\begin{itemize}
+ \item{Productivity rose; output did not.}
+ \item{Income, employment transitions, and welfare remain open.}
+ \item{A before--after comparison is not the no-technology counterfactual.}
+\end{itemize}
+
+\medskip
+ Today: What makes productivity and labour move in different directions?
+\end{frame}
+
+%*********************************************************************%
+\section{TWO \quad The economics of tasks}
+%*********************************************************************%
+
+%---------------------------------------------------------------------%
+% 15--65: approx. 8 min task decomposition, 9 min AR mechanism,
+% 14 min cost threshold, 11 min output response, 8 min exposure evidence.
+%---------------------------------------------------------------------%
+\begin{frame}{Jobs are bundles of tasks}
+
+Consider an employee in a business-services firm.
+\bigskip
+
+\begin{columns}[T,onlytextwidth]
+ \column{0.49\textwidth}
+  \dqBeamerHL{Task A: routine processing}
+  \begin{itemize}
+   \item{Extract information}
+   \item{Classify and route}
+   \item{Draft a standard reply}
+  \end{itemize}
+ \column{0.49\textwidth}
+  \dqBeamerHL{Task B: judgement and delivery}
+  \begin{itemize}
+   \item{Resolve exceptions}
+   \item{Explain to customers}
+   \item{Take responsibility}
+  \end{itemize}
+\end{columns}
+
+\bigskip
+ AI need not replace the occupation to alter its economic value.
+ It might change the allocation of tasks within it.
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: bring AR's analytical distinctions into the classroom
+%---------------------------------------------------------------------%
+\begin{frame}{Acemoglu--Restrepo: Three forces on labour demand}
+
+\begin{enumerate}
+ \item{\dqBeamerHL{Displacement:} AI performs tasks previously assigned to labour.}
+ \item{\dqBeamerHL{Productivity:} lower production costs can expand activity,
+  increasing demand for the human tasks that remain.}
+ \item{\dqBeamerHL{New tasks:} new activities in which humans have comparative
+  advantage can reinstate labour in production.}
+\end{enumerate}
+
+\bigskip
+ The forces can operate simultaneously. Their relative magnitude
+ is an economic question, not a technological prediction.
+
+\dqBeamerSmallSource{AR: Acemoglu and Restrepo (2018), NBER WP 24196.
+ Our classroom model is a partial-equilibrium illustration, not their
+ full task-based model.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: causal chain, not a claim of automatic progression.
+%---------------------------------------------------------------------%
+\begin{frame}{Four separate margins}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={align=center}]
+ \node[draw=dqMuted!60,rounded corners=6pt,text width=2.45cm,
+       minimum height=1.3cm] (cap) at (0,0)
+       {Technical\\feasibility};
+ \node[draw=dqMuted!60,rounded corners=6pt,text width=2.45cm,
+       minimum height=1.3cm] (adopt) at (3.1,0)
+       {Economically\\viable adoption};
+ \node[draw=dqMuted!60,rounded corners=6pt,text width=2.45cm,
+       minimum height=1.3cm] (task) at (6.2,0)
+       {Change in\\task allocation};
+ \node[draw=dqAccent,rounded corners=6pt,text width=2.45cm,
+       minimum height=1.3cm] (out) at (9.3,0)
+       {Output, labour,\\and incomes};
+ \draw[->,thick,dqAccent] (cap) -- (adopt);
+ \draw[->,thick,dqAccent] (adopt) -- (task);
+ \draw[->,thick,dqAccent] (task) -- (out);
+ \node[font=\footnotesize,text width=2.6cm] at (3.1,-1.25)
+       {Costs, quality,\\complementary inputs};
+ \node[font=\footnotesize,text width=2.6cm] at (6.2,-1.25)
+       {Organization,\\remaining tasks};
+ \node[font=\footnotesize,text width=2.6cm] at (9.3,-1.25)
+       {Demand response,\\new tasks, prices};
+\end{tikzpicture}
+\end{center}
+
+\bigskip
+ Evidence at one margin does not establish what happens at the next.
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: define notation, units, and assumptions before arithmetic.
+%---------------------------------------------------------------------%
+\begin{frame}{Tool 1: When does a firm adopt AI?}
+
+For one routine task, producing the same quality of service:
+\begin{itemize}
+ \item{$a$: human minutes without AI; $r$: human review minutes with AI}
+ \item{$w$: wage cost per human minute; $f$: AI fee per case}
+\end{itemize}
+
+\medskip
+\begin{align*}
+ C_H&=wa &&\text{Human-only task cost}\\
+ C_A&=f+wr &&\text{AI-assisted task cost}
+\end{align*}
+
+\[
+ C_A<C_H \quad\Longleftrightarrow\quad
+ f<w(a-r)
+\]
+
+\medskip
+ \textsl{Assume the same service quality, no extra fixed costs, and
+ that all necessary complementary inputs are available.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: the first worked example; all values hypothetical.
+%---------------------------------------------------------------------%
+\begin{frame}{Worked example: A Philippine business-services firm}
+
+\begin{center}
+\begin{tabular}{lrr}
+ & Human only & With AI\\
+ \hline
+ Task A: routine processing (min) & 8 & 2\\
+ Task B: judgement (min) & 12 & 12\\
+ AI fee per case (USD) & 0 & 0.80\\
+ \hline
+ Total human minutes per case & 20 & 14
+\end{tabular}
+\end{center}
+
+\medskip
+ Wage USD 12/hour: $w=0.20$ USD/minute.
+\[
+ C_H=8(0.20)=1.60,\qquad C_A=0.80+2(0.20)=1.20
+\]
+ AI fee at indifference: $f^*=0.20(8-2)=1.20$ USD.
+
+\medskip
+ Adopt at USD 0.80, conditional on the stated assumptions.
+
+\dqBeamerSmallSource{Illustrative values; not estimates of Philippine wages,
+ adoption, or firm costs.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: extension, complements and omitted costs.
+%---------------------------------------------------------------------%
+\begin{frame}{What might change the adoption decision?}
+
+Recall $f^*=w(a-r)=1.20$ USD per case.
+
+\medskip
+\begin{enumerate}
+ \item{Review becomes more demanding: $r=5$.
+  \quad $f^*=0.20(8-5)=0.60$.}
+ \item{Integration costs $F$ per month, for $Q$ cases:
+  \[
+   f+wr+\frac{F}{Q}<wa.
+  \]}
+ \item{If output quality changes, equal-quality cost comparison
+  alone no longer decides the question.}
+\end{enumerate}
+
+\bigskip
+ Technical ability is not enough: complementary skills, organizational
+ capacity, and the scale of operations change economic viability.
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: labour arithmetic and direction of effect
+%---------------------------------------------------------------------%
+\begin{frame}{Tool 2: From a task to labour demand}
+
+Let $Q$ be cases per month and $h$ human minutes per case.
+ Human hours required:
+\[
+ L=\frac{Qh}{60},\qquad
+ \frac{L_1}{L_0}=\frac{Q_1}{Q_0}\frac{h_1}{h_0}.
+\]
+
+\begin{center}
+\begin{tabular}{lrrr}
+ & Before & Same output & Expanded output\\
+ \hline
+ $Q$ (cases) & 3,000 & 3,000 & 4,500\\
+ $h$ (minutes) & 20 & 14 & 14\\
+ $L$ (hours) & 1,000 & 700 & 1,050
+\end{tabular}
+\end{center}
+
+\bigskip
+ Same AI, same task substitution: opposite labour effects.
+
+\dqBeamerSmallSource{Illustrative output scenarios. $L$ denotes hours here,
+ not the headcount measure used in Week 01.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: break-even in output response. Worked steps and visual.
+%---------------------------------------------------------------------%
+\begin{frame}{How much must output expand?}
+
+For labour hours not to fall:
+\[
+ \frac{Q_1}{Q_0}\frac{h_1}{h_0}\geq 1
+ \quad\Longleftrightarrow\quad
+ \frac{Q_1}{Q_0}\geq\frac{h_0}{h_1}.
+\]
+ With $h_0=20$ and $h_1=14$, output must rise by at least
+ $20/14-1=42.9\%$.
+
+\medskip
+\begin{center}
+\begin{tikzpicture}[x=0.095cm,y=0.65cm]
+ \draw[->,dqMuted] (0,0) -- (64,0) node[right,font=\scriptsize]{\%};
+ \foreach \x in {0,20,40,60}{
+  \draw[dqMuted] (\x,0.09) -- (\x,-0.09)
+      node[below,font=\scriptsize]{\x};}
+ \draw[very thick,dqMuted] (0,0.35) -- (42.86,0.35);
+ \draw[very thick,dqAccent] (42.86,0.35) -- (60,0.35);
+ \draw[dashed,dqGold] (42.86,-0.1) -- (42.86,0.8);
+ \node[above,font=\scriptsize] at (20,0.46) {Hours fall};
+ \node[above,font=\scriptsize] at (53,0.46) {Hours rise};
+ \node[below,font=\scriptsize] at (42.86,-0.48) {42.9};
+\end{tikzpicture}
+\end{center}
+
+\medskip
+ We have found a threshold, not estimated the demand response.
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: check labour units / new-task distinction
+%---------------------------------------------------------------------%
+\begin{frame}{What this calculation does not say}
+
+\begin{itemize}
+ \item{Higher productivity $Q/L$ need not mean more labour hours.}
+ \item{More hours need not mean more workers, higher wages, or
+  better jobs.}
+ \item{New human tasks might raise $h_1$ or create new output:
+  neither follows mechanically from the cost saving.}
+\end{itemize}
+
+\bigskip
+ \textsl{Check:} If the same number of cases is processed with
+ 14 rather than 20 human minutes each, by what percentage does
+ output per human hour rise? (Think for one minute.)
+
+% Instructor answer: 20/14-1 = 42.857%; labour input per case falls 30%.
+% Stress that the percentage increase in productivity is not 30%.
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: evidence, not an employment forecast
+%---------------------------------------------------------------------%
+\begin{frame}{ILO: Measuring technical exposure}
+
+\begin{enumerate}
+ \item{Identify tasks within occupations.}
+ \item{Score potential exposure using task information,
+  human assessments, expert input, and AI predictions.}
+ \item{Group occupations by the level and variability of task exposure.}
+ \item{Link occupational exposure to observed employment shares.}
+\end{enumerate}
+
+\bigskip
+ Around one quarter of global employment has some GenAI exposure;
+ 3.3\% is in the highest exposure category.
+
+\medskip
+ Neither statistic estimates the share of jobs that will disappear.
+
+\dqBeamerSmallSource{ILO: Gmyrek et al. (2025), ILO Working Paper 140,
+ adjusted global index and revised employment estimates.}
+\end{frame}
+
+%*********************************************************************%
+\section{THREE \quad Work it out independently}
+%*********************************************************************%
+
+%---------------------------------------------------------------------%
+% 65--81: individual application. Display this frame throughout or
+% supply the prompt on Canvas. No slides containing solutions beforehand.
+% 81--90: next two frames, corrective feedback.
+%---------------------------------------------------------------------%
+\begin{frame}{New problem: Export-document services in Viet Nam}
+
+\begin{center}
+\begin{tabular}{lrr}
+ & Before & With AI\\
+ \hline
+ Document processing (min) & 12 & 4\\
+ Client issues and judgement (min) & 8 & 8\\
+ AI fee per case (USD) & 0 & 0.90
+\end{tabular}
+\end{center}
+
+ Wage USD 9/hour; initially 6,000 cases/month. Same quality, no
+ extra fixed costs. All values hypothetical.
+
+\begin{enumerate}
+ \item{Find the two task costs and the break-even AI fee. Adopt?}
+ \item{Find monthly human hours before adoption, after adoption at
+  6,000 cases, and after adoption at 9,000 cases.}
+ \item{Find the output threshold for unchanged hours. Can you infer
+  employment headcount or welfare? Identify one missing fact.}
+\end{enumerate}
+
+\smallskip
+ \textsl{16 minutes; work quietly and individually.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: feedback 1; reveal only after individual work
+%---------------------------------------------------------------------%
+\begin{frame}{Feedback: First establish the adoption margin}
+
+Convert the wage first:
+\[
+ w=9/60=0.15\ \text{USD/minute}.
+\]
+\[
+ \begin{aligned}
+ C_H&=0.15(12)=1.80,\\
+ C_A&=0.90+0.15(4)=1.50,\\
+ f^*&=0.15(12-4)=1.20.
+ \end{aligned}
+\]
+
+\bigskip
+ A saving of USD 0.30 per case: adopt under the assumptions given.
+
+\medskip
+ \textsl{Check your own answer:} Did you compare the same task at the
+ same quality, and include human review and the AI fee?
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: feedback 2; common errors in percentages / headcount
+%---------------------------------------------------------------------%
+\begin{frame}{Feedback: Then establish the labour margin}
+
+\begin{center}
+\begin{tabular}{lrrr}
+ & Before & Same output & More output\\
+ \hline
+ Cases/month & 6,000 & 6,000 & 9,000\\
+ Human min/case & 20 & 12 & 12\\
+ Human hours & 2,000 & 1,200 & 1,800
+\end{tabular}
+\end{center}
+
+\[
+ Q^*_1=6{,}000\frac{20}{12}=10{,}000.
+\]
+ Even a 50\% expansion is insufficient here; hours fall by 10\%.
+ The required expansion is 66.7\%.
+
+\bigskip
+ \textsl{Check:} The threshold is not a forecast. A claim about
+ jobs also requires evidence about hours per worker and adjustment.
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: break
+%---------------------------------------------------------------------%
+\begin{frame}{Break \quad (10 min)}
+
+ On return: what can the data tell us about the parameters of the model?
+\end{frame}
+
+%*********************************************************************%
+\section{FOUR \quad What the evidence tells us}
+%*********************************************************************%
+
+%---------------------------------------------------------------------%
+% 100--135: Philippine empirical case, 15 min; exposure aggregation,
+% 8 min; comparative wages / new-task extension, 12 min.
+%---------------------------------------------------------------------%
+\begin{frame}{The Philippines: Is the development pathway exposed?}
+
+\begin{columns}[T,onlytextwidth]
+ \column{0.48\textwidth}
+  \dqBeamerHL{12.7 million}
+
+  27.7\% of workers are in occupations with
+  some exposure to GenAI.
+ \column{0.48\textwidth}
+  \dqBeamerHL{3.6\%}
+
+  Share of all jobs in the highest exposure category.
+\end{columns}
+
+\bigskip
+\begin{itemize}
+ \item{IT--business process management: a tradable services pathway.}
+ \item{Around two in five jobs in the National Capital Region exposed.}
+ \item{Women's exposure rate roughly twice men's.}
+\end{itemize}
+
+\bigskip
+ High exposure makes the issue important. It does not determine its sign.
+
+\dqBeamerSmallSource{ILOPH: Huynh, ILO Research Brief (5 February 2026).
+ pp. 1--4; DOI: 10.54394/00033217.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: actual employment shares and one explicit counterfactual.
+%---------------------------------------------------------------------%
+\begin{frame}{How economic structure changes measured exposure}
+
+ILOPH: 93.7\% of Philippine clerical workers are in exposed roles.
+Clerical workers are 7.6\% of Philippine employment, against 2.4\%
+in Viet Nam.
+
+\medskip
+Contribution of clerical roles to the Philippine exposure share:
+\[
+ 0.937\times 0.076=0.0712\quad (7.1\ \text{percentage points}).
+\]
+If Viet Nam had the \textsl{same within-occupation exposure rate}:
+\[
+ 0.937\times 0.024=0.0225\quad (2.2\ \text{percentage points}).
+\]
+
+Same assumed exposure of clerical workers, different job structure.
+
+\dqBeamerSmallSource{ILOPH, pp. 3--4, Philippine Q1-2024 and Viet Nam Q4-2024
+ labour force data. Second calculation is a conditional illustration,
+ not Viet Nam's measured exposure share.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: transportability of the exposure index (ILOPH footnote 7).
+%---------------------------------------------------------------------%
+\begin{frame}{One assumption to interrogate in the evidence}
+
+ILO's global exposure index draws on detailed occupational task
+information from Poland. ILOPH maps that classification onto Philippine
+labour force data (Q1-2024).
+
+\bigskip
+\begin{itemize}
+ \item{Are the tasks actually undertaken within the same occupation
+  identical across economies?}
+ \item{Do informality, language, digital infrastructure, and firm
+  organization alter what is technically feasible?}
+ \item{Even if the exposure score travels, do costs and output
+  responses travel with it?}
+\end{itemize}
+
+\bigskip
+ \textsl{A useful common measure is not the same as a common outcome.}
+
+\dqBeamerSmallSource{ILOPH, p. 3, methodology and footnote 7.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: evidence boundary, same analytical chain as earlier
+%---------------------------------------------------------------------%
+\begin{frame}{Where do these estimates enter our analysis?}
+
+\begin{columns}[T,onlytextwidth]
+ \column{0.46\textwidth}
+  \dqBeamerHL{The exposure index helps identify}
+  \begin{itemize}
+   \item{Which tasks might change}
+   \item{Which occupations and groups warrant investigation}
+  \end{itemize}
+ \column{0.50\textwidth}
+  \dqBeamerHL{It does not measure}
+  \begin{itemize}
+   \item{$w$, $f$, review time, or quality-adjusted cost}
+   \item{Actual adoption or output response}
+   \item{New tasks, wages, or job losses}
+  \end{itemize}
+\end{columns}
+
+\bigskip
+ Ask for the evidence that connects these margins: firm-level costs,
+ actual task allocation, orders, hours, and employment outcomes.
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: second worked application -- Asia differs in wage costs.
+%---------------------------------------------------------------------%
+\begin{frame}{Same technology, different wage costs}
+
+Recall the Viet Nam example: $a=12$, $r=4$, $f=0.90$ USD.
+ Imagine two wage environments, holding other conditions fixed.
+
+\begin{center}
+\begin{tabular}{lrr}
+ & Economy A & Economy B\\
+ \hline
+ Wage (USD/hour) & 6 & 15\\
+ $w$ (USD/minute) & 0.10 & 0.25\\
+ $w(a-r)$ (USD) & 0.80 & 2.00\\
+ Adopt at $f=0.90$? & No & Yes
+\end{tabular}
+\end{center}
+
+\bigskip
+ \textsl{Low wages can slow labour-substituting adoption.} But lower
+ adoption at home need not protect exporters if competitors adopt.
+
+\dqBeamerSmallSource{Hypothetical wage environments; these are not estimates
+ for actual countries.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: demographic differences / why same shock matters differently
+%---------------------------------------------------------------------%
+\begin{frame}{What labour-saving means for development}
+
+\begin{columns}[T,onlytextwidth]
+ \column{0.48\textwidth}
+  \dqBeamerHL{Labour-constrained economy}
+  \begin{itemize}
+   \item{Unfilled orders, scarce skills, ageing workforce}
+   \item{Saving human time can relax a production constraint}
+  \end{itemize}
+ \column{0.48\textwidth}
+  \dqBeamerHL{Labour-abundant economy}
+  \begin{itemize}
+   \item{New workers seeking higher-productivity jobs}
+   \item{Lower labour per unit can weaken employment absorption}
+  \end{itemize}
+\end{columns}
+
+\bigskip
+ In both cases the wage, quality, demand response, and opportunities
+ for productive new tasks matter. A country can contain both situations.
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: new task mechanism worked example (distinct from the final
+% prompt's numerical scenario). Hold output fixed for the comparison.
+%---------------------------------------------------------------------%
+\begin{frame}{Reinstating labour: A different mechanism}
+
+Recall the first example (Philippine services), with 4,500 cases
+ and 14 human minutes per case after adoption.
+
+Suppose a new paid client service requires 3 additional human minutes
+ per case, with output count unchanged.
+\[
+ L=\frac{4500(14+3)}{60}=1275\ \text{hours}.
+\]
+
+\bigskip
+ Previously: 1,000 hours before AI; 1,050 after AI without the new task.
+
+\medskip
+ This is a new-task effect only if the new activity is economically
+ viable, not merely an instruction to spend more time.
+
+\dqBeamerSmallSource{AR mechanism; hypothetical extension. Viability and
+ demand for the new service would require separate evidence.}
+\end{frame}
+
+%*********************************************************************%
+\section{FIVE \quad Apply, compare, revise}
+%*********************************************************************%
+
+%---------------------------------------------------------------------%
+% 135--165: guided paired exercise. Work individually for 10 minutes,
+% compare reasoning in pairs for 12, then debrief 8. No country research.
+%---------------------------------------------------------------------%
+\begin{frame}{Guided application: Same AI, two Asian economies}
+
+Use the two wage environments from the second worked example.
+ In both, the technology becomes capable of doing the routine task.
+ Now its fee falls from USD 0.90 to USD 0.60.
+
+\begin{enumerate}
+ \item{Recalculate adoption decisions, holding quality and review
+  requirements fixed.}
+ \item{Both economies adopt. The first has many workers entering
+  the labour market; the second has unfilled orders and a labour
+  shortage. What further evidence would let you compare their
+  employment outcomes?}
+ \item{Why would the Philippine exposure evidence alone not settle
+  either question? Name one relevant complementary capability.}
+\end{enumerate}
+
+\medskip
+ First work independently (10 min); then compare in pairs (12 min).
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME: guided debrief
+%---------------------------------------------------------------------%
+\begin{frame}{Debrief: Do not jump from adoption to policy}
+
+\begin{itemize}
+ \item{At USD 0.60 both costs pass their respective thresholds
+  (USD 0.80 and USD 2.00).}
+ \item{Both need evidence on the expansion of demand and the human
+  content of new tasks.}
+ \item{Occupational exposure supplies neither. Availability of
+  training, review skills, finance, and reliable infrastructure
+  may affect adoption and adjustment.}
+\end{itemize}
+
+\bigskip
+ Before recommending subsidies or retraining, diagnose the mechanism
+ and the binding constraint. We will return to this in Weeks 5 and 7.
+\end{frame}
+
+%---------------------------------------------------------------------%
+% 165--175: individual revision. This is quiet work, not presentation.
+%---------------------------------------------------------------------%
+\begin{frame}{Individual revision: What can I now work out?}
+
+Return to your Viet Nam answer. At 9,000 cases/month, suppose a
+ new commercially viable human service adds 2 minutes per case.
+ The wage, AI fee, and volume are otherwise unchanged.
+
+\bigskip
+\begin{enumerate}
+ \item{Recalculate total human hours and compare with the original
+  2,000 hours.}
+ \item{Revise your Week 01 causal chain in 3--4 sentences.
+  Where do displacement, output response, and new tasks enter?}
+ \item{Name one piece of evidence that could overturn your revised
+  conclusion; distinguish exposure from realized outcomes.}
+\end{enumerate}
+
+\medskip
+ \textsl{10 min. No team discussion; keep your own revised reasoning.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% 175--178: sample synthesis after students have completed theirs.
+%---------------------------------------------------------------------%
+\begin{frame}{A possible synthesis}
+
+\[
+ L_1=\frac{9000(12+2)}{60}=2100\ \text{hours}.
+\]
+
+\begin{itemize}
+ \item{The cost saving makes adoption viable in the stylized firm.}
+ \item{Human minutes fall, but a 50\% output expansion and a viable
+  new service can raise total labour hours by 5\%.}
+ \item{Without the new task, the same output expansion would reduce
+  hours by 10\%. We need evidence on orders and new human activities.}
+\end{itemize}
+
+\bigskip
+ The ILO exposure classification cannot determine either outcome;
+ hours alone do not establish job counts, wage gains, or welfare.
+\end{frame}
+
+%---------------------------------------------------------------------%
+% 178--180: closure / Teaching-norms 12 and 13.
+%---------------------------------------------------------------------%
+\begin{frame}{What we have learnt to do}
+
+\begin{enumerate}
+ \item{\dqBeamerHL{Capability:} Find the adoption and labour-demand thresholds.}
+ \item{\dqBeamerHL{Mechanism:} Separate displacement, productivity, and new tasks.}
+ \item{\dqBeamerHL{Evidence:} Interpret occupation exposure without calling it
+  a job-loss forecast.}
+ \item{\dqBeamerHL{Application:} Recalculate when costs, demand, or task content
+  change; state the limits of the result.}
+\end{enumerate}
+
+\bigskip
+ Today: a task, a firm, and labour demand.
+
+ Next week: different economies and relative costs. Does the pathway
+ into productive employment remain open?
+\end{frame}
+
+%---------------------------------------------------------------------%
+% Sources (retain these references with the source fragment)
+% AR: Daron Acemoglu and Pascual Restrepo (2018), Artificial Intelligence,
+% Automation and Work, NBER WP 24196, doi:10.3386/w24196.
+% https://www.nber.org/papers/w24196
+% ILO: Pawel Gmyrek et al. (2025), Generative AI and Jobs: A Refined Global
+% Index of Occupational Exposure, ILO WP 140, doi:10.54394/HETP0387.
+% https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure
+% ILOPH: Phu Huynh (2026), Generative AI and Jobs in the Philippines:
+% Labour Market Exposure and Policy Implications, ILO Research Brief,
+% 5 February, doi:10.54394/00033217.
+% https://www.ilo.org/publications/generative-ai-and-jobs-philippines-labour-market-exposure-and-policy
+%---------------------------------------------------------------------%
+% eof PP5562-Week02-tasks-deck.tex

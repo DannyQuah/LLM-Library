@@ -1,6 +1,6 @@
 ---
 fileName: Presentation-norms-2026.09.md
-Last-edited: 2026.12.27.1507.Sun -- Danny Quah (dq@mbam2-202304.local)
+Last-edited: 2026.12.27.1920.Sun -- Danny Quah (dq@mbam2-202304.local)
 Type: Notes
 Tags:
   - LLM
@@ -32,10 +32,14 @@ You already have a sense of my voice from my other writings that you have read o
  b. Use the latex coding style that is already in the code.
  c. Do not remove comments I have put in the code; I need those for readability and for subsequent reuse, revision, and refactoring.
 4. For LaTeX generally:
- a. As sample LaTeX Beamer input code, use `Samples/DQ-World-Order-Hegemon-deck.tex`, which generates `Samples/2026.12-Danny.Quah-World-Order-Hegemon-deck.pdf` both in my Library.  Note that this input code will not by itself compile as it needs preamble, pre-definite, and other information that is spread across my system. So don't give me self-contained latex input code as that will break when I try to run it. Just use that latex code as an example, and the pdf as guide on the kind of output I want to produce.
- b. To emphasise phrases or words, I prefer slant over italics.  Therefore, when a choice is possible, use \textsl rather than \textit, \slshape over \itshape, and so on.
+ a. To emphasise phrases or words, I prefer slant over italics.  Therefore, when a choice is possible, use \textsl rather than \textit, \slshape over \itshape, and so on.
  b. I prefer not to use \vfill before the closing statement on a frame. This leaves too much whitespace in the middle of the frame and presses the closing statement too close to the bottom edge.  Use instead \bigskip or measured \vspace*; it's OK to have more white space after the last closing statement.
  c. I prefer opening and closing statements in a frame not to be centred but left-justified.  When possible they can be in the same typeface size as most of the text in the frame, and I prefer they are not made bold.  If the need for emphasis is strong, use \textsl.
+5. Draw on sample LaTeX Beamer input code from my Library:
+ a. for research presentations and public lectures, use `Samples/DQ-World-Order-Hegemon-deck.tex` (which generates `Samples/2026.12-Danny.Quah-World-Order-Hegemon-deck.pdf`).
+ b. for coursework, use `Samples/PP5562-W02-tasks-deck.tex` (which generates `Samples/PP5562-W02-tasks-deck.pdf`).
+ c. Note that these input code files will not by themselves compile as they need preamble, definitions, and other information that is spread across my system. 
+ d. So don't give me self-contained latex input code as that will break when I try to run it. Just use these latex code samples as example, and similarly the PDFs as guides on the kind of output I want to produce.
 5. For MS Powerpoint or LibreOffice Impress presentation decks:
  a. Use the Moloch Beamer colourscheme, design, and fonts as much as possible from the LaTeX Moloch Beamer Theme (previously I had used the Metropolis them in, e.g., 1774858148-Danny.Quah-Economic-Statecraft-Asias-Role-Arithmetic-deck.pdf but hereafter let's use Moloch).
  b. However, use Noto Sans font to replace Roboto Condensed.
