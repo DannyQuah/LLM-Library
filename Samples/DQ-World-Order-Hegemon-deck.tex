@@ -1,0 +1,807 @@
+% @(#) DQ-World-Order-Hegemon-deck.tex
+% Last-edited: 2026.12.01.1607.Tue -- Danny Quah (dq@mbam2-202304.local)
+% $
+% Toggles: (nil - default); bArithmetic; bPolicy; (as needed)
+% Revision History:
+%  % 2026.11.29.1700.Sun  -- Danny Quah (dq@mbam2-202304.local)
+%    Refactor after 37+ rewrote to be standalone
+%  % 2026.11.29.1424.Sun -- Danny Quah (dq@mbam2-202304.local)
+%    First draft.  Cloned from
+%    Templates/Obsidian/codk/Single-File-Deck.tex
+% $
+% $Log$
+%%
+%% %%%%%%%%%%%%
+%
+%---------------------------------------------------------------------%
+% LOCAL DEFINES %
+%---------------------------------------------------------------------%
+% preamble, to prevent multiply-defined labels with \againframe
+% increment <2> as needed to get past anything with overlays
+% Claude discussion
+\newcommand{\repeatframe}[1]{\againframe<2->[noframenumbering]{#1}}
+%
+\begin{frame}[plain]\titlepage\end{frame}
+% instead of just \frame{\titlepage}
+%---------------------------------------------------------------------%
+% FRAME: QR code, extreme left, full frame height; title and author right
+% 37@ first-drafted this 2026.11.29.1824.Sun 
+% Frame QR code: visibly inset on all sides, leaving a dark background border.
+%---------------------------------------------------------------------%
+\begin{frame}[plain,noframenumbering]
+ \begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=north west,inner sep=0pt]
+    at ([xshift=0.035\paperwidth,yshift=-0.055\paperheight]current page.north west)
+    {\includegraphics[height=0.83\paperheight,keepaspectratio]{./codm/\theQRcode}};
+%
+  \node[anchor=west,text width=0.38\paperwidth,align=left,inner sep=0pt]
+    at ([xshift=0.60\paperwidth]current page.west)
+    {{\bfseries\inserttitle}\par\medskip\insertauthor};
+  \node[anchor=south west,text width=0.38\paperwidth,align=left,inner sep=0pt]
+    at ([xshift=0.60\paperwidth,yshift=0.20\paperheight]current page.south west)
+    {\footnotesize (Follow along on your personal device)};
+ \end{tikzpicture}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}[label=dqConclusion]\frametitle{Conclusion}
+
+%% Who builds world order when the hegemon won't?  
+
+\begin{center}
+\begin{tikzpicture}[every node/.style={align=center}]
+ \node[draw=dqaccent,ellipse,minimum width=3.5cm,minimum height=2.5cm]
+ at (-3.75,0.25) {\bfseries 1. Missing the old order};
+ \node[draw=dqaccent,ellipse,minimum width=3.5cm,minimum height=2.5cm]
+ at (3.75,0.25) {\bfseries 3. Is order still possible?};
+ \node[draw=dqaccent,ellipse,minimum width=3.5cm,minimum height=2.65cm]
+ at (0,-2.2) {\bfseries 2. Global (Asia) response\\\small 3A+, resilience, economic security};
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}
+ \item{Hegemony helped sustain order. It need not be indispensable.}
+ \item{Incentives, not concentrated power, can sustain order.}
+ \item{What is the UK's 3A+?}
+\end{enumerate}
+
+\begin{center}
+ \hl{Look to the achievements of the old order,
+ not its political architecture.}
+\end{center}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+% Reference slide recreated from PP5182-2026.09.28-Mon-G-minus-DQ.pptx slide 13.
+%---------------------------------------------------------------------%
+\begin{frame}{Post-hegemonic order:  Alternative conceptualisations}
+\vspace{+0.2cm}
+% {\color{dqgold}\scriptsize POST-HEGEMONIC ORDER:  ALTERNATIVE CONCEPTUALISATIONS}
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={align=center}]
+\foreach \x/\y/\a/\b in {
+  1.60/3.18/{Plurilateralism}/{Cerny},
+  5.17/3.18/{Postmodern System}/{Buzan \& Little},
+  8.74/3.18/{Heteropolarity}/{Der Derian},
+  1.60/1.92/{No One's World}/{Kupchan},
+  5.17/1.92/{Multinodal}/{Womack},
+  8.74/1.92/{Multiplex}/{Acharya},
+  1.60/0.66/{Decentred Globalism}/{Buzan},
+  5.17/0.66/{Polymorphic Globalism}/{Katzenstein},
+  8.74/0.66/{Multi-Order World}/{Flockhart}
+}{
+ \node[rounded corners=12pt,draw=dqmuted!45,fill=dqdark!82!white,minimum width=3.42cm,minimum height=1.01cm] at (\x,\y) {};
+ \node[font=\tiny%\fontsize{8.3}{10}%
+ \selectfont\bfseries,text=white] at (\x,\y+0.12) {\a};
+ \node[font=\tiny,text=dqmuted] at (\x,\y-0.21) {\b};
+}
+\end{tikzpicture}
+\end{center}
+
+%% {\color{dqgold}\small After hegemony:}
+\begin{enumerate}
+ \footnotesize
+%% \item{(Adapted from Buzan)}
+ \item{Cooperation can persist (Keohane).}
+ \item{Making hegemony optional vs making it plural (Snidal).}
+ \item{Not who replaces the hegemon, but what makes for order without
+  one.}
+\end{enumerate}
+
+\bigskip
+ {\footnotesize
+My line of attack:  Let incentives and feasibility of cooperation
+ determine who appears in the domain of cooperation.
+ }
+
+\smallsource{Table adapted from Buzan 2023 ``Deep Pluralism as the Emerging
+ Structure of Global Society''.}
+
+\end{frame}
+
+%*********************************************************************%
+\section{ONE \quad Missing the old order}
+%*********************************************************************%
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{The single-window systemic underwriter}
+%\vspace{0.55cm}
+ \bigskip
+\begin{center}
+\begin{tikzpicture}[every node/.style={align=center}]
+ \node[draw=dqmuted!55,rounded corners=9pt,minimum width=3.2cm,minimum
+ height=2.15cm,text=white] at (-3.65,0)
+   {\color{dqgold}{\bfseries FINANCE}\\[0.35cm]{\large Lender of}\\{\large last resort}};
+ \node[draw=dqmuted!55,rounded corners=9pt,minimum width=3.2cm,minimum height=2.15cm,text=white] at (0,0)
+   {\color{dqgold}{\bfseries SECURITY}\\[0.35cm]{\large Guarantor
+   of}\\{\large of security}};
+ \node[draw=dqmuted!55,rounded corners=9pt,minimum width=3.2cm,minimum height=2.15cm,text=white] at (3.65,0)
+   {\color{dqgold}{\bfseries DEMAND}\\[0.35cm]{\large Consumer of}\\{\large first resort}};
+\end{tikzpicture}
+\end{center}
+\bigskip
+ \large American hegemonic power bundled multiple functions.
+
+%% \smallsource{Hobbes, Leviathan; Locke, Second Treatise;
+%% Ikenberry's institutionalised American leadership.}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{But most critically}
+
+Globalisation under rules-based multilateralism:
+
+\bigskip
+
+\begin{columns}[T,onlytextwidth]
+%
+ \column{0.33\textwidth}\hl{1.  A level playing
+ field}\vspace{0.18cm}\par\footnotesize Economise on inefficient costly
+ displays of power.
+%
+ \column{0.33\textwidth}\hl{2.  Peaceful dispute
+ resolution}\vspace{0.18cm}\par\footnotesize Lift substantive disputes above
+ zero-sum exercises of might and aggression.
+%
+ \column{0.33\textwidth}\hl{3.  Collaborate on common
+ challenges}\vspace{0.18cm}\par\footnotesize Avoid duplication, use complementary capabilities.
+%
+\end{columns}
+
+\bigskip
+
+\begin{enumerate}
+ \item{America's abiding and successful Cold War narrative $\dots$
+  \begin{itemize}
+   \item{$\dots$ but increasingly seen in Washington to no longer serve
+    US strategic interests}
+  \end{itemize}
+  }
+ \item{{Multilateral enough}}
+\end{enumerate}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{Asia's remarkable and unexpected success}
+
+*\vspace{+0.2cm}
+
+\begin{columns}[T,onlytextwidth]
+ \column{0.51\textwidth}
+ \centering\small
+   \vspace*{-2.5\baselineskip}
+   \begin{block}{}
+    \footnotesize
+    \begin{table}
+     \begin{minipage}[c]{0.9\textwidth}
+      \input{\DirTables/2026.03-Asia-1990-2023}
+     \end{minipage}
+    \end{table}
+   \end{block}
+ %%\begin{tabular}{lrr}\toprule & 1990 & 2023\\\midrule
+%% Contribution to world growth & $1/4$ & $2/3$\\
+%% GDP per capita (US\$1k) & 1.6 & 9.1\\
+%% GDP (US\$tn) & 5.5 & 40\\
+%% Population (bn) & 3.2 & 4.4\\
+%% Extreme poverty & 52\% & 6.5\%\\
+%% Life expectancy (years) & 66 & 75\\
+%% Adult literacy & 71\% & 91\%\\\bottomrule
+%% \end{tabular}
+
+ \column{0.46\textwidth}
+ \begin{itemize}\setlength\itemsep{0.35em}\small
+  \item GDP grew more than sevenfold, per capita $>5\%$ per year.
+  \item Hundreds of millions escaped extreme poverty; extreme 
+   from $1/2$ to $1/16$.
+  \item Literacy and life expectancy rose significantly.
+  \item Gains survived repeated global crises.
+ \end{itemize}
+
+\end{columns}
+
+% \vfill
+
+{\footnotesize (Even if, as worldwide, not without inequality or environmental
+costs.)}
+
+\smallsource{These figures are for the Asia-Pacific following IMF definition;
+ growth contribution is by share;
+ GDP is nominal USD at official exchange rates; and the poverty
+ threshold is 2017-PPP\$2.15, applied to 1990 and 2023.
+ Author's calculations from IMF, World Bank WDI, UNESCO, UN, and ILO.}
+
+\end{frame}
+
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{US--China Geostrategic Rivalry and the Fragmentation of World Order?}
+
+ \begin{tikzpicture}[remember picture,overlay]
+%
+  \node[draw=white!65,line width=1.0pt,fill=dqlight,text=black,
+  rotate=-3.0,align=left,text width=0.37\paperwidth,inner sep=10pt]
+  at ([xshift=-0.25\paperwidth,yshift=0.25\paperheight]current page.center)
+  {{\large\bfseries ``Authoritarian capitalism challenging
+  market democracy''}};
+%
+  \node[draw=white!65,line width=1.0pt,fill=white,text=black,
+  rotate=2.5,align=left,text width=0.46\paperwidth,inner sep=10pt]
+  at ([xshift=0.20\paperwidth,yshift=0.25\paperheight]current page.center)
+  {{\normalsize ``the long twilight struggle between democracy
+  and freedom on the one hand and authoritarianism and tyranny
+  on the other''}};
+%
+  \node[draw=white!65,line width=1.0pt,fill=white,text=black,
+  rotate=-1.5,align=left,text width=0.78\paperwidth,inner sep=12pt]
+  at ([xshift=-0.025\paperwidth,yshift=0.015\paperheight]current page.center)
+  {{\normalsize China is ``a revisionist power that will undermine
+  the international system''; it is ``a strategic competitor using
+  predatory economics to intimidate''; having ``ambitions to create
+  an enhanced sphere of influence in the Indo-Pacific''}};
+%
+  \node[draw=white!65,line width=1.0pt,fill=dqlight,text=black,
+  rotate=-2.0,align=left,text width=0.43\paperwidth,inner sep=10pt]
+  at ([xshift=-0.23\paperwidth,yshift=-0.27\paperheight]current page.center)
+  {{\normalsize ``The biggest geopolitical challenge of the
+  21st century will be how the West responds to the rise
+  of an authoritarian China''}};
+%
+  \node[draw=white!65,line width=1.0pt,fill=white,text=black,
+  rotate=3.0,align=left,text width=0.40\paperwidth,inner sep=10pt]
+  at ([xshift=0.23\paperwidth,yshift=-0.30\paperheight]current page.center)
+  {{\normalsize We ``need to prevent a hostile hegemonic power
+  from gaining ascendancy over the Asia-Pacific region''.}};
+%
+ \end{tikzpicture}
+
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+% Give this a better look.  Perhaps like in the slide that follows
+%---------------------------------------------------------------------%
+\begin{frame}{From systemic underwriter to unilateral power
+ % Five ways the underwriter is pulling back
+ }
+
+China has not won overwhelming confidence and trust.  The US,
+ on the other hand $\dots$  
+
+ \bigskip
+
+\begin{enumerate}\setlength\itemsep{0.35em}
+ \item \textbf{Trade:} Undermining MFN: reciprocal tariffs, bilateral bargains, and duties justified by surpluses, capacity, or labour practices.
+ \item \textbf{Security:} conditional alliance commitments.
+ \item \textbf{Force:} US operation in Venezuela (3 Jan 2026); US-Israeli strikes on Iran (28 Feb 2026).
+ \item \textbf{Institutions:} 7 Jan 2026 directive to withdraw from 66 international bodies, including 31 UN entities.
+ \item \textbf{Development:} USAID dismantling and a sharp reduction in foreign assistance.
+\end{enumerate}
+
+
+
+
+ \smallsource{White House memorandum (7 Jan 2026); UK House of Commons Library (Venezuela, Iran); US policy announcements. Legality of uses of force is contested.}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+% 37@ did half of this; I did the rest
+%---------------------------------------------------------------------%
+\begin{frame}{Where now the postwar bargain?}
+
+ \begin{tikzpicture}[remember picture,overlay]
+%
+  \node[draw=white!65,line width=1.0pt,fill=dqlight,text=black,
+  rotate=-2.0,align=left,text width=0.41\paperwidth,inner sep=12pt]
+  at ([xshift=-0.23\paperwidth,yshift=0.17\paperheight]current page.center)
+  {{\bfseries Adam Posen}\\[0.3em]{\normalsize From global insurer to extractor of profit.}\\[0.6em]{\scriptsize Foreign Affairs, 2025 (paraphrase)}};
+%
+  \node[draw=white!65,line width=1.0pt,fill=white,text=black,
+  rotate=2.0,align=left,text width=0.42\paperwidth,inner sep=12pt]
+  at ([xshift=0.22\paperwidth,yshift=0.18\paperheight]current page.center)
+  {{\bfseries Marco Rubio}\\[0.3em]{\normalsize ``The post-war global
+  order is not just obsolete. It is now a weapon being used against us.''}\\[0.6em]{\scriptsize Senate confirmation hearing, 15 Jan 2025}};
+%
+  \node[draw=white!65,line width=1.0pt,fill=white,text=black,
+  rotate=-1.0,align=left,text width=0.42\paperwidth,inner sep=12pt]
+  at ([xshift=-0.25\paperwidth,yshift=-0.12\paperheight]current page.center)
+  {{\bfseries Biden administration}\\[0.3em]{\normalsize  China
+  restrictions maintained; CHIPS and Science Act; Inflation Reduction
+  Act 2022}};
+%
+  \node[draw=white!65,line width=1.0pt,fill=dqlight,text=black,
+  rotate=+0.5,align=left,text width=0.42\paperwidth,inner sep=12pt]
+  at ([xshift=0.20\paperwidth,yshift=-0.20\paperheight]current page.center)
+  {{\bfseries Trade disruptions}\\[0.3em]{\normalsize  At least 3X since
+  2019, even if 72\% world merchandise trade still on MFN terms}\\[0.3em]{\scriptsize WTO 2026, IMF}};
+%
+  \node[draw=white!65,line width=1.0pt,fill=dqlight,text=black,
+  rotate=0.0,align=left,text width=0.30\paperwidth,inner sep=12pt]
+  at ([xshift=-0.25\paperwidth,yshift=-0.33\paperheight]current page.center)
+  {{\bfseries It's not just Trump 2.0}};
+\end{tikzpicture}
+
+\vfill
+
+\smallsource{The 3-fold increase in trade disruptions is from 
+ Georgieva 2023}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{Conclusions from the old order $\dots$ and a way forwards}
+
+\begin{enumerate}\setlength\itemsep{1.1em}
+ \item{Trust remains lacking
+  \begin{itemize}
+   \item{Wolf warrior memories are long.}
+   \item{Talk is cheap.}
+  \end{itemize}
+  }
+ \item{System vulnerability is structural: Any
+  hegemon, or hegemonic group, can find the cost-benefit ratio
+  become unfavorable to underwriting order.
+  \begin{itemize}
+   \item{The same vulnerability applies to Middle Power leadership.}
+  \end{itemize}
+  }
+ \item{But functions remain valuable: What to preserve
+  and how?
+  \begin{itemize}
+   \item{Keep just multilateral-enough.}
+   \item{Look to those with the highest incentive,
+    not the greatest power.  So, maybe Middle Powers, maybe not.}
+  \end{itemize}
+  }
+\end{enumerate}
+
+\end{frame}
+%*********************************************************************%
+\section{TWO \quad Global (Asia) response}
+%*********************************************************************%
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{Asia leans on Thucydides}
+
+\noindent {\Large\slshape The strong do what they will;
+ the weak suffer what they must.}
+
+\medskip
+
+\hfill\small Thucydides, Melian Dialogue (paraphrase)
+
+\bigskip
+
+Asia's response is \textbf{economic diplomacy}
+
+ \begin{itemize}
+  \item{navigate an asymmetrically interdependent
+   landscape of coercive shocks that come bearing intentionality;}
+  \item{preserve policy space, build resilience, aggregate influence,
+   minimise unnecessary hostility;}
+  \item{but cannot individually dictate system-wide outcomes.}
+  \item{neither generalised hedging nor mini-sized economic statecraft;}
+  \item{neither seeking policies defined and aligned only relative to
+   Great Power positioning,}
+  \item{nor trying to bend the geopolitical world to its will.}
+  \end{itemize}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{US industrial policy, Asian economic diplomacy}
+\footnotesize
+\begin{block}{2022 Inflation Reduction Act}
+ \medskip
+  US subsidies, EV tax credits, North American final-assembly
+  requirements, and critical-minerals sourcing conditions.
+\end{block}
+
+\medskip
+
+\begin{enumerate}
+  \setlength{\itemsep}{0.65em}
+
+  \item \textbf{South Korea aggregated:}
+    Coordinated with Japan and the EU to contest discriminatory
+    US industrial-policy provisions.
+
+  \item \textbf{South Korea resisted:}
+    Parliamentary resolutions, ministerial and presidential
+    representations, and KORUS (US-South Korea Free Trade Agreement)
+    and WTO legal arguments.
+
+  \item \textbf{South Korea sought accommodation:}
+    Section 45W commercial-vehicle tax-credit treatment
+    provided a route for leased Korean EVs.
+    Indonesia separately petitioned for access to
+    IRA-related critical-minerals benefits.
+
+  \item \textbf{Australia adapted:}
+    Expanded domestic critical-minerals financing by
+    A\$2 billion in October 2023, doubling the facility
+    to A\$4 billion.
+
+\end{enumerate}
+
+{\footnotesize
+ Will develop into four principal strategic modalities
+ (plus 1 other) $\dots$
+%%  The accommodation strategies in South Korea's seeking 
+%%  Section 45W exclusion and Indonesia's access petition differ in
+%%  character (and so will appear as OTHER), but many observations
+%%   fall into four categories $\dots$}
+ }
+
+\end{frame}
+
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{Beyond alignment and hedging}
+
+\begin{center}
+  {\Large\bfseries
+    Acquiesce.\quad Adapt.\quad Aggregate.\quad Resist.
+  }
+
+  \medskip
+  {\large 3A+}
+\end{center}
+
+\bigskip
+
+\begin{description}
+  \setlength{\itemsep}{0.8em}
+
+  \item[Acquiesce]
+    Concede on a specific axis of Great-Power contention.
+
+  \item[Adapt]
+    Restructure domestically to reduce vulnerability.
+
+  \item[Aggregate]
+    Build external options and collective influence
+    through cooperation with other nations.
+
+  \item[Resist]
+    Contest the Great Power's action, demand, or authority.
+
+\end{description}
+
+\bigskip
+
+\begin{center}
+  \emph{Economic diplomacy constructs a portfolio, not a
+  geopolitical alignment.}
+\end{center}
+
+\end{frame}
+
+% ============================================================
+% EMPIRICAL FINDINGS
+% Insert after the existing section-divider frame.
+% ============================================================
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{Strategic differentiation}
+
+\begin{columns}[T,onlytextwidth]
+
+\begin{column}{0.33\textwidth}
+% \centering \medskip
+\small
+\begin{tabular}{lrr}
+\toprule
+Strategy & Events & \% \\
+\midrule
+Acquiescence & 16 & 37.2 \\
+Adaptation   &  5 & 11.6 \\
+Aggregation  &  2 &  4.7 \\
+Resistance   & 16 & 37.2 \\
+OTHER        &  5 & 11.6 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+
+{\tiny
+  43 non-exclusive strategic responses in exploratory empirical analysis.
+  \par
+}
+\end{column}
+
+\begin{column}{0.64\textwidth}
+% \centering
+% Source: \cgOutputs/paper_table1_strategic_repertoire
+% Figure 2, paper p. 14.
+\includegraphics[%
+  width=\linewidth,
+  height=0.64\textheight,
+  keepaspectratio
+]{\DirFigures/2026.10.31-CP14-figure1a_annual_counts.png}
+% {\myOutputs/figure1a_counts.pdf}
+\end{column}
+
+\end{columns}
+
+ \bigskip
+
+\begin{enumerate} \footnotesize
+ \item{3A+ accounts for most of the observed responses 2017--2026
+  (ongoing); the mix changes over time.}
+ \item{US triggers not confined to Trump.}
+ \item{Predominance of acquiescence and resistance in equal measure.}
+ \item{Strategy varies with both administration and policy trigger.}
+\end{enumerate}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{Dynamic complementarity}
+\centering
+\includegraphics[%
+  width=0.90\textwidth,
+  height=0.80\textheight,
+  keepaspectratio,
+   %trim=0cm 1.0cm 0cm 1.0cm,
+   %clip
+  ]{\DirFigures/2026.10.31-CP14-figure2_sparse_flows-DQ.png}
+%]{\myOutputs/figure2_sparse_flows.pdf}
+% {\cgOutputs/figure2_sparse_flows-DQ.png}
+
+ \vspace*{+0.05 cm}
+{\footnotesize
+  25 country--trigger episodes: initial choices can evolve into
+  strategic portfolios.
+}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{Mechanism is incentives}
+
+\bigskip
+
+\begin{center}
+But individually sensible strategies don't make for cooperation in world
+ order.  \\
+What will?
+\end{center}
+
+\bigskip
+
+\begin{columns}[T,onlytextwidth]
+\column{0.31\textwidth}\centering\small \textbf{Market access}\\\color{dqmuted}Commercial gains
+\column{0.31\textwidth}\centering\small \textbf{Resilience}\\\color{dqmuted}Diversification
+\column{0.31\textwidth}\centering\small \textbf{Predictability}\\\color{dqmuted}Lower uncertainty
+\end{columns}
+\vspace{0.35cm}
+\end{frame}
+
+%*********************************************************************%
+\section{THREE \quad Is order still possible?}
+%*********************************************************************%
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{Hobbes, Locke, and an intellectual habit}
+\begin{columns}[T,onlytextwidth]
+\column{0.48\textwidth}\hl{Hobbes}\par\vspace{0.18cm}\small Without credible assurance, cooperation remains precarious.\\\vspace{0.35cm}A sovereign can supply enforcement.
+\column{0.48\textwidth}\hl{Locke}\par\vspace{0.18cm}\small Authority is legitimate when limited by rights and consent.\\\vspace{0.35cm}Rules and obligations precede government.
+\end{columns}
+
+\bigskip
+\hl{Ikenberry}\par\vspace{0.18cm} \small For America, power made rules credible and institutional restraint made leadership acceptable.
+
+\bigskip
+\hrule
+\bigskip
+
+\begin{center}
+ Historical success does not prove necessity.
+
+ \medskip
+
+ Hegemonic leadership \emph{can} sustain order \textbf{but it does not follow that order needs hegemony.}
+
+\end{center}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}[plain,noframenumbering]
+\begin{tikzpicture}[remember picture,overlay,shot/.style={inner sep=0pt,draw=white,line width=1.1pt}]
+ \node[shot,rotate=-1.2] at ([xshift=0.18\paperwidth,yshift=-0.48\paperheight]current page.north west)
+   {\includegraphics[height=0.82\paperheight]{\DirFigures/2025.05.25-Columbia-University-Starlings-Long-Term-Friendships-SciTechDaily.png}};
+ \node[shot,rotate=1.1] at ([xshift=0.84\paperwidth,yshift=-0.49\paperheight]current page.north west)
+   {\includegraphics[height=0.82\paperheight]{\DirFigures/2024.09-BBC-Octopuses-fish-team.png}};
+ \node[shot,rotate=-1.0] at ([xshift=0.48\paperwidth,yshift=-0.53\paperheight]current page.north west)
+   {\includegraphics[height=0.84\paperheight]{\DirFigures/2026.11-zebras-ostriches-discoverwildlife.jpg}};
+ \node[anchor=north,fill=dqdark,text=white,font=\large\bfseries,inner sep=6pt] at ([yshift=-0.025\paperheight]current page.north) {Cooperation without a Leviathan};
+\end{tikzpicture}
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{Cooperation can acquire its own foundations}
+
+\bigskip
+
+\begin{columns}[T,onlytextwidth]
+\column{0.31\textwidth}\hl{CPTPP}\par\small Continued after US withdrawal from the TPP.
+\column{0.31\textwidth}\hl{RCEP}\par\small Regional integration across political differences.
+\column{0.31\textwidth}\hl{MPIA}\par\small Interim WTO appeals without a restored Appellate Body.
+\end{columns}
+
+\bigskip
+
+\begin{enumerate}
+ \item{Cooperation need not await hegemonic permission.}
+ \item{Trade does not just move value across borders.  It makes
+  international cooperation ordinary.}
+\end{enumerate}
+
+
+ \smallsource{CPTPP (2018); RCEP (2022); WTO Multi-Party Interim Appeal Arbitration Arrangement (2020).}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}{G-minus world order}
+
+ \begin{columns}[T,onlytextwidth]
+  \begin{column}{0.48\textwidth}
+   Great Power optionality
+   \hrule
+   \begin{enumerate}
+    \item{Institutions, norms, behaviours function with Great Powers
+     neither excluded nor required}
+    \item{Not anti-Great Power}
+    \item{But also not seeking Middle Power hegemony,
+     avoid recreating dependency structure}
+   \end{enumerate}
+  \end{column}
+  \begin{column}{0.48\textwidth}
+   Incentive-compatible flexible topology
+   \hrule
+   \begin{enumerate}
+    \item{Incentive-compatible cooperation}
+    \item{Pathfinder coalitions; open modularity}
+    \item{Keep just multilateral-enough}
+    \item{Inadvertent cooperation}
+    \item{No grand treaty, shared ideology, or permanent leader required}
+   \end{enumerate}
+  \end{column}
+ \end{columns}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+% 37+ wrote this  
+% 2026.12.01.0559.Tue -- Danny Quah (dq@mbam2-202304.local)
+%---------------------------------------------------------------------%
+\begin{frame}{What is the UK's 3A+?}
+
+\bigskip
+
+\begin{columns}[T,onlytextwidth]
+ \begin{column}{0.48\textwidth}
+
+  \hl{Acquiesce}\par\vspace{0.15cm}
+  \small
+  \textbf{UK--US Economic Prosperity Deal}\\
+  Agricultural concessions to preserve market access
+  (May 2025).
+
+  \bigskip
+
+  \hl{Aggregate}\par\vspace{0.15cm}
+  \textbf{CPTPP and MPIA accession}\\
+  Build outside options through plurilateral
+  cooperation (Dec 2024).
+
+ \end{column}
+ \begin{column}{0.48\textwidth}
+
+  \hl{Adapt}\par\vspace{0.15cm}
+  \small
+  \textbf{Critical Minerals Strategy}\\
+  Domestic production and recycling to reduce
+  external dependence (Nov 2025).
+
+  \bigskip
+
+  \hl{Resist}\par\vspace{0.15cm}
+  \textbf{US tariff countermeasures}\\
+  Prepare potential retaliatory tariffs
+  (Apr 2025).
+
+ \end{column}
+\end{columns}
+
+\bigskip
+\hrule
+\medskip
+
+\begin{center}
+ \emph{Economic diplomacy is not uniquely Asian.}
+\end{center}
+
+\smallsource{UK Department for Business and Trade;
+ UK--US Economic Prosperity Deal (2025);
+ UK Critical Minerals Strategy (2025).}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+% FRAME %
+%---------------------------------------------------------------------%
+
+\againframe<2>{dqConclusion}
+
+%---------------------------------------------------------------------%
+% (END) FRAME %
+%---------------------------------------------------------------------%
+\begin{frame}
+ \titlepage
+\end{frame}
+
+
+% eof DQ-World-Order-Hegemon-deck.tex
