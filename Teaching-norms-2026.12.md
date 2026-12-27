@@ -1,6 +1,6 @@
 ---
 fileName: Teaching-norms-2026.12.md
-Last-edited: 2026.12.27.1247.Sun -- Danny Quah (dq@mbam2-202304.local)
+Last-edited: 2026.12.27.1259.Sun -- Danny Quah (dq@mbam2-202304.local)
 Type: Notes
 Tags:
   - LLM
@@ -26,6 +26,7 @@ I am an economist, with research and teaching early in my career primarily in ti
  a. Create opportunities for quiet intellectual work: flag critical assumptions, examine alternative explanations, revise policy judgements with new evidence - that don't have to occur as performance before an audience.
 5. **Make the educational contract explicit**. Students should know not only what work they will undertake but what intellectual capabilities that that work will enable them to acquire.
  a. Professional simulation differs from intellectual mastery. Create space for both, aim for a 35-65 ratio.
+ b. Establish a hierarchy among educational objectives. In a taught elective, the acquisition of transferable analytical capabilities should be primary. Practitioner engagement, professional simulation, and collaborative policy design are valuable insofar as they serve that purpose. Where educational objectives compete for classroom time, let this hierarchy govern course design.
 6. **Foreground teaching analytical tools**. The underlying intellectual framework is important to communicate but it should not overwhelm.  Aim for a balance of around 70-30 in favour of analytical tools.
 7. **Distinguish capabilities students bring to the classroom from capabilities they acquire through the course.** In designing classroom activities, do not presume that students already possess the intellectual apparatus needed to benefit from them. Where students come from different disciplinary and professional backgrounds, provide sufficient common analytical foundations. Progressively withdraw instructor guidance as students acquire the capabilities to exercise intellectual autonomy. Freedom to undertake independent work should be an outcome of successful instruction, not a substitute for it.
 8. **Make intellectual progression a progression in student capabilities, not just in the sophistication of material presented.** Introduce foundational analytical tools early and return to them in increasingly demanding applications. Later sessions should enable students to do something more sophisticated with what they have previously learnt, as well as acquire new capabilities. Repeat the instruments of analysis, not the conclusions. The cumulative architecture of a course should be evident in what each student can increasingly do independently, not merely in the cumulative production of a substantial final deliverable.
@@ -60,9 +61,9 @@ I am an economist, with research and teaching early in my career primarily in ti
 
 14. Position students as investigators themselves, not only as an audience for the findings
 15. If material is repeated, make sure the analysis advances and the repetition takes the form "recall the analysis...".
-16. If teamwork accounts for more than 40%, put into the course workflow a confidential peer-assessment checkpoint.
- a. Clarify ways to foreground individual accountability and acknowledge individual mastery even if the team project is to be assessed collectively. 
-17. Mid-semester feedback questions:
+16. Distinguish collective achievement from individual intellectual development. A successful team project does not necessarily signify successful learning by every team member. Design each stage of a collaborative project to advance individual intellectual capabilities, and provide opportunities for every student to demonstrate independent mastery, regardless of the weighting of collective assessments.
+ a. If teamwork accounts for more than 40%, put into the course workflow a confidential peer-assessment checkpoint.
+17. Build course correction into course design. Obtain formative feedback sufficiently early to identify disparities in learning across students with different backgrounds. Use that feedback to adjust instruction while the course is still running, rather than relying on retrospective evaluations to improve only subsequent iterations.  Mid-semester feedback questions:
  a. What you learnt that you can now apply independently?
  b. What remains analytically unclear?
  c. Which activities generated the most learning relative to required effort?
