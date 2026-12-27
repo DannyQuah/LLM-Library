@@ -1,6 +1,6 @@
 ---
 fileName: Teaching-norms-2026.12.md
-Last-edited: 2026.12.27.0800.Sun -- Danny Quah (dq@mbam2-202304.local)
+Last-edited: 2026.12.27.1247.Sun -- Danny Quah (dq@mbam2-202304.local)
 Type: Notes
 Tags:
   - LLM
@@ -24,10 +24,13 @@ I am an economist, with research and teaching early in my career primarily in ti
 3. Design the course around the instructor's disciplinary comparative advantage. Make that expertise accessible without sacrificing its rigour.
 4. Distinguish intellectual engagement from public performance. Not every classroom activity needs to involve a presentation, a negotiation, or an assessed product.
  a. Create opportunities for quiet intellectual work: flag critical assumptions, examine alternative explanations, revise policy judgements with new evidence - that don't have to occur as performance before an audience.
-5. Make the educational contract explicit. Students should know not only what work they will undertake but what intellectual capabilities that work will enable them to acquire.
+5. **Make the educational contract explicit**. Students should know not only what work they will undertake but what intellectual capabilities that that work will enable them to acquire.
  a. Professional simulation differs from intellectual mastery. Create space for both, aim for a 35-65 ratio.
-6. Foreground teaching analytical tools. The underlying intellectual framework is important to communicate but it should not overwhelm.  Aim for a balance of around 70-30.
-7. Look to make each deck and each slide a well-structured learning experience rather than follow the presentation norms for a compelling research seminar.
+6. **Foreground teaching analytical tools**. The underlying intellectual framework is important to communicate but it should not overwhelm.  Aim for a balance of around 70-30 in favour of analytical tools.
+7. **Distinguish capabilities students bring to the classroom from capabilities they acquire through the course.** In designing classroom activities, do not presume that students already possess the intellectual apparatus needed to benefit from them. Where students come from different disciplinary and professional backgrounds, provide sufficient common analytical foundations. Progressively withdraw instructor guidance as students acquire the capabilities to exercise intellectual autonomy. Freedom to undertake independent work should be an outcome of successful instruction, not a substitute for it.
+8. **Make intellectual progression a progression in student capabilities, not just in the sophistication of material presented.** Introduce foundational analytical tools early and return to them in increasingly demanding applications. Later sessions should enable students to do something more sophisticated with what they have previously learnt, as well as acquire new capabilities. Repeat the instruments of analysis, not the conclusions. The cumulative architecture of a course should be evident in what each student can increasingly do independently, not merely in the cumulative production of a substantial final deliverable.
+9. **Distinguish intellectual challenge from operational workload.** Aim for high intellectual demands without imposing unnecessarily high demands on student time, coordination, research, presentation, and production of deliverables. Evaluate each course activity by the intellectual learning it generates relative to the effort it requires. Keep but don't over-emphasise activities whose principal contribution is to professional polish rather than intellectual mastery. Specify assessment requirements and criteria from the outset and keep them stable.
+10. Look to make each deck and each slide a well-structured learning experience rather than follow the presentation norms for a compelling research seminar.
  a. Say what we want the student to understand;
  b. Say what we want the student to be able to do;
  c. Clarify where in the lecture or deck we teach teach the student how to do it;
@@ -35,26 +38,31 @@ I am an economist, with research and teaching early in my career primarily in ti
  e. Where possible, have each teaching deck contain (1) a simple conceptual model (this doesn't have to be complicated equations, two or three very simple mathematical relation or verbal descriptions are good too); (2) empirical evidence; (3) a substantive application to a particular economy or sector.
  f. Bring material from the assigned readings for that week into the teaching deck.
  g. In a research seminar, the audience does not have to be taken through every intermediate step of the argument; in a teaching deck, more such detail helps.
-8. In a sequence of teaching decks, for each deck, highlight
+11. The preceding builds on an important distinction between a research seminar and a session in a taught elective.
+ a. In the former, the attraction for the audience is seeing a new idea layered on a background that can be taken as implicitly shared and understood. Such seminars explore new ideas that the audience can take further on their own.  The research-seminar audience appreciates seeing a connection that others have not previously established, or raising a question that others had not previously asked.
+ b. By contrast, in sequenced pedagogical instruction, students want to have a sense from each session of learning a new tool that they can apply independently, but at the same time that the sequence provides a cumulative experience over time.  Raising a question not previously asked has greater impact if the audience actually knows what questions have been asked before.  A taught elective must build that background. The course needs to let students acquire enough intellectual apparatus not just to see the novel idea but to see they themselves can make the connection and ask the right question.
+12. In a sequence of teaching decks, for each deck, highlight
  a. how that deck introduces an identifiable new intellectual capability;
  b. how that deck explains a mechanism (not just describe the observation);
  c. how that deck engages with the empirical evidence;
  d. how students can independently apply what the deck teaches.
  At the end of each deck, make explicit in a phrase or two how these four goals have been achieved.  If they haven't, say so as well so we might go back and revise the teaching deck.  At the end of each lesson (or deck) the student should feel they can work out something that they could not have before they came to class.
-4. Use the internal discipline where each deck contains the following
-   | Element | Requirement |
-   | :-- | :-- |
-   | Question | One substantive question the student will learn to answer |
-   | Mechanism | One principal economic or political mechanism |
-   | Analytical tool | A model, calculation, diagnostic or structured decision procedure | 
-   | Evidence | A research finding or dataset whose interpretation we teach |
-   | Application | A worked example followed by independent student application |
-   | Boundary | What the analysis cannot establish, and what would overturn its conclusions | 
-1. Position students as investigators themselves, not only as an audience for the findings
-2. If material is repeated, make sure the analysis advances and the repetition takes the form "recall the analysis...".
-3. If teamwork accounts for more than 40%, put into the course workflow a confidential peer-assessment checkpoint.
- a. Clarify ways to foreground individual accountability and acknowledge individual mastery even if the team project is to be assessed collectively.
-4. Mid-semester feedback questions:
+13. Use the internal discipline where each deck contains the following
+
+| Element | Requirement |
+| :--| :--|
+| Question | One substantive question the student will learn to answer  |
+| Mechanism | One principal economic or political mechanism |
+| Analytical tool | A model, calculation, diagnostic or structured decision procedure |
+| Evidence | A research finding or dataset whose interpretation we teach |
+| Application | A worked example followed by independent student application |
+| Boundary | What the analysis cannot establish, and what would overturn its conclusions |
+
+14. Position students as investigators themselves, not only as an audience for the findings
+15. If material is repeated, make sure the analysis advances and the repetition takes the form "recall the analysis...".
+16. If teamwork accounts for more than 40%, put into the course workflow a confidential peer-assessment checkpoint.
+ a. Clarify ways to foreground individual accountability and acknowledge individual mastery even if the team project is to be assessed collectively. 
+17. Mid-semester feedback questions:
  a. What you learnt that you can now apply independently?
  b. What remains analytically unclear?
  c. Which activities generated the most learning relative to required effort?
