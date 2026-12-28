@@ -1,6 +1,6 @@
 ---
 fileName: Teaching-norms-2026.12.md
-Last-edited: 2026.12.28.1643.Mon -- Danny Quah (dq@msm3u-202603.local)
+Last-edited: 2026.12.28.1830.Mon -- Danny Quah (dq@msm3u-202603.local)
 Type: Notes
 Tags:
   - LLM
@@ -23,6 +23,7 @@ I am an economist, with research and teaching early in my career primarily in ti
 2. Move from retrospective analysis to prospective policy design. Give students experience explaining and evaluating actual policy decisions before asking them to invent and defend new ones.
 3. Design the course around the instructor's disciplinary comparative advantage. Make that expertise accessible without sacrificing its rigour.
 4. Distinguish numerical complexity from analytical rigour. Use numerical exercises where they illuminate economic mechanisms, expose faulty intuitions, or discipline policy judgment. Have students undertake calculations sufficiently often to acquire confidence in quantitative reasoning, but do not allow computational demands to displace the more consequential intellectual work of identifying mechanisms, interpreting evidence, and exercising judgment.
+ a. Conjecture // Calculate // Interpret // Interrogate. Where appropriate, structure mathematical teaching around these four stages. First have students formulate an economic conjecture, drawing on the mechanisms they understand. Then use calculation to discipline that conjecture. Interpret the economic significance of the result, distinguishing what the calculation establishes from what it does not. Finally, interrogate the assumptions, alternative explanations, and evidence that might overturn the conclusion. Mathematics should serve as an instrument of intellectual discovery, not merely as a procedure for arriving at a correct numerical answer. Where useful, put the opening and closing substantive questions directly into the presentation deck so students can return to them as the analysis develops.
 5. Distinguish intellectual engagement from public performance. Not every classroom activity needs to involve a presentation, a negotiation, or an assessed product.
  a. Create opportunities for quiet intellectual work: flag critical assumptions, examine alternative explanations, revise policy judgements with new evidence - that don't have to occur as performance before an audience.
 6. **Make the educational contract explicit**. Students should know not only what work they will undertake but what intellectual capabilities that that work will enable them to acquire.

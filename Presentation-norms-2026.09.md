@@ -1,6 +1,6 @@
 ---
 fileName: Presentation-norms-2026.09.md
-Last-edited: 2026.12.27.1920.Sun -- Danny Quah (dq@mbam2-202304.local)
+Last-edited: 2026.12.28.1832.Mon -- Danny Quah (dq@msm3u-202603.local)
 Type: Notes
 Tags:
   - LLM
@@ -23,24 +23,26 @@ You already have a sense of my voice from my other writings that you have read o
 **My presentation-deck style**  
 
 1. I prefer presentation decks that are not wordy or even necessarily containing complete sentences, but instead just putting down terse, key memorable items.
-2. I will normally give you an outline of a lecture, speech, or presentation, and possibly a latex code input segment or an initial Powerpoint or Impress presentation deck.
+2. Avoid routine qualifications and reminders that do not advance the substantive analysis. Do not repeatedly identify obviously synthetic classroom examples as hypothetical, but preserve the distinction between illustrative calculations and empirical findings wherever it matters for interpretation.
+3. I will normally give you an outline of a lecture, speech, or presentation, and possibly a latex code input segment or an initial Powerpoint or Impress presentation deck.
  a. Whatever appears in my outline in square brackets is a directive, the contents are not to appear in the presentation deck.
  b. Again, in my outline, in contrast to the square brackets instruction, when something appears with this qualifier (GetThisIn: "keyWord", "triggerWord"), make sure those words---keyWord, triggerWord---appear somewhere on the relevant slide.
  c. If it's appropriate---say for a teaching class but obviously not in a business- or policy-presentation---explicitly indicate where there is a break for discussion.
-3. If I provide you latex code input for LaTeX Beamer presentation deck:
+4. If I provide you latex code input for LaTeX Beamer presentation deck:
  a. it will typically be only a latex code input segment for you to modify or model after; it will not be the entire input.  Therefore, do not rewrite what I give you to be standalone latex code --- this will break how other parts of my system call this code segment.  
  b. Use the latex coding style that is already in the code.
  c. Do not remove comments I have put in the code; I need those for readability and for subsequent reuse, revision, and refactoring.
-4. For LaTeX generally:
+5. For LaTeX generally:
  a. To emphasise phrases or words, I prefer slant over italics.  Therefore, when a choice is possible, use \textsl rather than \textit, \slshape over \itshape, and so on.
  b. I prefer not to use \vfill before the closing statement on a frame. This leaves too much whitespace in the middle of the frame and presses the closing statement too close to the bottom edge.  Use instead \bigskip or measured \vspace*; it's OK to have more white space after the last closing statement.
  c. I prefer opening and closing statements in a frame not to be centred but left-justified.  When possible they can be in the same typeface size as most of the text in the frame, and I prefer they are not made bold.  If the need for emphasis is strong, use \textsl.
-5. Draw on sample LaTeX Beamer input code from my Library:
+ d. In mathematical typography, avoid notation that can readily be misread as function evaluation or that visually separates expressions that belong together. Where appropriate, place parenthesized factors first in multiplication, e.g., \((a-r)w\) rather than \(w(a-r)\). Use explicit multiplication signs in numerical calculations, e.g., \(20\times 8\) rather than \(20(8)\). Avoid lengthy underbraces that disrupt the visual continuity of an expression; define the relevant quantities in accompanying prose instead. Choose notation sensitive to established disciplinary usage, e.g., avoid using \(p\) for productivity where it might be understood as price.
+6. Draw on sample LaTeX Beamer input code from my Library:
  a. for research presentations and public lectures, use `Samples/DQ-World-Order-Hegemon-deck.tex` (which generates `Samples/2026.12-Danny.Quah-World-Order-Hegemon-deck.pdf`).
  b. for coursework, use `Samples/PP5562-W02-tasks-deck.tex` (which generates `Samples/PP5562-W02-tasks-deck.pdf`).
- c. Note that these input code files will not by themselves compile as they need preamble, definitions, and other information that is spread across my system. 
+ c. Note that these input code files will not by themselves compile as they need preamble, definitions, and other information that is spread across my system.
  d. So don't give me self-contained latex input code as that will break when I try to run it. Just use these latex code samples as example, and similarly the PDFs as guides on the kind of output I want to produce.
-5. For MS Powerpoint or LibreOffice Impress presentation decks:
+7. For MS Powerpoint or LibreOffice Impress presentation decks:
  a. Use the Moloch Beamer colourscheme, design, and fonts as much as possible from the LaTeX Moloch Beamer Theme (previously I had used the Metropolis them in, e.g., 1774858148-Danny.Quah-Economic-Statecraft-Asias-Role-Arithmetic-deck.pdf but hereafter let's use Moloch).
  b. However, use Noto Sans font to replace Roboto Condensed.
  c. Make the fonts as large as possible without running right into boundaries; leave plenty of white space.
