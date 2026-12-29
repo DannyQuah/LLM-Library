@@ -1,6 +1,6 @@
 ---
 fileName: PP5182-2026t27-post-mortem-summary-lessons.md
-Last-edited: 2026.12.27.1149.Sun -- Danny Quah (dq@mbam2-202304.local)
+Last-edited: 2026.12.28.0724.Mon -- Danny Quah (dq@mbam2-202304.local)
 Type: Notes
 Tags:
   - PP5182
@@ -8,7 +8,7 @@ Tags:
 Created: 2026.12.27.1138.Sun -- Danny Quah ( dq @ mbam2-202304.local )
 title: PP5182-2026t27-post-mortem-summary-lessons
 ---
-(Summary control script; details in [[PP5182-2026t27-post-mortem-Economic-Diplomacy]])
+(Read in conjunction with the control script [[Teaching-norms-2026.12]], this  constitutes lesson from 2026t27 PP5182 and provides a guideline summary for subsequent courses.  Details in [[PP5182-2026t27-post-mortem-Economic-Diplomacy]])
 
 PP5182 received a disappointing mean student evaluation of 3.5, against the School average of 4.3. It also showed a considerably higher standard deviation (1.3 against 0.9). The course median was 4.0, and 58% rated the course Good or Very Good. The course thus worked well for some students but badly for others. Even setting aside the five most negative ratings, the mean remains below the School average. The challenge is to understand both why the course failed some students so deeply and why its benefits were not more uniformly experienced.
 
@@ -40,13 +40,13 @@ Lessons:
 
 Actions:
 1. At the beginning of the course clarify the educational contract between the students and instructor.  Specify the intellectual capabilities students will acquire, the relative roles of instruction and simulation, and the assessment expectations from the outset.
-2. Re-design my Sem2 PP5562 "AI and the New Asian State" to more clearly show the sequence tools and ideas development.  Give every week an identifiable analytical tool, a worked example, an engagement with empirical evidence, and an opportunity for independent student application. Reuse tools in subsequent weeks.
+2. Re-design my Sem2 PP5562 "AI and the New Asian State" to more clearly show the sequence of tools and ideas development.  Give every week an identifiable analytical tool, a worked example, an engagement with empirical evidence, and an opportunity for independent student application. Reuse tools in subsequent weeks.
 3. Re-design PP5562 to lean more into my background as economist, not just as interlocutor with policy officials and the general public.  Increase instructor-led teaching, explicitly teach simple models and the interpretation of empirical research, and bring assigned readings directly into classroom analysis.
 4. Re-design PP5562 to allow students to do more quiet intellectual work.  Replace some presentations and role-playing activities with individual analytical exercises, guided case analysis, and instructor feedback.
 5. Rebalance and simplify assessment.  Reduce the weighting and volume of collective assessments, and provide greater scope for students to demonstrate individual intellectual mastery. Retain the cumulative policy project, but streamline its intermediate deliverables, specify assessment criteria from the outset, and introduce mechanisms for individual accountability within teams.
 6. Establish early feedback and course-correction mechanisms.  Introduce short, anonymous formative feedback exercises during the semester, asking students what analytical capabilities they have acquired, what remains unclear, and which activities have generated the most learning relative to the effort required. Use that information to correct shortcomings while the course is still running.
 
-A key conclusion I draw is not that the intellectual ambition of PP5182 was an ill fit, nor that the kind of experiential learning I was targeting was misplaced in a graduate public policy programme. Rather, I had designed too much of the course from the perspective of an accomplished practitioner and not enough from the perspective of a student learning to become one. I need to invest more in building the student's intellectual capabilities before giving the student the freedom to exercise those capabilities. That is a principal change I am bringing to PP5562 and subsequently to the next iteration of PP5182.
+A key conclusion I draw is not that the intellectual ambition of PP5182 was an ill fit, nor that the kind of experiential learning I was targeting was misplaced in our graduate public policy programme. Rather, I had designed too much of the course from the perspective of an accomplished practitioner and not enough from the perspective of a student learning to become one. I need to invest more in building the student's intellectual capabilities before giving the student the freedom to exercise those capabilities. That is a principal change I am bringing to PP5562 and subsequently to the next iteration of PP5182.
 
 
 <!--

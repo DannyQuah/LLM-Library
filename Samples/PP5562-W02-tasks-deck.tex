@@ -1,7 +1,7 @@
-% @(#) PP5562-Week02-tasks-deck.tex
+% @(#) PP5562-W02-tasks-deck.tex
 % Draft: 2026.12.27 -- Week 02, Tasks, substitution, and complementarity
 % Input fragment only. Title, author, date, Moloch theme, fonts, colours,
-% and local commands (including \hl and \smallsource) come from the
+% and local commands (including \dqBeamerHL and \dqBeamerSmallSource) come from the
 % existing deck driver. Modelled on DQ-World-Order-Hegemon-deck.tex.
 % No QR code or external graphic assets assumed.
 %---------------------------------------------------------------------%
@@ -199,7 +199,11 @@ Consider an employee in a business-services firm.
 %---------------------------------------------------------------------%
 \begin{frame}{Tool 1: When does a firm adopt AI?}
 
-For one routine task, producing the same quality of service:
+At unchanged quality, does the value of the human time saved exceed
+ the AI fee?
+\medskip
+
+For one routine task:
 \begin{itemize}
  \item{$a$: human minutes without AI; $r$: human review minutes with AI}
  \item{$w$: wage cost per human minute; $f$: AI fee per case}
@@ -213,7 +217,7 @@ For one routine task, producing the same quality of service:
 
 \[
  C_A<C_H \quad\Longleftrightarrow\quad
- f<w(a-r)
+ f<(a-r)w
 \]
 
 \medskip
@@ -241,9 +245,9 @@ For one routine task, producing the same quality of service:
 \medskip
  Wage USD 12/hour: $w=0.20$ USD/minute.
 \[
- C_H=8(0.20)=1.60,\qquad C_A=0.80+2(0.20)=1.20
+ C_H=8\times 0.20=1.60,\qquad C_A=0.80+2\times 0.20=1.20
 \]
- AI fee at indifference: $f^*=0.20(8-2)=1.20$ USD.
+ AI fee at indifference: $f^*=(8-2)\times 0.20=1.20$ USD.
 
 \medskip
  Adopt at USD 0.80, conditional on the stated assumptions.
@@ -257,12 +261,12 @@ For one routine task, producing the same quality of service:
 %---------------------------------------------------------------------%
 \begin{frame}{What might change the adoption decision?}
 
-Recall $f^*=w(a-r)=1.20$ USD per case.
+Recall $f^*=(a-r)w=1.20$ USD per case.
 
 \medskip
 \begin{enumerate}
  \item{Review becomes more demanding: $r=5$.
-  \quad $f^*=0.20(8-5)=0.60$.}
+  \quad $f^*=(8-5)\times 0.20=0.60$.}
  \item{Integration costs $F$ per month, for $Q$ cases:
   \[
    f+wr+\frac{F}{Q}<wa.
@@ -406,15 +410,16 @@ For labour hours not to fall:
 \end{tabular}
 \end{center}
 
- Wage USD 9/hour; initially 6,000 cases/month. Same quality, no
- extra fixed costs. All values hypothetical.
+ Wage USD 9/hour; initially 6,000 cases and 2,000 human hours/month.
+ Same quality, no extra fixed costs.
 
 \begin{enumerate}
- \item{Find the two task costs and the break-even AI fee. Adopt?}
- \item{Find monthly human hours before adoption, after adoption at
-  6,000 cases, and after adoption at 9,000 cases.}
- \item{Find the output threshold for unchanged hours. Can you infer
-  employment headcount or welfare? Identify one missing fact.}
+ \item{Calculate the break-even AI fee. Should the firm adopt?}
+ \item{Suppose output expands to 9,000 cases/month. Calculate the new
+  human labour requirement. Is the expansion sufficient to prevent
+  labour demand from falling?}
+ \item{What would have to change for AI adoption to increase labour
+  demand? Identify one piece of evidence you would need.}
 \end{enumerate}
 
 \smallskip
@@ -432,9 +437,9 @@ Convert the wage first:
 \]
 \[
  \begin{aligned}
- C_H&=0.15(12)=1.80,\\
- C_A&=0.90+0.15(4)=1.50,\\
- f^*&=0.15(12-4)=1.20.
+ C_H&=12\times 0.15=1.80,\\
+ C_A&=0.90+4\times 0.15=1.50,\\
+ f^*&=(12-4)\times 0.15=1.20.
  \end{aligned}
 \]
 
@@ -521,25 +526,29 @@ Convert the wage first:
 %---------------------------------------------------------------------%
 \begin{frame}{How economic structure changes measured exposure}
 
-ILOPH: 93.7\% of Philippine clerical workers are in exposed roles.
-Clerical workers are 7.6\% of Philippine employment, against 2.4\%
-in Viet Nam.
-
+Suppose AI affects clerical workers in exactly the same way in the
+ Philippines and Viet Nam. Must aggregate AI exposure be the same?
 \medskip
-Contribution of clerical roles to the Philippine exposure share:
-\[
- 0.937\times 0.076=0.0712\quad (7.1\ \text{percentage points}).
-\]
-If Viet Nam had the \textsl{same within-occupation exposure rate}:
-\[
- 0.937\times 0.024=0.0225\quad (2.2\ \text{percentage points}).
-\]
 
+ILOPH: 93.7\% of Philippine clerical workers are in exposed roles.
+ Clerical workers are 7.6\% of employment in the Philippines, 2.4\%
+ in Viet Nam.
+\medskip
+
+Contribution of clerical roles to aggregate exposure (percentage points),
+ assuming the same within-occupation exposure rate:
+\begin{align*}
+ \text{Philippines:}\quad &93.7\%\times 0.076\simeq 7.1\ \text{pp}\\
+ \text{Viet Nam:}\quad &93.7\%\times 0.024\simeq 2.2\ \text{pp}
+\end{align*}
 Same assumed exposure of clerical workers, different job structure.
+\medskip
 
-\dqBeamerSmallSource{ILOPH, pp. 3--4, Philippine Q1-2024 and Viet Nam Q4-2024
- labour force data. Second calculation is a conditional illustration,
- not Viet Nam's measured exposure share.}
+Could Viet Nam nevertheless have greater overall AI exposure than the
+ Philippines?
+
+\dqBeamerSmallSource{ILOPH, pp. 3--4; Philippine Q1-2024, Viet Nam Q4-2024
+ labour force data. Viet Nam calculation conditional, not measured exposure.}
 \end{frame}
 
 %---------------------------------------------------------------------%
@@ -607,7 +616,7 @@ Recall the Viet Nam example: $a=12$, $r=4$, $f=0.90$ USD.
  \hline
  Wage (USD/hour) & 6 & 15\\
  $w$ (USD/minute) & 0.10 & 0.25\\
- $w(a-r)$ (USD) & 0.80 & 2.00\\
+ $(a-r)w$ (USD) & 0.80 & 2.00\\
  Adopt at $f=0.90$? & No & Yes
 \end{tabular}
 \end{center}
@@ -657,7 +666,7 @@ Recall the first example (Philippine services), with 4,500 cases
 Suppose a new paid client service requires 3 additional human minutes
  per case, with output count unchanged.
 \[
- L=\frac{4500(14+3)}{60}=1275\ \text{hours}.
+ L=\frac{(14+3)\times 4500}{60}=1275\ \text{hours}.
 \]
 
 \bigskip
@@ -749,7 +758,7 @@ Return to your Viet Nam answer. At 9,000 cases/month, suppose a
 \begin{frame}{A possible synthesis}
 
 \[
- L_1=\frac{9000(12+2)}{60}=2100\ \text{hours}.
+ L_1=\frac{(12+2)\times 9000}{60}=2100\ \text{hours}.
 \]
 
 \begin{itemize}
