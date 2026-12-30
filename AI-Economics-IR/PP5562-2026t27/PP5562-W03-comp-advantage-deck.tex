@@ -1,0 +1,368 @@
+% @(#) PP5562-W03-comp-advantage-deck.tex
+% Tue 26 Jan 2027. Input fragment: existing driver supplies title, date,
+% theme, packages, and definitions. No standalone preamble.
+% 0--15 retrieval; 15--65 teaching; 65--90 individual practice/feedback;
+% 90--100 break; 100--135 evidence and reallocation; 135--165 guided
+% application and team formation; 165--180 revision, closure, anonymous feedback.
+% Keep solutions off the screen until students have worked independently.
+%---------------------------------------------------------------------%
+\begin{frame}[plain]\titlepage\end{frame}
+\begin{frame}{What we want to be able to work out today}
+Can manufacturing and tradable services still absorb workers into productive employment?
+\bigskip
+\begin{enumerate}
+\item Distinguish absolute from comparative advantage.
+\item Work out how uneven technological progress changes relative costs.
+\item Separate opportunities for specialization from opportunities for employment.
+\item Diagnose the evidence needed to establish a development pathway.
+\end{enumerate}
+\end{frame}
+%*********************************************************************%
+\section{ONE \quad Recall the analysis}
+%*********************************************************************%
+% 0--15: 8 min alone, 7 min feedback.
+\begin{frame}{Recall Week 02: Does adoption imply more work?}
+A firm halves the human time needed per case. Its output rises by half.
+\bigskip
+\begin{enumerate}
+\item Before calculating: do total human hours rise or fall?
+\item Work out the new labour requirement relative to the old one.
+\item What would make adoption commercially viable? What evidence would establish that households benefit?
+\end{enumerate}
+\medskip
+\textsl{8 min independently.}
+\end{frame}
+\begin{frame}{Recall the analysis: Two separate margins}
+\[
+\frac{L_1}{L_0}=1.5\times 0.5=0.75.
+\]
+Human hours fall by a quarter. Output would need to double to keep them unchanged.
+\bigskip
+Adoption is cost-reducing when the AI fee is less than the value of human time saved, holding quality and other costs fixed.
+\[
+f<(a-r)w.
+\]
+\medskip
+Neither calculation establishes wages, job transitions, or welfare.
+\end{frame}
+%*********************************************************************%
+\section{TWO \quad Relative costs and trade}
+%*********************************************************************%
+% 15--65: opportunity cost, worked model, GT, comparative statics.
+\begin{frame}{If one economy is better at everything}
+Does the other economy have nothing to sell?
+\bigskip
+A worker's time used in one activity cannot simultaneously be used in another.
+\medskip
+\dqBeamerHL{Opportunity cost:} what must be given up to produce something else.
+\bigskip
+Trade creates an opportunity to obtain a good at a lower opportunity cost than producing it at home.
+\end{frame}
+\begin{frame}{Tool: A two-country, two-sector model}
+Let $a_S$ and $a_M$ be labour hours per unit of services and manufactures.
+\[
+OC_S=\frac{a_S}{a_M}.
+\]
+Units: manufactures forgone per unit of services.
+\bigskip
+Compare this ratio across economies, not the level of productivity in services alone.
+\medskip
+Assume homogeneous labour, fixed unit requirements, mobility between domestic sectors, and no other inputs for now.
+\end{frame}
+\begin{frame}{Worked example: One economy is faster in both activities}
+\begin{center}
+\begin{tabular}{lrr}
+Hours per unit & A & B\\ \hline
+Services & 6 & 2\\
+Manufactures & 12 & 6
+\end{tabular}
+\end{center}
+\bigskip
+B has absolute advantage in both. Which has comparative advantage in services?
+\[
+OC_S^A=6/12=1/2,\qquad OC_S^B=2/6=1/3.
+\]
+B gives up fewer manufactures for services; A gives up fewer services for manufactures.
+\end{frame}
+\begin{frame}{Why both can gain}
+Suppose one unit of services trades for $0.4$ units of manufactures.
+\bigskip
+\begin{itemize}
+\item A imports services for $0.4$ manufactures instead of sacrificing $0.5$ at home.
+\item B exports services for $0.4$ manufactures instead of obtaining $1/3$ at home.
+\end{itemize}
+\[
+1/3<0.4<1/2.
+\]
+A range of mutually beneficial terms of trade exists. This is not a prediction of the actual international price.
+\end{frame}
+\begin{frame}{A picture of opportunity cost}
+\begin{columns}[T]
+\begin{column}{.52\textwidth}
+\begin{tikzpicture}[x=.44cm,y=.85cm]
+\draw[->] (0,0)--(10,0) node[right] {Services};
+\draw[->] (0,0)--(0,3.5) node[above] {Manufactures};
+\draw[very thick,dqAccent] (0,3)--(6,0);
+\draw[very thick,dqMuted] (0,3)--(9,0);
+\node[dqAccent] at (2,1.55) {A};
+
+ode[dqMuted] at (7,1.15) {B};
+
+ode[anchor=east] at (0,3) {3};
+
+ode[anchor=north] at (6,0) {6};
+
+ode[anchor=north] at (9,0) {9};
+\end{tikzpicture}
+\end{column}
+\begin{column}{.44\textwidth}
+For illustration, A has 36 labour hours and B has 18. Each can produce at most 3 manufactures.
+\medskip
+The flatter frontier has lower opportunity cost of services.
+\end{column}
+\end{columns}
+\medskip
+Slope, not the size of the economy, is the instrument of analysis.
+\end{frame}
+\begin{frame}{Recall Week 02: Why adoption may differ}
+Same AI service, same time saving, different wage costs.
+\[
+f<(a-r)w.
+\]
+A higher wage makes a given labour saving more valuable, all else equal.
+\bigskip
+But review time, quality, infrastructure, and integration costs can differ too.
+\medskip
+Low wages may delay adoption at home. They do not prevent competitors from adopting.
+\end{frame}
+\begin{frame}{Conjecture: AI makes A faster in services}
+A's service requirement falls from 6 to 3 hours; manufacturing remains at 12.
+\bigskip
+Does A necessarily remain the manufacturing specialist?
+\[
+OC_S^A=3/12=1/4<1/3=OC_S^B.
+\]
+The ranking reverses. A remains absolutely slower in services than B (3 versus 2 hours).
+\bigskip
+\textsl{Comparative advantage is a relative property.}
+\end{frame}
+\begin{frame}{Interrogate: What if B adopts too?}
+B's service requirement falls from 2 to 1 hour.
+\[
+OC_S^B=1/6<1/4=OC_S^A.
+\]
+The ranking reverses again.
+\bigskip
+An improvement at home is not enough to establish improvement in relative competitiveness.
+\medskip
+Equal proportional improvements in both sectors of both economies leave the opportunity-cost ratios unchanged in this model.
+\end{frame}
+\begin{frame}{GT: What the simple model leaves out}
+Goldfarb and Trefler connect AI and international trade through:
+\begin{enumerate}
+\item Scale and the cost of serving additional users.
+\item Competition and the organization of markets.
+\item Knowledge creation and diffusion across borders.
+\end{enumerate}
+\bigskip
+Our labour-only model isolates relative costs. GT asks how the capabilities that determine those costs are themselves produced and distributed.
+\dqBeamerSmallSource{GT (2018), NBER WP 24254, assigned pp. 6--10 and 16--20; doi:10.3386/w24254.}
+\end{frame}
+\begin{frame}{From the model to an empirical question}
+If AI services are imported at a non-negligible price, labour hours alone no longer measure total production costs.
+\bigskip
+What would we need to compare?
+\begin{itemize}
+\item Quality-adjusted unit costs, including imported inputs.
+\item Relative costs in competing sectors and economies.
+\item Market access, transport, standards, and demand.
+\end{itemize}
+\medskip
+The model tells us what comparison matters. It does not supply all the evidence.
+\end{frame}
+%*********************************************************************%
+\section{THREE \quad Work it out independently}
+%*********************************************************************%
+% 65--90: 16 min independent, 9 min feedback.
+\begin{frame}{New problem: Food processing and logistics}
+\begin{center}
+\begin{tabular}{lrr}
+Hours per unit & A & B\\ \hline
+Processed food & 8 & 4\\
+Logistics services & 12 & 3
+\end{tabular}
+\end{center}
+A adopts AI; logistics now takes 4 hours per unit, other requirements unchanged. Assume negligible AI input cost.
+\begin{enumerate}
+\item Find the opportunity cost of logistics in each economy, before and after. What changes?
+\item A's logistics output doubles. Predict, then work out, what happens to labour hours in that activity.
+\item Identify a relevant counterfactual and one missing piece of evidence about displaced workers.
+\end{enumerate}
+\textsl{16 min independently.}
+\end{frame}
+\begin{frame}{Feedback: Relative costs}
+Before: A gives up $12/8=1.5$ food units per logistics unit; B gives up $3/4=0.75$.
+\bigskip
+After: A gives up $4/8=0.5$; B remains at $0.75$.
+\bigskip
+A moves from comparative advantage in food to comparative advantage in logistics. B is still absolutely faster at both activities.
+\medskip
+Check the units of your ratio. The reciprocal answers a different question.
+\end{frame}
+\begin{frame}{Feedback: Employment and counterfactuals}
+\[
+\frac{L_1}{L_0}=2\times\frac{4}{12}=\frac23.
+\]
+Logistics labour hours fall by one third, despite greater output.
+\bigskip
+A credible comparison asks what would have happened without A's adoption, including changes in external demand.
+\medskip
+We need to know whether displaced workers enter productive jobs, remain unemployed, or move to less productive work.
+\end{frame}
+\begin{frame}{Break (10 min)}
+On return: what does Asian development evidence suggest about these mechanisms?
+\end{frame}
+%*********************************************************************%
+\section{FOUR \quad The development escalator}
+%*********************************************************************%
+% 100--135: FJ, structural transformation, reallocation worked example.
+\begin{frame}{FJ: Asian structural transformation is not predetermined}
+In developing East Asia and Pacific, industrial employment shares have continued to rise in some economies despite rapid robot adoption; agricultural employment shares have declined.
+\bigskip
+FJ highlights China and Viet Nam as economies with rapid robot penetration and rising industrial employment shares.
+\medskip
+Conjecture: stronger relative competitiveness and expanding world-market demand may offset labour saving per unit.
+\dqBeamerSmallSource{FJ (2025), ch. 6, pp. 121--129, especially Fig. 6.2 and discussion p. 127.}
+\end{frame}
+\begin{frame}{The gains are not evenly distributed}
+FJ estimates for five ASEAN economies, 2018--2022:
+\begin{center}
+\begin{tabular}{lr}
+Skilled formal jobs created & 2.0 million\\
+Low-skilled formal jobs displaced & 1.4 million
+\end{tabular}
+\end{center}
+\bigskip
+What would we need to know before concluding that displaced workers benefited?
+\medskip
+These are estimated effects of industrial robots, not a forecast of generative AI employment effects.
+\dqBeamerSmallSource{FJ (2025), overview and World Bank Future Jobs report highlights; estimated effects, not matched individual transitions.}
+\end{frame}
+\begin{frame}{Tool: Reallocation and aggregate productivity}
+Recall Week 01: output per worker is $\theta=Y/L$.
+\bigskip
+For two sectors, with employment shares $s_A$ and $s_B$:
+\[
+\theta=s_A\theta_A+s_B\theta_B,\qquad s_A+s_B=1.
+\]
+Think of each sector's productivity weighted by its share of workers.
+\medskip
+At unchanged sector productivity, moving workers to a higher-productivity activity raises aggregate productivity.
+\end{frame}
+\begin{frame}{Worked example: A shift into productive work}
+\begin{center}
+\begin{tabular}{lrrr}
+ & Output/worker & Workers before & Workers after\\ \hline
+Agriculture & 2 & 80 & 60\\
+Industry & 6 & 20 & 40
+\end{tabular}
+\end{center}
+\[
+Y_0=80\times2+20\times6=280,
+\]
+\[
+Y_1=60\times2+40\times6=360.
+\]
+Twenty workers move; within-sector productivity is unchanged. Output rises through reallocation alone.
+\end{frame}
+\begin{frame}{What if the productive sector stops absorbing workers?}
+Suppose industry doubles output per worker, but can employ only 20 workers. The other 80 remain in agriculture.
+\[
+Y_2=80\times2+20\times12=400.
+\]
+\bigskip
+More aggregate output than in the reallocation example, but no movement into industrial jobs.
+\medskip
+Which development pathway is preferable? We need evidence on incomes, prices, distribution, and feasible alternatives.
+\end{frame}
+\begin{frame}{Boundary: Comparative advantage is not a jobs forecast}
+Our model identifies relative-cost opportunities, not the volume of demand or the distribution of gains.
+\bigskip
+\begin{enumerate}
+\item Trade volumes depend on demand, prices, and access.
+\item Worker transitions depend on skills, mobility, and institutions.
+\item Output gains need not become household income gains.
+\end{enumerate}
+\medskip
+FJ's historical evidence disciplines our conjectures; it does not establish that future AI will reproduce the same effects.
+\end{frame}
+%*********************************************************************%
+\section{FIVE \quad Compare, revise, synthesize}
+%*********************************************************************%
+% 135--165: 8 individual, 10 pairs, 7 feedback, 5 team formation.
+\begin{frame}{Guided application: Two development pathways}
+A labour-abundant economy has a growing export-services industry. A more advanced economy has scarce technical workers and an established manufacturing base.
+\bigskip
+Both can use the same AI tools.
+\begin{enumerate}
+\item Which relative costs would you compare to assess specialization?
+\item Which demand and employment observations would distinguish labour absorption from labour saving?
+\item What would falsify the claim that cheaper AI opens a broad-based development pathway?
+\end{enumerate}
+\textsl{8 min alone; 10 min in pairs; 7 min feedback.}
+\end{frame}
+\begin{frame}{Debrief: Do not confuse three economic properties}
+\begin{enumerate}
+\item Relative advantage: what can be produced at lower opportunity cost?
+\item Employment absorption: how much productive work is available, given output and task requirements?
+\item Development: who earns income and who can enter new activities?
+\end{enumerate}
+\bigskip
+No single export or productivity statistic settles all three questions.
+\end{frame}
+\begin{frame}{Country teams: Begin with diagnosis}
+Teams of four or five; confirm country allocation and contact details.
+\bigskip
+The next project milestone is Week 05: explain an observed development problem and an existing policy.
+\medskip
+No presentation or written product today. Keep the two priority sectors open until the diagnosis is clearer.
+\end{frame}
+% 165--180: 7 individual, 3 feedback, 2 closure, 3 anonymous check.
+\begin{frame}{Individual revision: A second AI shock}
+Return to the food/logistics example. B now reduces its logistics requirement from 3 to 1 hour, food unchanged.
+\begin{enumerate}
+\item Predict how the relative-cost ranking changes; check with one ratio.
+\item Does A's earlier increase in productivity disappear? Does its export expansion necessarily continue?
+\item Revise your explanation of the development pathway. Name one observation that could overturn it.
+\end{enumerate}
+\textsl{7 min independently.}
+\end{frame}
+\begin{frame}{A possible synthesis}
+B's new opportunity cost is $1/4$, below A's $1/2$.
+\bigskip
+A's productivity improvement remains, but its comparative advantage in logistics does not survive the second shock.
+\medskip
+Its actual exports and employment depend on demand, costs including AI inputs, and market access. We cannot infer a reversal of observed trade flows from these ratios alone.
+\end{frame}
+\begin{frame}{What we have learnt to do}
+\begin{enumerate}
+\item \dqBeamerHL{Capability:} Compare opportunity costs and reallocation effects.
+\item \dqBeamerHL{Mechanism:} Link uneven adoption to relative costs, specialization, and labour demand.
+\item \dqBeamerHL{Evidence:} Interpret FJ's employment patterns without treating robots as a forecast of AI.
+\item \dqBeamerHL{Application:} Recalculate relative advantage after a competitor adopts.
+\end{enumerate}
+\medskip
+Boundary: Neither relative advantage nor aggregate output establishes broad-based welfare.
+\end{frame}
+\begin{frame}{Anonymous check (3 min)}
+\begin{enumerate}
+\item What can you now apply independently?
+\item What remains analytically unclear?
+\item Which activities generated most learning relative to effort?
+\item What one change would most improve your learning?
+\end{enumerate}
+\medskip
+Week 04: individual exercise on Weeks 01--03. Use the ungraded practice case and supplied reference sheet. No additional submission.
+\end{frame}
+% Sources: GT https://www.nber.org/papers/w24254 ; FJ https://www.worldbank.org/en/region/eap/publication/future-jobs ; FJ ch.6 p.127 Fig.6.2.
+% eof PP5562-W03-comp-advantage-deck.tex

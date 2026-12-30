@@ -1,0 +1,359 @@
+% @(#) PP5562-W04-prod-diffusion-deck.tex
+% Tue 02 Feb 2027. Input fragment only; existing driver supplies setup.
+% 0--15 retrieval + Week 03 feedback; 15--65 teaching; 65--90 graded
+% individual exercise on Weeks 01--03 ONLY (15%); 90--100 break;
+% 100--135 comparison of studies and regional diffusion; 135--165 guided
+% application; 165--180 individual revision and synthesis.
+% Do not include live assessment questions or solutions in the public deck.
+% Distribute separate assessment and reference sheet at minute 65.
+%---------------------------------------------------------------------%
+\begin{frame}[plain]\titlepage\end{frame}
+\begin{frame}{What we want to be able to work out today}
+When do workplace gains become economy-wide gains?
+\bigskip
+\begin{enumerate}
+\item Distinguish a measured change from a causal effect.
+\item Interpret research designs and heterogeneous treatment effects.
+\item Aggregate conditional gains using appropriate weights.
+\item Distinguish a productivity level effect from sustained growth.
+\end{enumerate}
+\medskip
+The individual assessment today concerns Weeks 01--03, not the new tools of this lecture.
+\end{frame}
+%*********************************************************************%
+\section{ONE \quad Recall the analysis}
+%*********************************************************************%
+% 0--15: 6 min diagnostic, 5 min feedback, 4 min response to Week 03 check.
+\begin{frame}{Recall Week 03: A gain at home}
+AI makes an economy's export-services workers twice as productive. Its trading partner achieves the same proportional improvement in that sector. Manufacturing productivity is unchanged in both.
+\bigskip
+\begin{enumerate}
+\item Does the ranking of comparative advantage change in the labour-only model?
+\item If home output rises by half, what happens to labour hours?
+\item What would a before--after comparison fail to establish?
+\end{enumerate}
+\textsl{6 min independently.}
+\end{frame}
+\begin{frame}{Recall the analysis: Three separate conclusions}
+Both opportunity costs of services halve; the ranking is unchanged.
+\[
+L_1/L_0=1.5/2=0.75.
+\]
+Home labour hours fall by a quarter under the stated output response.
+\bigskip
+Observed output growth is not necessarily the effect of AI. We need a credible no-adoption counterfactual.
+\medskip
+Today we learn how researchers try to establish that missing comparison.
+\end{frame}
+\begin{frame}{Respond to the Week 03 anonymous check}
+% Instructor: replace verbal examples with actual aggregated feedback; no invented results.
+What can we already apply independently? What needs another worked example?
+\bigskip
+We will adjust explanations and scaffolding in response to your feedback. The assessment criteria remain as announced.
+\end{frame}
+%*********************************************************************%
+\section{TWO \quad Evidence and aggregation}
+%*********************************************************************%
+% 15--65: identification, BLR, heterogeneity, aggregation, level/growth.
+\begin{frame}{A large productivity gain: What exactly has been measured?}
+A support agent resolves more customer issues in an hour after receiving an AI assistant.
+\bigskip
+Before concluding that AI raises productivity, ask:
+\begin{enumerate}
+\item What is the output measure? Is quality comparable?
+\item What would have happened without the assistant?
+\item Who benefits? Can the result travel to other workplaces?
+\end{enumerate}
+\end{frame}
+\begin{frame}{Tool 1: A credible counterfactual}
+Recall Week 01: the causal effect compares an observed outcome with the outcome without treatment.
+\bigskip
+We cannot observe both for the same worker at the same time.
+\medskip
+A comparison group can approximate the missing outcome, but only under a defensible research design.
+\end{frame}
+\begin{frame}{Worked example: Selection and changing conditions}
+\begin{center}
+\begin{tabular}{lrr}
+Issues per hour & Before & After\\ \hline
+AI users & 10 & 14\\
+Comparison workers & 8 & 10
+\end{tabular}
+\end{center}
+\bigskip
+Users improved by 4; comparison workers by 2.
+\[
+(14-10)-(10-8)=2.
+\]
+If untreated trends would have been parallel in levels, the additional gain is 2 issues per hour. This is not established by the table.
+\end{frame}
+\begin{frame}{What the comparison assumes}
+\begin{itemize}
+\item Users and comparison workers would have had the same change without AI.
+\item No other differential change in case mix, training, or demand.
+\item No relevant spillover from treated to comparison workers.
+\end{itemize}
+\bigskip
+Different initial levels do not alone invalidate a comparison. Different counterfactual trends do.
+\medskip
+Look at pre-treatment trajectories; do not confuse similar pre-trends with proof.
+\end{frame}
+\begin{frame}{BLR: A real workplace study}
+Brynjolfsson, Li, and Raymond study a staggered introduction of a conversational assistant among 5,172 customer-support agents, most based in the Philippines.
+\bigskip
+The principal outcome: issues resolved per hour.
+\medskip
+Access to the assistant increases this measure by about 15\% on average in the published study.
+\dqBeamerSmallSource{BLR (2025), QJE 140(2), 889--942, doi:10.1093/qje/qjae044; published version, not the earlier NBER estimate.}
+\end{frame}
+\begin{frame}{BLR: How does staggered access help?}
+\begin{center}
+\begin{tikzpicture}[x=1.25cm,y=.7cm]
+\foreach \y/\lab/\s in {3/Early/1,2/Later/3,1/Not yet/5}{
+ \node[anchor=east] at (0,\y) {\lab};
+ \draw[dqMuted,line width=3pt] (0,\y)--(\s,\y);
+ \draw[dqAccent,line width=3pt] (\s,\y)--(5,\y);
+}
+\draw[->] (0,.25)--(5.3,.25) node[right] {Time};
+\node[dqMuted] at (1,-.35) {No access};
+\node[dqAccent] at (4,-.35) {Access};
+\end{tikzpicture}
+\end{center}
+Compare changes around access with appropriate not-yet-treated observations, accounting for common changes over time.
+\medskip
+Schematic, not the actual rollout calendar. Timing is not equivalent to random assignment.
+\end{frame}
+\begin{frame}{BLR: The average conceals heterogeneity}
+Less experienced and lower-skilled agents improve speed and quality most. Experienced, highly skilled agents gain little in speed and may lose some quality.
+\bigskip
+One mechanism: the assistant makes useful practices available to workers with less experience.
+\medskip
+What else could account for this pattern? Different case mix, tool use, or ceiling effects?
+\dqBeamerSmallSource{BLR (2025), results and heterogeneity; interpretation is a mechanism to investigate, not a proven universal explanation.}
+\end{frame}
+\begin{frame}{Tool 2: Aggregate with the right weights}
+Conjecture: if some firms gain 15\%, must the economy gain 15\%?
+\bigskip
+Let $s_i$ be each group's initial share of output and $g_i$ its proportional output change at fixed inputs.
+\[
+\frac{Y_1-Y_0}{Y_0}=\sum_i s_i g_i.
+\]
+Use a comparable, additive real-output measure. Do not sum gross sales and call them GDP.
+\end{frame}
+\begin{frame}{Worked example: The diffusion margin}
+Adopting firms account for one fifth of initial output. They achieve 15\% more output at unchanged inputs. Other firms are unchanged.
+\[
+0.20\times 0.15=0.03.
+\]
+Direct aggregate output gain: 3\%.
+\bigskip
+If the adopting segment accounts for half of output, the conditional gain is 7.5\%.
+\medskip
+Same workplace gain, different economic reach. Firm counts are not output weights.
+\end{frame}
+\begin{frame}{Heterogeneity changes the extrapolation}
+\begin{center}
+\begin{tabular}{lrr}
+Group & Initial output share & Conditional gain\\ \hline
+Established adopters & 20\% & 10\%\\
+New adopters & 30\% & 20\%\\
+Others & 50\% & 0\%
+\end{tabular}
+\end{center}
+\[
+0.2\times0.1+0.3\times0.2=0.08.
+\]
+Why might new adopters gain more? Why might they gain less?
+\medskip
+The numbers are supplied assumptions, not estimates from BLR.
+\end{frame}
+\begin{frame}{A level effect is not a growth-rate effect}
+\begin{center}
+\begin{tikzpicture}[x=.9cm,y=.65cm]
+\draw[->] (0,0)--(6,0) node[right] {Time};
+\draw[->] (0,0)--(0,4) node[above] {$\log Y$};
+\draw[dqMuted,thick] (0,.5)--(5,2);
+\draw[dqAccent,very thick] (0,.5)--(2,1.1)--(2,1.85)--(5,2.75);
+\draw[dqMuted,dashed] (2,1.1)--(5,3.6);
+\node[anchor=west] at (5,2.75) {Level};
+\node[anchor=west] at (5,3.6) {Growth};
+\end{tikzpicture}
+\end{center}
+One-off adoption can raise the level of output. Continued faster growth requires a continuing mechanism (e.g., innovation or diffusion).
+\end{frame}
+\begin{frame}{Boundary: What has been held fixed?}
+\begin{enumerate}
+\item Input quantities, service quality, and comparable output units.
+\item No price changes, competitive displacement, or spillovers.
+\item No additional input costs, including imported AI services.
+\end{enumerate}
+\bigskip
+An output gain is not necessarily a value-added gain, a domestic income gain, or a welfare gain.
+\end{frame}
+%*********************************************************************%
+\section{THREE \quad Individual analytical exercise I}
+%*********************************************************************%
+% 65--90: graded work, separate materials. No feedback or solutions now.
+\begin{frame}{Individual analytical exercise I (25 min)}
+\dqBeamerHL{15\% of course assessment. Weeks 01--03 only.}
+\bigskip
+Use the supplied case, reference sheet, and basic calculator. Work individually; no external resources, communication, or generative AI.
+\bigskip
+\begin{tabular}{lr}
+Choice and correct use of tools & 40\\
+Evidence, assumptions, counterfactual & 30\\
+Interpretation, limitations, clarity & 30
+\end{tabular}
+\medskip
+Show your reasoning; concise prose, tables, and calculations are welcome.
+\end{frame}
+\begin{frame}{Break (10 min)}
+Submit the assessment before leaving. Feedback will follow separately, before the next individual analytical assessment.
+\end{frame}
+%*********************************************************************%
+\section{FOUR \quad How far does the evidence travel?}
+%*********************************************************************%
+% 100--135: NI comparison, WB26, implications for diffusion.
+\begin{frame}{NI: A different research design in China}
+Ni et al. study an AI assistant for Alibaba after-sales chat support.
+\bigskip
+Access is randomly assigned at agent level in a four-week experiment. Agents may use, modify, or disregard suggestions.
+\medskip
+Compare outcomes of assigned-access and no-access groups: the effect of offering access, not automatically the effect of actual use.
+\dqBeamerSmallSource{NI (2026), Generative AI in Action, arXiv:2603.29888, November revision, working paper.}
+\end{frame}
+\begin{frame}{Why random assignment helps}
+If access is assigned randomly, the groups should be comparable on average before the intervention.
+\bigskip
+Differences after assignment can estimate the effect of access, subject to implementation and measurement.
+\medskip
+But workers who actually use the tool may differ from workers who choose not to. Comparing users with non-users reintroduces selection.
+\end{frame}
+\begin{frame}{NI: Speed is not the only outcome}
+\begin{itemize}
+\item Faster issue identification and shorter chats.
+\item Better subjective quality on average; no statistically significant average change in customer retrial rates.
+\item Lower performers gain most on important measures; top performers in this junior cohort show declines in quality.
+\end{itemize}
+\bigskip
+What happens if we evaluate productivity only through chat duration?
+\dqBeamerSmallSource{NI (2026), experimental results, arXiv:2603.29888. No significant effect is not proof of zero effect.}
+\end{frame}
+\begin{frame}{BLR and NI: What would we compare?}
+\small
+\begin{tabular}{p{.23\textwidth}p{.33\textwidth}p{.33\textwidth}}
+ & BLR & NI\\ \hline
+Assignment & Staggered access & Randomized access\\
+Setting & Technical support & E-commerce after-sales\\
+Outcome & Issues resolved/hour & Speed, ratings, retrials\\
+Heterogeneity & Larger novice gains & Larger low-performer gains
+\end{tabular}
+\normalsize
+\bigskip
+The studies speak to related mechanisms, but not identical estimands or populations.
+\medskip
+Do not average their results into a single AI productivity coefficient.
+\end{frame}
+\begin{frame}{External validity: When does the result travel?}
+A large platform has established workflows, data, training, and digital infrastructure.
+\bigskip
+Consider a small exporter with fragmented records and limited managerial time.
+\begin{enumerate}
+\item Can it adopt the same tool at comparable cost and quality?
+\item Does it have the same task mix and scope for learning?
+\item Can it sell additional output?
+\end{enumerate}
+\medskip
+A credible local effect does not establish a credible effect elsewhere.
+\end{frame}
+\begin{frame}{WB26: The adoption margin in East Asia and Pacific}
+
+Why might a technology that raises productivity substantially
+in one workplace remain little used elsewhere?
+
+\medskip
+
+\begin{enumerate}
+\item Individual AI use is rising, but remains uneven across economies.
+\item Individual use need not entail organizational adoption by firms.
+\item Firms report costs, knowledge, data, and other barriers to adoption.
+\end{enumerate}
+
+\medskip
+
+Consider Thailand and the United States (Fig.~2.5).
+Are their different adoption rates evidence of different
+technological opportunities or different economic conditions?
+
+\medskip
+
+\dqBeamerSmallSource{WB26 (October 2026),
+Riding the AI Wave, pp.~55--56, 58--63; especially Fig.~2.5, p.~62.}
+
+\end{frame}
+
+
+\begin{frame}{Why diffusion can change convergence}
+Two economies have the same potential gain from a given AI application.
+\bigskip
+One has firms able to adopt across much of its output; the other has only a few capable leading firms.
+\medskip
+Even identical gains conditional on use can generate unequal aggregate gains. Adoption and adaptation can matter more than frontier invention.
+\bigskip
+Next week: what limits the return to cheaper intelligence?
+\end{frame}
+%*********************************************************************%
+\section{FIVE \quad Apply, compare, revise}
+%*********************************************************************%
+% 135--165: 10 alone, 12 paired, 8 feedback.
+\begin{frame}{Guided application: A regional extrapolation}
+An export-support industry accounts for one quarter of an economy's real output. Half of that industry's output is produced by firms able to use AI. Assume a 20\% gain at fixed inputs in those firms.
+\bigskip
+\begin{enumerate}
+\item Conjecture: is the economy-wide direct gain nearer 20\% or 2\%?
+\item Calculate the conditional gain. What if the capable share doubles?
+\item Explain two reasons this result might not be a causal national productivity effect.
+\end{enumerate}
+\textsl{10 min alone; 12 min in pairs; 8 min feedback.}
+\end{frame}
+\begin{frame}{Feedback: Work out the relevant denominator}
+Initially affected output share: one quarter of one half = one eighth.
+\[
+0.25\times0.5\times0.20=0.025.
+\]
+Direct gain: 2.5\%. If the capable share doubles, 5\%, holding everything else fixed.
+\bigskip
+The estimated workplace gain may not travel. Adoption may require other inputs; prices, demand, and firm entry can change. This is a conditional accounting illustration, not a national causal estimate.
+\end{frame}
+% 165--180: 10 min revision, 3 feedback, 2 closure.
+\begin{frame}{Individual revision: What if the gain is selective?}
+Return to the previous case. Newly capable firms face more difficult tasks and gain only half as much as the initial adopters. Initial adopters' gain remains unchanged.
+\begin{enumerate}
+\item Predict whether the earlier 5\% extrapolation is too high or too low.
+\item Calculate the revised direct gain.
+\item Explain why neither the revised gain nor the workplace evidence establishes sustained national growth. Name one observation that would change your conclusion.
+\end{enumerate}
+\textsl{10 min independently.}
+\end{frame}
+\begin{frame}{A possible synthesis}
+Initial adopters contribute 2.5\%; newly capable firms contribute 1.25\%.
+\[
+2.5\%+1.25\%=3.75\%.
+\]
+\bigskip
+More adoption raises the direct gain, but the constant-effect extrapolation was too optimistic.
+\medskip
+We need evidence on realized outcomes among new adopters, costs, and whether gains continue. Neither the level effect nor the hypothetical adoption share is a growth forecast.
+\end{frame}
+\begin{frame}{What we have learnt to do}
+\begin{enumerate}
+\item \dqBeamerHL{Capability:} Evaluate counterfactuals and aggregate conditional gains.
+\item \dqBeamerHL{Mechanism:} Separate workplace productivity from adoption, diffusion, and economy-wide outcomes.
+\item \dqBeamerHL{Evidence:} Compare staggered and randomized access, heterogeneity, and quality measures.
+\item \dqBeamerHL{Application:} Revise an extrapolation when adoption and treatment effects differ.
+\end{enumerate}
+\medskip
+Boundary: Local effects and weighted accounting do not establish national causal effects or sustained growth.
+\end{frame}
+% Sources: BLR doi:10.1093/qje/qjae044 ; NI https://arxiv.org/abs/2603.29888 ; WB26 https://www.worldbank.org/en/publication/east-asia-and-pacific-economic-update .
+% eof PP5562-W04-prod-diffusion-deck.tex
