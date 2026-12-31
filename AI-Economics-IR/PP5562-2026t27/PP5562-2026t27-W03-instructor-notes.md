@@ -24,9 +24,9 @@ The first two lectures established that productivity, output, employment, and we
 
 ## 2. Preparation and readings
 
-The active syllabus assigns **19 pages**: GT pp. 6–10 and 16–20 (10 pages); FJ pp. 121–129 (9 pages). Use the pagination of the assigned editions, not that of a later book chapter or a PDF viewer's absolute page count.
+The active syllabus assigns **19 pages**: GT printed pp. 463–465, 468–472, 480–481 (10 pages); FJ pp. 121–129 (9 pages). Use the pagination of the assigned editions, not PDF viewer page counts.
 
-- **GT:** Avi Goldfarb and Daniel Trefler (2018), *AI and International Trade*, NBER Working Paper 24254. [Paper page](https://www.nber.org/papers/w24254), [DOI](https://doi.org/10.3386/w24254). Bring the three organizing mechanisms into the lecture: scale, competition, and knowledge creation/diffusion. The two-sector Ricardian calculation is our pedagogical starting point, not the authors' complete model of AI trade.
+- **GT:** Avi Goldfarb and Daniel Trefler (2019), *Artificial Intelligence and International Trade*, in Agrawal, Gans, and Goldfarb (eds.), *The Economics of Artificial Intelligence: An Agenda*, pp. 463–492. [Published chapter](https://www.nber.org/chapters/c14012). Bring the three organizing mechanisms into the lecture: scale, competition, and knowledge creation/diffusion. The two-sector Ricardian calculation is our pedagogical starting point, not the authors' complete model of AI trade.
 - **FJ:** Omar Arias, Daisuke Fukuzawa, Duong Trung Le, and Aaditya Mattoo (2025), *Future Jobs: Robots, Artificial Intelligence, and Digital Platforms in East Asia and Pacific*, World Bank. [Report page](https://www.worldbank.org/en/region/eap/publication/future-jobs). The assigned chapter examines technology, jobs, and structural transformation. Use the discussion accompanying Figure 6.2, especially printed p. 127, to interrogate why industrial employment shares have risen in some developing EAP economies even with rapid robot adoption. The overview's estimated employment effects by skill group are instructor-supplied supplementary evidence, not additional required reading.
 
 Give students the short independent practice case in Section 8 below and a reference sheet (Section 9), for use within normal preparation time before Week 04. Do not require a submission, additional research, or a team product. Confirm team allocations before or at the end of this class. If enrolment is unsettled, announce provisional allocations and resolve changes after class, rather than use analytical teaching time to negotiate groups.
@@ -44,6 +44,8 @@ A firm halves the human time needed per case, while output rises by half.
 This deliberately uses no wage table or multiple scenario calculations. We are checking whether students have internalized Week 02's relationship and can use it without reproducing the entire previous example.
 
 ### 8–15: Instructor feedback
+
+Sample one short answer verbally or through an ungraded Canvas thread after independent work; choose according to enrolment. No duplicate reports.
 
 If the output multiplier is 1.5 and the human-time multiplier is 0.5, the labour-hours multiplier is 0.75. Labour hours fall by one quarter. Output would have to double merely to restore the initial hours, assuming unchanged human tasks per unit.
 
@@ -87,6 +89,8 @@ Now let B also adopt, reducing its service requirement from 2 to 1 hour. B's opp
 Ask students what happens if every sector becomes twice as productive in both economies. All the opportunity-cost ratios are unchanged. This is the conceptual point we return to next week: absolute gains do not by themselves establish changes in relative opportunities. Different sectoral rates of technological progress matter.
 
 ### 50–65: Bring GT into the analysis
+
+Use the new cluster-policy frame within this block: distinguish local knowledge spillovers from international diffusion, using pp. 480–481. Ask who benefits, what firms would have done without support, and why the state needs autonomy and embeddedness. No extra reading or time block.
 
 GT is valuable because it goes beyond a fixed-coefficient classroom model. The paper emphasizes three forces that help determine comparative advantage rather than take it as given:
 
@@ -153,6 +157,8 @@ Recall Week 01: θ = Y/L. In a two-sector economy, aggregate output per worker i
 Initial output = 80 × 2 + 20 × 6 = 280. After reallocation = 60 × 2 + 40 × 6 = 360. At fixed sector-specific productivities, relocating 20 workers raises output by 80 units. This example assumes comparable real output units; it does not establish why workers can move, whether wages reflect average product, or whether moving workers changes each sector's productivity.
 
 ### 125–135: A different development mechanism
+
+Revisit W01 chain after the two paths: skills, standards, and market access can change relative costs; training and mobility affect worker transitions. Ask whether a policy that raises export output also improves household income; do not prescribe a national strategy yet.
 
 Suppose industry doubles output per worker to 12, but employs only 20 people. The remaining 80 are still in agriculture. Aggregate output becomes 80 × 2 + 20 × 12 = 400. It exceeds the reallocation outcome of 360 without any movement into industrial jobs.
 
@@ -227,7 +233,7 @@ The assessment rubric is the announced 40/30/30: choice and correct use of tools
 ## 10. Instructor production checklist
 
 - Keep questions visible before showing answers. Release the complete instructor deck only after the class, or provide a student version without feedback frames in advance.
-- Use the actual FJ chapter reading and the GT working-paper edition. The figures in the worked model are illustrative; FJ observations and estimates are explicitly attributed.
+- Use the actual FJ chapter reading and the GT published chapter. The figures in the worked model are illustrative; FJ observations and estimates are explicitly attributed.
 - Team allocations should be ready before the class. Protect the 16-minute individual application and the final anonymous check.
 - After Week 03, adjust Week 04 scaffolding in light of the anonymous check. Preserve the syllabus's assessment conditions and criteria.
 - No additional graded work, new readings, or formal team milestones introduced.

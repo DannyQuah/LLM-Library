@@ -220,7 +220,7 @@ Ni et al. study an AI assistant for Alibaba after-sales chat support.
 Access is randomly assigned at agent level in a four-week experiment. Agents may use, modify, or disregard suggestions.
 \medskip
 Compare outcomes of assigned-access and no-access groups: the effect of offering access, not automatically the effect of actual use.
-\dqBeamerSmallSource{NI (2026), Generative AI in Action, arXiv:2603.29888, November revision, working paper.}
+\dqBeamerSmallSource{NI (2026), Generative AI in Action, arXiv:2603.29888v3, working paper.}
 \end{frame}
 \begin{frame}{Why random assignment helps}
 If access is assigned randomly, the groups should be comparable on average before the intervention.
@@ -237,7 +237,7 @@ But workers who actually use the tool may differ from workers who choose not to.
 \end{itemize}
 \bigskip
 What happens if we evaluate productivity only through chat duration?
-\dqBeamerSmallSource{NI (2026), experimental results, arXiv:2603.29888. No significant effect is not proof of zero effect.}
+\dqBeamerSmallSource{NI (2026), experimental results, arXiv:2603.29888v3. No significant effect is not proof of zero effect.}
 \end{frame}
 \begin{frame}{BLR and NI: What would we compare?}
 \small
@@ -293,6 +293,25 @@ Riding the AI Wave, pp.~55--56, 58--63; especially Fig.~2.5, p.~62.}
 \end{frame}
 
 
+\begin{frame}{Recall the causal chain: learning and diffusion}
+\begin{center}
+\begin{tikzpicture}[scale=0.80,transform shape]
+\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (t) at (0,0) {Technology\\access};
+\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (a) at (3.2,0) {Economically\\viable adoption};
+\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (p) at (6.4,0) {Productivity\\and output};
+\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (w) at (9.6,0) {Household\\welfare};
+\draw[->,thick,dqMuted] (t)--(a);
+\draw[->,thick,dqAccent] (a)--(p);
+\draw[->,thick,dqMuted] (p)--(w);
+\node[align=center] (s0) at (2.6,-1.6) {Shared inputs,\\firm capability};
+\draw[->,dqAccent] (s0)--(a);
+\node[align=center] (s1) at (7.9,-1.6) {Quality, income,\\public value};
+\draw[->,dqAccent] (s1)--(w);
+\end{tikzpicture}
+\end{center}
+\medskip
+How would an agency establish that its programme caused productive adoption rather than simply count recipients?
+\end{frame}
 \begin{frame}{Why diffusion can change convergence}
 Two economies have the same potential gain from a given AI application.
 \bigskip
@@ -343,7 +362,7 @@ Initial adopters contribute 2.5\%; newly capable firms contribute 1.25\%.
 \bigskip
 More adoption raises the direct gain, but the constant-effect extrapolation was too optimistic.
 \medskip
-We need evidence on realized outcomes among new adopters, costs, and whether gains continue. Neither the level effect nor the hypothetical adoption share is a growth forecast.
+We need evidence on realized outcomes among new adopters, costs, and whether gains continue. Neither the level effect nor the assumed adoption share is a growth forecast.
 \end{frame}
 \begin{frame}{What we have learnt to do}
 \begin{enumerate}

@@ -7,10 +7,10 @@
 %---------------------------------------------------------------------%
 % TEACHING PLAN (minutes elapsed in the 180-minute class)
 % 0--15     Retrieval of Week 01; independent diagnostic and debrief.
-% 15--65    New mechanism, cost threshold, worked example, ILO evidence.
+% 15--65    New mechanism (AR/ARC), cost threshold, worked example, ILO evidence.
 % 65--90    New individual problem (16 min); feedback (9 min).
 % 90--100   Break.
-% 100--135  Philippine evidence, measurement, second worked example.
+% 100--135  Philippine exposure, ARJ evidence, measurement, second worked example.
 % 135--165  Guided paired application: individual preparation 10 min,
 %           compare 12 min, instructor debrief 8 min.
 % 165--180  Quiet individual revision and synthesis (10 min),
@@ -154,7 +154,7 @@ Consider an employee in a business-services firm.
  The forces can operate simultaneously. Their relative magnitude
  is an economic question, not a technological prediction.
 
-\dqBeamerSmallSource{AR: Acemoglu and Restrepo (2018), NBER WP 24196.
+\dqBeamerSmallSource{AR: Acemoglu and Restrepo (2019), JEP 33(2), 3--30.
  Our classroom model is a partial-equilibrium illustration, not their
  full task-based model.}
 \end{frame}
@@ -162,6 +162,16 @@ Consider an employee in a business-services firm.
 %---------------------------------------------------------------------%
 % FRAME: causal chain, not a claim of automatic progression.
 %---------------------------------------------------------------------%
+\begin{frame}{Who determines the direction of technology?}
+ARC: private incentives need not coincide with social returns.
+\begin{itemize}
+\item A tax concession for machines reduces the private AI fee.
+\item Training can reduce review time or enable new human tasks.
+\item Firms may prefer labour-saving technology even when the social value of new tasks is higher.
+\end{itemize}
+Which link in the development chain changes? What information does the state need?
+\dqBeamerSmallSource{ARC (2019), pp.~198--200; instructor-supplied.}
+\end{frame}
 \begin{frame}{Four separate margins}
 
 \begin{center}
@@ -579,6 +589,14 @@ labour force data (Q1-2024).
 %---------------------------------------------------------------------%
 % FRAME: evidence boundary, same analytical chain as earlier
 %---------------------------------------------------------------------%
+\begin{frame}{ARJ: Robots and employment in the United States}
+US commuting zones, 1990--2007: exposure varies with initial industry composition and industry robot adoption.
+\medskip
+The estimated local employment-to-population effect is $-0.39$ percentage points per additional robot per thousand workers; wages fall $0.77\%$.
+\medskip
+What comparison makes this evidence credible? Why need these effects not travel to Asian GenAI services?
+\dqBeamerSmallSource{ARJ (2020), pp.~2190--2192; local effects, not aggregate estimates.}
+\end{frame}
 \begin{frame}{Where do these estimates enter our analysis?}
 
 \begin{columns}[T,onlytextwidth]
@@ -712,6 +730,25 @@ Use the two wage environments from the second worked example.
 %---------------------------------------------------------------------%
 % FRAME: guided debrief
 %---------------------------------------------------------------------%
+\begin{frame}{Recall the causal chain: incentives and tasks}
+\begin{center}
+\begin{tikzpicture}[scale=0.80,transform shape]
+\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (t) at (0,0) {Technology\\access};
+\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (a) at (3.2,0) {Economically\\viable adoption};
+\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (p) at (6.4,0) {Productivity\\and output};
+\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (w) at (9.6,0) {Household\\welfare};
+\draw[->,thick,dqAccent] (t)--(a);
+\draw[->,thick,dqMuted] (a)--(p);
+\draw[->,thick,dqMuted] (p)--(w);
+\node[align=center] (s0) at (2.4,-1.6) {Tax, training,\\access rules};
+\draw[->,dqAccent] (s0)--(a);
+\node[align=center] (s1) at (7.8,-1.6) {New tasks,\\worker transitions};
+\draw[->,dqAccent] (s1)--(w);
+\end{tikzpicture}
+\end{center}
+\medskip
+A higher adoption rate is not necessarily a higher social return. Who benefits from the policy?
+\end{frame}
 \begin{frame}{Debrief: Do not jump from adoption to policy}
 
 \begin{itemize}
@@ -797,9 +834,9 @@ Return to your Viet Nam answer. At 9,000 cases/month, suppose a
 
 %---------------------------------------------------------------------%
 % Sources (retain these references with the source fragment)
-% AR: Daron Acemoglu and Pascual Restrepo (2018), Artificial Intelligence,
-% Automation and Work, NBER WP 24196, doi:10.3386/w24196.
-% https://www.nber.org/papers/w24196
+% AR: Acemoglu and Restrepo (2019), JEP 33(2), 3--30.
+% ARC: https://www.nber.org/chapters/c14027
+% ARJ: JPE 128(6), 2188--2244.
 % ILO: Pawel Gmyrek et al. (2025), Generative AI and Jobs: A Refined Global
 % Index of Occupational Exposure, ILO WP 140, doi:10.54394/HETP0387.
 % https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure

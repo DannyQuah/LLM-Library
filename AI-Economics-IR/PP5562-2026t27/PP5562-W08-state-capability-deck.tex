@@ -1,0 +1,128 @@
+% @(#) PP5562-W08-state-capability-deck.tex
+% 2027.03.09. State capability and accountable implementation. Existing driver supplies all definitions.
+% 0--15 retrieval; 15--65 teaching; 65--90 individual practice and feedback;
+% 90--100 break; 100--135 evidence and further analysis; 135--165 guided; 165--180 revision.
+% Do not show solutions before independent work.
+\begin{frame}[plain]\titlepage\end{frame}
+\begin{frame}{What we want to be able to work out today}
+Can AI change what governments can know and do without weakening their capacity to govern?
+\bigskip
+Map implementation chains, information asymmetry, evaluation design, human authority, and contestability.
+\medskip
+\textsl{Boundary:} Better prediction or higher yield need not establish better public outcomes.
+\end{frame}
+%*********************************************************************%
+\section{ONE \quad Recall the analysis}
+% 0--15
+\begin{frame}{Recall Week 07}
+An agency receives a bonus for number of firms enrolled in an AI scheme. What might it do? What evidence is missing?
+\end{frame}
+\begin{frame}{Feedback}
+It may target easy-to-enrol firms rather than those with additional gains. Distinguish the public objective, agency metric, and causal comparison.
+\medskip How can AI change the agency's information without changing its incentives?
+\end{frame}
+%*********************************************************************%
+\section{TWO \quad Implementation and evidence}
+% 15--65
+\begin{frame}{The state as user, not only regulator}
+An AI system forecasts where services are needed. Someone must verify records, allocate staff, deliver services, resolve errors, and evaluate outcomes.
+\bigskip Which activity is actually improved?
+\end{frame}
+\begin{frame}{Tool: An implementation chain}
+\begin{center}\begin{tikzpicture}[scale=.83,transform shape]\node[draw,rounded corners,align=center] (d) at (0,0) {Data\\and model};\node[draw,rounded corners,align=center] (a) at (3,0) {Agency\\decision};\node[draw,rounded corners,align=center] (f) at (6,0) {Frontline\\delivery};\node[draw,rounded corners,align=center] (h) at (9,0) {Household\\outcome};\draw[->,thick] (d)--(a);\draw[->,thick] (a)--(f);\draw[->,thick] (f)--(h);\end{tikzpicture}\end{center} At each arrow: information, authority, incentive, capacity, and error correction.
+\end{frame}
+\begin{frame}{WB: Data as an organizational complement}
+Usable records require quality, access arrangements, interoperability, and governance. More data do not automatically improve administrative decisions.
+\bigskip Who can correct a mistaken record?
+\dqBeamerSmallSource{WB (2025), pp. 57--68.}
+\end{frame}
+\begin{frame}{H: Governance and objectives}
+He connects China's digital infrastructure with industrial and social governance objectives. Better information can support public services or expand administrative control.
+\bigskip Whose objective is being optimized, and what limits its use?
+\dqBeamerSmallSource{H, pp. 958--962.}
+\end{frame}
+\begin{frame}{PUNE: An actual public health intervention}
+Four TB units in Pune district. AI-guided microplans prioritize areas using notification data. Frontline teams screen and refer; the system does not diagnose patients.
+\medskip Compare an earlier routine campaign in the same units.
+\dqBeamerSmallSource{PUNE (2026), medRxiv preprint, doi:10.64898/2026.11.11.26367599.}
+\end{frame}
+\begin{frame}{PUNE: Work with the denominator}
+\begin{center}\begin{tabular}{lrr}&AI-guided&Earlier routine\\\hline Screened&66,095&177,322\\Confirmed pulmonary TB&10&9\\All forms detected&15&32\end{tabular}\end{center} Is the first campaign more effective? Conjecture before calculating.
+\dqBeamerSmallSource{PUNE, abstract and Results.}
+\end{frame}
+\begin{frame}{Feedback: Yield and totals answer different questions}
+Confirmed yield per 10,000 screened: about 1.51 versus 0.51. Number needed to screen: about 6,610 versus 19,702.\medskip More confirmed cases per person screened; 10 versus 9 confirmed in total. All-forms counts 15 versus 32. Not the same measure.
+\end{frame}
+\begin{frame}{PUNE: What makes the comparison difficult?}
+Earlier routine campaign: Dec 2024--Jan 2025. AI campaign: Apr--May 2026. Earlier campaign had mobile X-ray; screening and testing differ.
+\bigskip Which missing comparison would establish the effect of targeting itself?
+\dqBeamerSmallSource{PUNE, Methods and Results; nonrandomized comparison.}
+\end{frame}
+\begin{frame}{Cost and uncertainty}
+Reported cost per confirmed case 66\% lower, calculated from programme unit screening costs. Confirmed yield rate ratio 2.98 (95\% CI 1.09--8.29).
+\medskip What costs, detection coverage, and uncertainty matter for scaling?
+\dqBeamerSmallSource{PUNE, abstract and outcomes.}
+\end{frame}
+\begin{frame}{The state in the causal chain}
+\dqDevelopmentChain[3]
+  {Data and frontline implementation}
+  {Access, quality, accountability}
+\medskip
+An accurate score has public value only through decisions, delivery, and outcomes.
+\end{frame}
+%*********************************************************************%
+\section{THREE \quad Work it out independently}
+% 65--90
+\begin{frame}{New case: Public service outreach}
+Two district offices process applications. Office A uses AI priority lists: 400 contacts, 80 completed eligible cases. Office B: 800 contacts, 120 completed eligible cases. A also received extra trained staff. \begin{enumerate}
+\item Compare completion yield and total completions.
+\item Can the difference be attributed to AI?
+\item Specify one missing group or quality outcome and a credible comparison.
+\end{enumerate}
+\end{frame}
+\begin{frame}{Feedback}
+A: 20\% yield, 80 completions. B: 15\%, 120. Higher yield does not imply higher total reach. Staffing confounds attribution. Compare concurrent like-for-like offices, with common eligibility and staffing, track missed eligible applicants and quality.
+\end{frame}
+\begin{frame}{Break (10 min)}
+
+\end{frame}
+%*********************************************************************%
+\section{FOUR \quad Accountable implementation}
+% 100--135
+\begin{frame}{Who decides?}
+The model supplies a priority recommendation. A designated officer decides resource allocation; frontline staff can flag errors.
+\bigskip Human responsibility must be operational, not merely stated.
+\end{frame}
+\begin{frame}{Contestability and information}
+A household omitted from the priority list may have no route to correction. Notification records may reflect prior service access.
+\bigskip Can the system detect people whose needs were previously invisible?
+\end{frame}
+\begin{frame}{Evaluation design}
+Compare concurrent units with similar equipment, staffing, eligibility, and measurement. If feasible, randomize rollout across units; monitor spillovers.
+\medskip Evaluate total reach, yield, cost, equity, errors, and downstream outcomes.
+\end{frame}
+\begin{frame}{A stop or revision rule}
+Pre-specify unacceptable missed cases or error disparities, an independent review, a fallback process, and who can suspend the system.
+\bigskip Do not optimize one administrative metric at the expense of the public objective.
+\end{frame}
+%*********************************************************************%
+\section{FIVE \quad Apply, compare, revise}
+% 135--165 team milestone; 165--180 private revision
+\begin{frame}{Team milestone 2: Institutional feasibility}
+\begin{enumerate}
+\item Individually compare existing policy and one alternative.
+\item Map agency, information, incentives, capacity, and implementation steps.
+\item Specify evaluation comparison, accountability, and a revision condition.
+\end{enumerate}
+\textsl{Confidential team check separately; no polished submission.}
+\end{frame}
+\begin{frame}{Discussion: One implementation risk}
+Identify the most consequential unresolved institutional assumption. Share one contrasting view, not a presentation. What would the agency need to learn?
+\end{frame}
+\begin{frame}{Individual revision}
+Suppose the outreach system misses eligible applicants who have no digital records. Does higher observed yield still establish success? Redesign one step.
+\end{frame}
+\begin{frame}{Feedback and closure}
+Add an alternative access channel, independent audit of omitted cases, human correction, and concurrent comparison.
+\bigskip We can now trace implementation, distinguish indicators from outcomes, and propose accountable evaluation. W09 assesses Weeks 04--08 tools.
+\end{frame}

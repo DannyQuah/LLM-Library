@@ -113,7 +113,7 @@ Most weekly exercises are formative. No standing weekly presentations.
  No technical AI or programming prerequisite.
 \medskip
 \textsl{Read the assessment instructions and rubrics in the syllabus.}
-% Instructor: point to memo due Friday W06, White Paper Friday W12;
+% Instructor: point to W0 announcements and White Paper Friday W12;
 % team formation W03, anonymous feedback W03 and W06.
 \end{frame}
 
@@ -227,23 +227,11 @@ Calling a state developmental does not establish that it solved the
 
 %---------------------------------------------------------------------%
 \begin{frame}{From a narrative to a causal chain}
-\begin{center}
-\begin{tikzpicture}[scale=0.86,transform shape]
-\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (t) at (0,0) {Technology\\access};
-\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (a) at (3.2,0) {Economically\\viable adoption};
-\node[draw=dqMuted!60,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (p) at (6.4,0) {Productivity\\and output};
-\node[draw=dqAccent,rounded corners,align=center,minimum width=2.5cm,minimum height=0.85cm] (w) at (9.6,0) {Household\\welfare};
-\draw[->,thick,dqAccent] (t)--(a);
-\draw[->,thick,dqAccent] (a)--(p);
-\draw[->,thick,dqAccent] (p)--(w);
-\node[align=center] (c) at (3.2,-1.5) {Skills, capital,\\institutions};
-\node[align=center] (d) at (8,-1.5) {Employment, prices,\\income distribution};
-\draw[->] (c)--(a);
-\draw[->] (d)--(w);
-\end{tikzpicture}
-\end{center}
+\dqDevelopmentChain
+  {Skills, capital, state coordination}
+  {Employment, prices, public services, income}
 \bigskip
-For each arrow: What mechanism? Under what assumption? What evidence?
+For each arrow: What mechanism? What evidence? How might the state strengthen or weaken it?
 \medskip
 \textsl{A diagram organizes hypotheses. It does not establish causation.}
 \end{frame}

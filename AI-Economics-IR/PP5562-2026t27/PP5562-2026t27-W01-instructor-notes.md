@@ -1,6 +1,6 @@
 ---
-fileName: PP5562-2026t27-bck-W01-DQ.md
-Last-edited: 2026.12.28.1243.Mon -- Danny Quah ( dq @ msm3u-202603.local )
+fileName: PP5562-2026t27-W01-instructor-notes.md
+Last-edited: 2026.12.31
 Type: Event | Person | Notes | Publication | Log | Misc | Report
 Tags:
   - worldOrder
@@ -9,21 +9,12 @@ Tags:
   - ChinaUS
   - economicDiplomacy
 Created: 2026.12.28.1243.Mon -- Danny Quah ( dq @ msm3u-202603.local )
-title: PP5562-2026t27-bck-W01-DQ
+title: PP5562-2026t27-W01-instructor-notes
 ---
-2026.12.27.2149.Sun LLM Prompt // (...) To check further our current process, produce for Week 01 what you have earlier done for Week 02, i.e., the presentation deck latex input file, and clarifying either in the deck or in instructor notes our usual weekly list of Question; Analytical tool; Mechanism, evidence, and worked example; Independent application and check; and Boundary. Provide also in this textbox the notes, cases, and questions as appropriate on the items in "Weekly workflow" from the syllabus-contents document.  
 
-37@ // # **PP5562 — Week 01. Asia's development bargain**
+# PP5562 — Week 01. Asia's development bargain
 
-**Tuesday, 12 January 2027**
-
-Download PP5562-W01-Asia-bargain-deck.tex
-
-The deck contains 31 explicit frames, including the individual exercises, worked solutions, discussion breaks, and instructor timing comments. It is a LaTeX input fragment, with no additional preamble, package declarations, or external graphics required.
-
-Week 01 has a particular responsibility in our new pedagogical architecture. It must do more than introduce the course's intellectual ambition and motivate the subject. It must give students their first transferable analytical instruments, which we can legitimately expect them to retrieve and reuse in Week 02.
-
-I have therefore resisted making this opening lecture an extended survey of Asian economic development. Instead, the historical development experience supplies the material on which students learn to exercise economic and political-economy reasoning.
+2027.01.12 | 180 minutes. Instructor notes; refer to W0 for administrative announcements.
 
 ## **1. The intellectual objectives for Week 01**
 
@@ -80,7 +71,7 @@ A country adopts a new technology. Output per worker rises, but fewer people are
 - Must household living standards improve? Why or why not?
 - What observation would help establish that the technology, rather than another change, caused the outcome?
 
-Students work independently, without consulting external sources. There are no marks.
+Students work independently, without consulting external sources. There are no marks. Sample two answers verbally or use a brief Canvas response after quiet work; do not require both. See W0 for the response protocol.
 
 I would ask students explicitly to write down what they cannot yet work out, as well as what they can.
 
@@ -110,7 +101,7 @@ The student's undertaking is to apply those instruments independently and revise
 
 The White Paper integrates these capabilities later in the semester. It does not substitute for their acquisition.
 
-The deck also presents the five assessment components and their weights, making the 70:30 individual-to-collective assessment balance visible from the outset.
+The deck presents the 65:35 individual-to-collective assessment balance: W04 and W09 15% each, W12 individual 35%, White Paper 25%, defence 10%. Refer to W0 for announcements; no individual memo.
 
 ## **4. Minutes 15–65: Instructor-led teaching and worked examples**
 
@@ -125,24 +116,12 @@ I would juxtapose two contrasting development experiences: Korea and Viet Nam.
 | Development status               | High-income, innovation-driven economy                                         | Upper-middle-income classification from July 2026                            |
 | Life expectancy, 2024            | 84 years                                                                       | 75 years                                                                     |
 
-Sources: World Bank country overviews and World Development Indicators.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.worldbank.org\&sz=32)
-
-World Bank Group+2
-
-
+Sources: World Bank country overviews and World Development Indicators.
 
 Two further observations help us connect economic growth to development:
 
 - Korea's real GDP grew by an annual average of 5.6% between 1980 and 2024.
-- In Viet Nam, the World Bank's poverty decomposition attributes nearly all poverty reduction between 2010 and 2020 to rising labour income from manufacturing and services.&#x20;
-
-  [image](https://www.google.com/s2/favicons?domain=https://www.worldbank.org\&sz=32)
-
-  World Bank Group+1
-
-
+- In Viet Nam, the World Bank's poverty decomposition attributes nearly all poverty reduction between 2010 and 2020 to rising labour income from manufacturing and services.
 
 The second observation is especially important for our course. It suggests that productive employment was not simply a consequence of Asian development. It was one of the mechanisms through which growth improved people's lives.
 
@@ -174,7 +153,7 @@ Individually sensible decisions might therefore lead to collectively inferior ou
 
 A capable state might help resolve the resulting coordination problem.
 
-This supplies an economic interpretation of the developmental state's role, which can then be connected to Evans and Heller's account of state capabilities and the relationship between state organizations and society.&#x20;
+This supplies an economic interpretation of the developmental state's role, which can then be connected to Evans and Heller's account of state capabilities and the relationship between state organizations and society.
 
 [image](https://www.google.com/s2/favicons?domain=https://oup.silverchair-cdn.com\&sz=32)
 
@@ -201,7 +180,7 @@ Teach students to turn a narrative into a sequence of propositions that they can
 
 The stylized argument is:
 
-Technology access → Economically viable adoption → Productivity and output → Household income → Welfare.
+Technology access → Economically viable adoption → Productivity and output → Household welfare (through employment, prices, income distribution, and public services). State capability and incentives affect each link; an intervention can weaken a link too.
 
 For each arrow, students should learn to ask three questions:
 
@@ -234,15 +213,15 @@ Let \\(Y\\) denote real output and \\(L\\) denote employment.
 
 Define labour productivity:
 
-\\[ p=\frac{Y}{L}. \\]
+$$ \theta=\frac{Y}{L}. $$
 
 Then
 
-\\[ Y=\frac{Y}{L}L=pL. \\]
+$$ Y=\frac{Y}{L}\times L=\theta L. $$
 
 Consequently, between two periods,
 
-\\[ \frac{Y_1}{Y_0} = \frac{p_1}{p_0} \frac{L_1}{L_0}. \\]
+$$ \frac{Y_1}{Y_0} = \frac{\theta_1}{\theta_0}\times\frac{L_1}{L_0}. $$
 
 This is an identity. It does not depend on any particular theory of economic behaviour.
 
@@ -258,7 +237,7 @@ Productivity increases by 20%. Employment declines by 10%.
 
 Aggregate output therefore changes by
 
-\\[ 1.20\times0.90-1=0.08. \\]
+$$ 1.20\times0.90-1=0.08. $$
 
 Output increases by 8%, not 10%.
 
@@ -280,7 +259,7 @@ This establishes the distinction between productivity, aggregate output, and bro
 
 Initially, 200 workers each produce 10 units of output. Following the introduction of cheaper AI, output per worker increases to 13 units, while employment falls to 160 workers.
 
-Assume hours per worker remain unchanged. All values are hypothetical.
+Assume hours per worker remain unchanged.
 
 Ask students to:
 
@@ -293,11 +272,11 @@ Ask students to:
 
 **Part 1: Accounting**
 
-\\[ Y_0=200\times10=2,000 \\]
+$$ Y_0=200\times10=2,000 $$
 
-\\[ Y_1=160\times13=2,080 \\]
+$$ Y_1=160\times13=2,080 $$
 
-\\[ \frac{Y_1}{Y_0}=1.30\times0.80=1.04 \\]
+$$ \frac{Y_1}{Y_0}=1.30\times0.80=1.04 $$
 
 Output has increased by 4%, while employment has fallen by 20%.
 
@@ -311,7 +290,7 @@ The employment link requires evidence on displaced workers, demand expansion, an
 
 **Part 3: Counterfactual**
 
-\\[ 2,080-2,200=-120. \\]
+$$ 2,080-2,200=-120. $$
 
 Relative to the stipulated counterfactual, the effect is approximately −5.5%.
 
@@ -341,13 +320,7 @@ The deck contains a separate break frame. No group preparation or additional exe
 
 ### **A. BKA: A research agenda, not a technological forecast — 10 minutes**
 
-Brynjolfsson, Korinek, and Agrawal identify research challenges concerning economic growth, innovation, income distribution, decision-making power, geoeconomics, and human welfare, among others.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.nber.org\&sz=32)
-
-nber.org
-
-
+Brynjolfsson, Korinek, and Agrawal identify research challenges concerning economic growth, innovation, income distribution, decision-making power, geoeconomics, and human welfare, among others.
 
 I would bring their reading into the lecture by asking how those challenges change when viewed from Asia's development experience.
 
@@ -375,13 +348,7 @@ The distinction between technological capabilities and the market structure of A
 
 Return to the actual development experience of Viet Nam.
 
-The World Bank's analysis of employment and poverty reduction identifies the importance of labour income from manufacturing and services in reducing household poverty between 2010 and 2020.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.worldbank.org\&sz=32)
-
-worldbank.org
-
-
+The World Bank's analysis of employment and poverty reduction identifies the importance of labour income from manufacturing and services in reducing household poverty between 2010 and 2020.
 
 Rather than ask students how Viet Nam should respond to AI, I would first ask them to investigate what made its previous development pathway successful.
 
@@ -505,17 +472,17 @@ Twenty displaced workers find productive employment in a new activity. Each prod
 
 Assume that this employment and output are additional, and that output across the two activities is measured in comparable units.
 
-Ask students to recalculate total employment and aggregate output, compare the result with both the original position and the stipulated economy-wide no-AI counterfactual of 2,200 units, and revise their explanation of the development consequences.
+Ask students first to conjecture how new work might change the conclusion. Then recalculate total employment and aggregate output, compare the result with both the original position and the stipulated economy-wide no-AI counterfactual of 2,200 units, and revise their explanation of the development consequences.
 
 ### **Worked solution and feedback — 3 minutes**
 
 Employment becomes
 
-\\[ L_1=160+20=180. \\]
+$$ L_1=160+20=180. $$
 
 Aggregate output becomes
 
-\\[ Y_1=2,080+20(8)=2,240. \\]
+$$ Y_1=2,080+20\times8=2,240. $$
 
 |                                      | Before AI | After AI: no new activity | After AI: new activity |
 | ------------------------------------ | --------- | ------------------------- | ---------------------- |
@@ -553,7 +520,7 @@ I think the relationship between the two weeks is particularly satisfactory.
 
 Week 01 introduces the identity
 
-\\[ Y=\frac{Y}{L}L. \\]
+$$ Y=\frac{Y}{L}\times L. $$
 
 Students learn that productivity and employment can move in different directions and that the resulting change in output depends on both.
 
@@ -571,33 +538,7 @@ The sequence is thus:
 
 The intellectual progression is a progression in capabilities. We are not just approaching the same substantive question repeatedly from different perspectives.
 
-## **11. Production and Library notes**
 
-I successfully retrieved your renamed Week 02 LaTeX sample and the updated `Presentation-norms-2026.09.md`, dated 27 December, 19:20.
+## Teaching check
 
-I noticed the changes you made to the local LaTeX commands, and the Week 01 source now follows those conventions:
-
-```latex
-\dqBeamerHL{...}
-\dqBeamerSmallSource{...}
-```
-
-The TikZ code likewise uses `dqMuted` and `dqAccent`.
-
-Three points for our production records:
-
-- **Syllabus version:** The syllabus source currently visible in the Library's `drafts/` folder is still the 26 December version, preceding our pedagogical redesign. I therefore used our latest revised syllabus from the preceding interaction for the Week 01 workflow, readings, and assessment details. The teaching date agrees across the versions.
-- **File naming:** Your proposed filenames switch from `PP5562` to `PP5561` beginning in Week 04. I flag this as a possible typographical inconsistency rather than silently correcting your convention.
-- **Compilation:** I checked the structural balance of the Week 01 LaTeX source and incorporated the command names from your working Week 02 sample. I have not compiled it independently. The current Week 02 sample PDF was listed successfully, but a OneDrive retrieval error prevented me from inspecting that rendered version in this interaction.
-
-No Library files have been modified.
-
-Download the final PP5562-W01-Asia-bargain-deck.tex
-
-I would regard Weeks 01 and 02 together as a good production standard for the rest of PP5562. Week 01 establishes the common analytical foundation; Week 02 demonstrates that we can build on it. In both, students finish the session having learnt to work out something they could not necessarily have worked out before coming to class.
-
-
-
-<!--
-   Invisible section // PP5562-2026t27-bck-W01-DQ.md
--->
+Use the revised W01 chain as a recurring framework. In the final exercise ask for a conjecture before calculating, then revise the welfare chain and identify evidence that could overturn it. Retain private reasoning before paired work. No new deliverable.

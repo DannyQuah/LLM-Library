@@ -33,10 +33,10 @@ The live syllabus permits **at most 30 pages**. Preserve the assigned excerpts a
 | WB26 | Printed pp. 55–56 and 58–63 (8 pages) | Distinguish individual use from firm adoption; interpret regional diffusion evidence and reported barriers to adoption. |
 
 - **BLR:** Erik Brynjolfsson, Danielle Li, and Lindsey Raymond (2025), *Generative AI at Work*, QJE 140(2), 889–942. [Published paper](https://doi.org/10.1093/qje/qjae044). Use the final version: 5,172 agents; 15% increase in issues resolved per hour on average. Do not accidentally substitute the earlier NBER working-paper estimate of 14%. The published article identifies a predominantly Philippine setting; the 80% figure is discussed on printed p. 927, outside the assigned bounds, and may be supplied verbally as background rather than adding reading. Most workers serve US customers. The paper's heterogeneity result is particularly relevant to internationally traded services and worker learning.
-- **NI:** Xiao Ni, Yiwei Wang, Tianjun Feng, Lauren Xiaoyan Lu, Yitong Wang, and Congyi Zhou (2026), *Generative AI in Action: Field Experimental Evidence from Alibaba's Customer Service Operations*, [arXiv:2603.29888](https://arxiv.org/abs/2603.29888). The November 2026 revision was consulted. It studies assigned access, voluntary use, speed, ratings, and repeated contacts about the same issue. Top performers are relative to a junior cohort, not necessarily veteran workers. It remains a working paper.
+- **NI:** Xiao Ni, Yiwei Wang, Tianjun Feng, Lauren Xiaoyan Lu, Yitong Wang, and Congyi Zhou (2026), *Generative AI in Action: Field Experimental Evidence from Alibaba's Customer Service Operations*, [arXiv:2603.29888](https://arxiv.org/abs/2603.29888v3). Use arXiv version 3 in the Library. It studies assigned access, voluntary use, speed, ratings, and repeated contacts about the same issue. Top performers are relative to a junior cohort, not necessarily veteran workers. It remains a working paper.
 - **WB26:** World Bank (October 2026), *Riding the AI Wave*, East Asia and Pacific Economic Update, Chapter 2, *AI Adoption, Adaptation, and Advancement in East Asia and Pacific*. [Report page](https://www.worldbank.org/en/publication/east-asia-and-pacific-economic-update). Use the chapter opening and one adoption comparison; the report finds rising regional adoption below advanced-economy levels and stresses complementary skills and infrastructure. Adoption/adaptation rather than frontier invention is central for most regional economies.
 
-**Suggested excerpt production:** BLR printed pp. 889–894 and 915–922 (14 pages) and NI November-version pp. 1, 9–10, 13–14, and 19–21 (8 pages) are candidate selections within the syllabus limits. BLR's introduction provides an overview of rollout and findings; instructor supplies the schematic identification explanation, rather than expanding the reading into the full methods section. For NI, use its design and results text rather than requiring students to decode the full regression tables. 
+**Suggested excerpt production:** BLR printed pp. 889–894 and 915–922 (14 pages) and NI v3 pp. 1, 9–10, 13–14, and 19–21 (8 pages) are candidate selections within the syllabus limits. BLR's introduction provides an overview of rollout and findings; instructor supplies the schematic identification explanation, rather than expanding the reading into the full methods section. For NI, use its design and results text rather than requiring students to decode the full regression tables. 
 For WB26, assign printed pp. 55–56 and 58–63
 (8 pages), from the published October 2026 report
 in the Library. Particular attention should go to
@@ -59,6 +59,8 @@ Home and its trading partner each double productivity in export services. Manufa
 3. What does the before–after comparison fail to establish?
 
 ### 6–11: Worked response
+
+Sample verbal or short Canvas responses only after individual reasoning. Do not display answers until the diagnostic ends.
 
 Both opportunity costs of services halve, so their ordering is unchanged. Home labour hours become 1.5/2 = 0.75 of their original level. The direction of realized employment and welfare still depends on hours per worker and wider adjustment. The observed change is not the no-adoption counterfactual. The diagnostic uses only Weeks 01–03, with no new identification technique required.
 
@@ -121,13 +123,13 @@ Distribute the separate case and the same instructor-supplied reference sheet gi
 
 This is the conceptually oriented candidate agreed in our earlier discussion, not a new final assessment. It should be separated into a student handout and marking sheet when approved. Use the existing candidate rather than the earlier more numerical set, unless we subsequently decide otherwise.
 
-An Asian economy historically relies on garment manufacturing to absorb workers from agriculture and develops an export-services industry. Its partner is initially more productive in both. The opportunity cost of services, in garments forgone, is initially 2 at home versus 1 abroad; after domestic AI adoption, 1/2 at home versus 1 abroad. For this comparison assume labour-only technology, negligible AI-service costs, unchanged garment productivity, and unchanged partner technology. AI quadruples cases per worker at home; demand doubles. Demand also rises partly because competing suppliers elsewhere face disruptions. The government celebrates a new development pathway.
+An Asian economy historically relies on garment manufacturing to absorb workers from agriculture and develops an export-services industry. Its partner is initially more productive in both. The opportunity cost of services, in garments forgone, is initially 2 at home versus 1 abroad; after domestic AI adoption, 1/2 at home versus 1 abroad. For this comparison assume labour-only technology, negligible AI-service costs, unchanged garment productivity, and unchanged partner technology. AI quadruples cases per worker at home; realized output doubles at unchanged quality. Foreign demand also rises partly because competing suppliers elsewhere face disruptions. The government celebrates a new development pathway.
 
 - Q1 (30): Explain the change in comparative advantage, despite the partner's greater initial absolute productivity.
-- Q2 (35): Work out the conditional change in employment at unchanged hours per worker; explain what demand increase would preserve employment and why this matters for labour absorption.
+- Q2 (35): Work out the conditional change in employment at unchanged hours per worker; explain what realized output increase would preserve employment and why this matters for labour absorption.
 - Q3 (35): Evaluate the government's development claim. Separate what the supplied evidence establishes from the causal assumption and the missing evidence on workers and households.
 
-**Answer outline:** Relative cost ranking reverses in the stipulated model. Quadrupled labour productivity and doubled output imply half the original labour requirement; demand must quadruple to preserve it if human labour per unit and other conditions remain as stated. This does not establish actual employment headcount without the hours assumption or worker transitions elsewhere. The foreign demand shift prevents attributing the entire observed expansion to adoption. Compare a credible no-adoption path and investigate productive employment alternatives, earnings, and household welfare. Do not require knowledge of difference-in-differences, weighted sector output, or any Week 04 concept.
+**Answer outline:** Relative cost ranking reverses in the stipulated model. Quadrupled labour productivity and doubled output imply half the original labour requirement; realized output must quadruple to preserve it if human labour per unit and other conditions remain as stated. This does not establish actual employment headcount without the hours assumption or worker transitions elsewhere. The foreign demand shift prevents attributing the entire observed expansion to adoption. Compare a credible no-adoption path and investigate productive employment alternatives, earnings, and household welfare. Do not require knowledge of difference-in-differences, weighted sector output, or any Week 04 concept.
 
 | Marking allocation | Tools | Evidence, assumptions, counterfactual | Interpretation, limitations, clarity | Total |
 |---|---:|---:|---:|---:|
@@ -146,13 +148,13 @@ Collect all assessment materials before students leave. No group task. Feedback 
 
 ### 100–115: NI — A randomized field experiment in China
 
-Use the November 2026 version of the paper. It studies an Alibaba after-sales chat-support assistant that helps agents diagnose issues and propose solutions. Access was randomly assigned at agent level during a four-week intervention (January–February 2024) following a four-week pre-period. The sample contains 5,940 agents with tenure below one year. The authors estimate the effect of being assigned access and separately examine usage induced by assignment. This matters because agents may accept, revise, or ignore suggestions.
+Use version 3 of the paper. It studies an Alibaba after-sales chat-support assistant that helps agents diagnose issues and propose solutions. Access was randomly assigned at agent level during a four-week intervention (January–February 2024) following a four-week pre-period. The sample contains 5,940 agents with tenure below one year. The authors estimate the effect of being assigned access and separately examine usage induced by assignment. This matters because agents may accept, revise, or ignore suggestions.
 
 Teach **intention-to-treat** in words: compare the outcome among those assigned access with the outcome among those assigned no access, irrespective of whether the first group chooses to use the tool. Randomization makes the initial groups comparable in expectation; implementation, spillovers, attrition, and outcome measurement still matter. The actual-use effect is a different estimand. Comparing users with non-users naively reintroduces selection. NI uses assignment as an instrument for use, under additional assumptions. A formal instrumental-variables derivation is not required for this course session.
 
 The paper finds improvements in service speed and subjective quality on average, but no statistically significant average effect on the measure of objective resolution (a customer returning with the same issue within three days). Lower initial performers have larger gains on important outcomes; top performers in this junior sample experience quality deterioration. Do not equate no significant average effect with proof of a zero effect. Do not equate customer satisfaction with a complete objective quality measure, or imply that a three-day retrial captures every relevant quality problem.
 
-If you want one concrete empirical comparison without putting another table of numbers on the slide, point students to the quality discussion on pp. 20–21 of the November paper: its assigned-access effects on customer ratings are positive for the lowest initial quintile and negative for the highest; repeated contacts increase for the highest group. The authors' workflow-disruption interpretation is a mechanism consistent with their evidence, not a universal law of AI. The formal tables remain optional for instructor use.
+If you want one concrete empirical comparison without putting another table of numbers on the slide, point students to the quality discussion on pp. 20–21 of version 3: its assigned-access effects on customer ratings are positive for the lowest initial quintile and negative for the highest; repeated contacts increase for the highest group. The authors' workflow-disruption interpretation is a mechanism consistent with their evidence, not a universal law of AI. The formal tables remain optional for instructor use.
 
 Ask: if a manager measured performance solely through average chat duration, might the manager conclude that the tool succeeded even for workers whose service quality deteriorated? This connects to Week 01's distinction between the objective and an intermediate indicator, and foreshadows Week 08's administration discussion.
 
@@ -196,6 +198,8 @@ predictive AI adoption has been greater among larger,
 younger, and technologically more capable firms.
 This is evidence of uneven diffusion, not by itself
 evidence of what caused that unevenness.
+
+Revisit the W01 causal chain using the added learning-and-diffusion frame. Ask what a public agency could measure to distinguish additional productive adoption from programme uptake: comparable untreated firms, output and service quality, distribution of gains, and cost. An agency rewarded for uptake may overstate success. This anticipates W07–08.
 
 These observations establish the empirical problem
 that Week 05's analytical instruments will help
@@ -246,7 +250,7 @@ Students can now identify the missing no-treatment comparison, explain selection
 
 - Protect the 25-minute assessment window. No new Week 04 tools should be required for the graded assessment.
 - Do not release the confidential assessment candidate or answers with the public teaching deck. Prepare the reference sheet and student handout separately when the assessment is finalized.
-- Use the published BLR article (15%, 5,172), the November 2026 NI version, and the October 2026 WB26 report. Avoid mixing estimates across versions or treating speed as a complete quality measure.
+- Use the published BLR article (15%, 5,172), NI version 3, and the October 2026 WB26 report. Avoid mixing estimates across versions or treating speed as a complete quality measure.
 - No additional written work after class. The ordinary reading and individual preparation allowance applies; Week 05's existing team diagnosis milestone is the next collaborative task.
 - Respond to the anonymous Week 03 check now. Use common assessed errors after marking to improve scaffolding before Week 09. Do not change announced weights or criteria.
 - WB26 excerpt settled: printed pp. 55–56 and 58–63
