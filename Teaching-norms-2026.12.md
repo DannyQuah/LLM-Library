@@ -1,6 +1,6 @@
 ---
 fileName: Teaching-norms-2026.12.md
-Last-edited: 2026.12.28.1830.Mon -- Danny Quah (dq@msm3u-202603.local)
+Last-edited: 2026.12.31.1719.Thu -- Danny Quah (dq@mbpm5-202603.local)
 Type: Notes
 Tags:
   - LLM
@@ -62,6 +62,7 @@ I am an economist, with research and teaching early in my career primarily in ti
 | Boundary | What the analysis cannot establish, and what would overturn its conclusions |
 
 14. Position students as investigators themselves, not only as an audience for the findings
+ a. In discussing reported or published empirical findings, look for opportunities for students to interrogate and critically assess reported research results.
 15. If material is repeated, make sure the analysis advances and the repetition takes the form "recall the analysis...".
 16. Distinguish collective achievement from individual intellectual development. A successful team project does not necessarily signify successful learning by every team member. Design each stage of a collaborative project to advance individual intellectual capabilities, and provide opportunities for every student to demonstrate independent mastery, regardless of the weighting of collective assessments.
  a. If teamwork accounts for more than 40%, put into the course workflow a confidential peer-assessment checkpoint.
