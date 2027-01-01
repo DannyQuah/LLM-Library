@@ -1,6 +1,6 @@
 ---
 fileName: Presentation-norms-2026.09.md
-Last-edited: 2026.12.31.2113.Thu -- Danny Quah (dq@mbpm5-202603.local)
+Last-edited: 2027.01.01.1624.Fri -- Danny Quah (dq@mbpm5-202603.local)
 Type: Notes
 Tags:
   - LLM
@@ -30,10 +30,11 @@ You already have a sense of my voice from my other writings that you have read o
 7. When necessary, you can of course generate graphics, whether as image files through `\includegraphics` or through `tikz` instructions.  You can assume my preamble and package directives include `\usepackage{tikz}` and `\usetikzlibrary{arrows.meta, shapes.geometric, positioning, calc, shadows.blur}`.  Feel free to use yet other packages and libraries as convenient in the latex input fragments, but just let me know so I can adjust my preamble.
 8. To emphasise phrases or words, I prefer slant over italics.  Therefore, when a choice is possible, use \textsl rather than \textit, \slshape over \itshape, and so on.
 9. I prefer not to use \vfill before the closing statement on a frame. This leaves too much whitespace in the middle of the frame and presses the closing statement too close to the bottom edge.  Use instead \bigskip or measured \vspace*; it's OK to have more white space after the last closing statement.
-10. I prefer opening and closing statements in a frame not to be centred but left-justified.  When possible they can be in the same typeface size as most of the text in the frame, and I prefer they are not made bold.  If the need for emphasis is strong, use \textsl.
-11. In mathematical typography, avoid notation that can readily be misread as function evaluation or that visually separates expressions that belong together. Where appropriate, place parenthesized factors first in multiplication, e.g., \((a-r)w\) rather than \(w(a-r)\). Use explicit multiplication signs in numerical calculations, e.g., \(20\times 8\) rather than \(20(8)\).
-12. Avoid lengthy underbraces that disrupt the visual continuity of an expression; define the relevant quantities in accompanying prose instead.
-13. Choose notation sensitive to established disciplinary usage, e.g., in economics avoid using \(p\) for productivity where it might be understood as price.
+10. Always make sure blank lines surround (i.e., before and after)`\bigskip`, `\medskip`, `\smallskip`, or similar.  The blank lines determine whether the skips are in horizontal mode (inside a paragraph) or vertical mode (between paragraphs). Behaviour differs.  Without the blank lines, latex keeps inside the same paragraph and only inserts a vertical gap when the line ends.  This is usually not what is intended.
+11. I prefer opening and closing statements in a frame not to be centred but left-justified.  When possible they can be in the same typeface size as most of the text in the frame, and I prefer they are not made bold.  If the need for emphasis is strong, use \textsl.
+12. In mathematical typography, avoid notation that can readily be misread as function evaluation or that visually separates expressions that belong together. Where appropriate, place parenthesized factors first in multiplication, e.g., \((a-r)w\) rather than \(w(a-r)\). Use explicit multiplication signs in numerical calculations, e.g., \(20\times 8\) rather than \(20(8)\).
+13. Avoid lengthy underbraces that disrupt the visual continuity of an expression; define the relevant quantities in accompanying prose instead.
+14. Choose notation sensitive to established disciplinary usage, e.g., in economics avoid using \(p\) for productivity where it might be understood as price.
 
 
 **My presentation-deck style**  
