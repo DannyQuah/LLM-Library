@@ -6,9 +6,13 @@
 \begin{frame}[plain]\titlepage\end{frame}
 \begin{frame}{What we want to be able to work out today}
 Who captures the economic surplus from AI adoption?
+
 \bigskip
+
 Trace payments, value added, and incidence; compare access and usage fees, pass-through, entry, and outside options.
+
 \medskip
+
 \textsl{Boundary:} Concentration does not establish rents; accounting does not establish welfare.
 \end{frame}
 %*********************************************************************%
@@ -25,36 +29,157 @@ Output stays 60. Private expenditure may change even without more output. Who re
 % 15--65
 \begin{frame}{The question beyond adoption}
 AI saves a firm USD 10 per case in human costs. It pays a foreign provider USD 4 per case. Who gains?
-\bigskip Does a reduction in unit cost establish a reduction in price?
+
+\bigskip
+
+Does a reduction in unit cost establish a reduction in price?
 \end{frame}
 \begin{frame}{Tool: A priced imported input}
-At fixed output, a gross saving $s$ and foreign fee $f$ leave a private unit cost saving $s-f$.\medskip This is not yet a measure of social welfare: displaced earnings, foreign payments, consumer prices, and other resource costs matter.
+At fixed output, a gross saving $s$ and foreign fee $f$ leave a private unit cost saving $s-f$.
+
+\medskip
+
+This is not yet a measure of social welfare: displaced earnings, foreign payments, consumer prices, and other resource costs matter.
 \end{frame}
 \begin{frame}{Worked example: Keep the accounts separate}
-\begin{center}\begin{tabular}{lrr}USD per case&Before&After\\\hline Sales&30&30\\ Imported AI&0&4\\ Domestic wage bill&20&10\\ Domestic surplus&10&16\\ Domestic value added&30&26\end{tabular}\end{center} No other inputs or taxes; firm domestically owned. What gains and losses are visible?
+\begin{center}\begin{tabular}{lrr}USD per case&Before&After\\\hline Sales&30&30\\ Imported AI&0&4\\ Domestic wage bill&20&10\\ Domestic surplus&10&16\\ Domestic value added&30&26\end{tabular}\end{center}
+
+No other inputs or taxes; firm domestically owned. What gains and losses are visible?
 \end{frame}
 \begin{frame}{Feedback: A profitable adoption, lower value added}
 At unchanged sales and output, domestic surplus rises 6, wage bill falls 10, foreign payment rises 4, domestic value added falls 4.
-\bigskip This does not establish that displaced workers have no alternative earnings or that welfare falls.
+
+\bigskip
+
+This does not establish that displaced workers have no alternative earnings or that welfare falls.
 \end{frame}
 \begin{frame}{Pass-through: Who receives the cost saving?}
-If the price falls by USD 3, sales become 27 and domestic surplus 13. Consumers save 3 on each unchanged purchase. Domestic value added at current transaction prices becomes 23.\medskip Consumer surplus and real output are not the same as nominal value added.
+If the price falls by USD 3, sales become 27 and domestic surplus 13. Consumers save 3 on each unchanged purchase. Domestic value added at current transaction prices becomes 23.
+
+\medskip
+
+Consumer surplus and real output are not the same as nominal value added.
 \end{frame}
+
+%---------------------------------------------------------------------%
+\begin{frame}{Domestic production and domestic income}
+
+\[
+ \text{Value added}=\text{sales}-\text{intermediate inputs}.
+\]
+
+GDP counts domestic production irrespective of ownership. GNI adds net primary income from abroad.
+
+If the adopting firm is foreign-owned and remits its surplus, domestic value added still equals 26 per case, but the surplus is not resident income.
+
+\medskip
+
+Imports are not necessarily rents; nominal value added is not real welfare.
+
+\end{frame}
+
 \begin{frame}{Two fees, two margins}
 Let usage fee $f$ and fixed access fee $F$. At quantity $Q$, adoption saving is $(s-f)Q-F$.\[F<(s-f)Q.\] A small firm can face the same usage fee and still be excluded by the access fee.
 \end{frame}
+
+%---------------------------------------------------------------------%
+\begin{frame}{The access threshold}
+
+For positive saving per case, $s>f$,
+\[
+ Q>\frac{F}{s-f}.
+\]
+
+At $s=10$, $f=4$, $F=600$, the break-even volume is 100 cases.
+
+\medskip
+
+Below that volume, the access fee makes adoption unprofitable. At exactly 100, the firm is indifferent.
+
+Which fee matters more to small users?
+
+\end{frame}
+
 \begin{frame}{Worked example: Entry and scale}
 Saving 10; usage fee 4; fixed fee 600. At 200 cases net saving 600. At 50 cases net saving $-300$.
-\bigskip A single cap on usage fees may leave fixed fees unconstrained.
+
+\bigskip
+
+A single cap on usage fees may leave fixed fees unconstrained.
 \end{frame}
 \begin{frame}{ASM: Pricing and downstream welfare}
 In the open-economy model, imported AI fees leave the domestic economy. Usage charges affect marginal costs; access charges can reduce entry and variety. Displaced workers can face both lower earnings and weaker consumer gains.
-\medskip Which assumptions make the double harm possible?
+
+\medskip
+
+Which assumptions make the double harm possible?
 \dqBeamerSmallSource{ASM, NBER WP 34444 (2025), abstract, pp. 1--4, 16--18.}
 \end{frame}
+
+%---------------------------------------------------------------------%
+\begin{frame}{Double harm: why higher AI prices need not restore jobs}
+
+Start from a firm that has reorganized production around AI.
+
+\begin{enumerate}
+\item Initial adoption displaces some labour; alternative employment may pay less.
+\item Supplier increases usage fee, but adoption remains profitable.
+\item Old tasks do not return. Higher marginal costs can raise consumer prices and restrict output.
+\end{enumerate}
+
+Real earnings may fall again, conditional on the model's adjustment mechanisms.
+
+\dqBeamerSmallSource{ASM, pp. 2--4, 16--18.}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+\begin{frame}{Work through a discrete decision}
+
+Use the same example: saving 10, usage fee 4, access fee 600, volume 200.
+
+Raise usage fee to 6:
+\[
+ (10-6)\times 200-600=200.
+\]
+
+Adoption still saves money. Labour per case is unchanged, but the firm pays 400 more abroad.
+
+\medskip
+
+Would the old tasks return? What determines the effect on real wages?
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+\begin{frame}{Regulate one fee, recover through the other?}
+
+For 200 cases, compare two offers:
+
+\begin{center}
+\begin{tabular}{lrr}
+ & Original & After usage cap\\
+\hline
+Usage fee & 4 & 3\\
+Access fee & 600 & 800\\
+Total fee & 1,400 & 1,400
+\end{tabular}
+\end{center}
+
+At 50 cases, total charges rise from 800 to 950.
+
+\medskip
+
+Same total payment for one firm, different entry conditions for others. A cap alone does not identify the equilibrium response.
+
+\end{frame}
+
 \begin{frame}{Outside options and switching costs}
 An alternative provider offers a lower fee. Switching may require reformatting data, retraining staff, and recertification.
-\bigskip Compare total cost over the contract period, not the headline price.
+
+\bigskip
+
+Compare total cost over the contract period, not the headline price.
 \end{frame}
 \begin{frame}{Worked comparison: Switching}
 Current fee 7; alternative 4; 1,000 cases; one-off switching cost 2,000.\[ (7-4)\times1,000-2,000=1,000.\] At 500 cases the saving is negative. The outside option depends on volume and time horizon.
@@ -63,14 +188,16 @@ Current fee 7; alternative 4; 1,000 cases; one-off switching cost 2,000.\[ (7-4)
 \dqDevelopmentChain[3]
   {Competition, procurement, interoperability}
   {Prices, wages, domestic income}
+
 \medskip
+
 The state can alter bargaining and entry conditions, but may also create incumbent advantages.
 \end{frame}
 %*********************************************************************%
 \section{THREE \quad Work it out independently}
 % 65--90
 \begin{frame}{New case: Imported inspection AI}
-A domestic firm sells 100 cases at USD 40. Initial domestic wages 25/case; no other inputs. AI saves 12 in wages. Provider offers usage fee 5 and annual access fee 400. All payments abroad; quantity and quality fixed. \begin{enumerate}
+A domestic firm sells 100 cases per year at USD 40. Initial domestic wages 25/case; no other inputs. AI saves 12 in wages. Provider offers usage fee 5 and annual access fee 400. All payments abroad; quantity and quality fixed. \begin{enumerate}
 \item Does adoption raise firm surplus?
 \item What happens to domestic value added and wages?
 \item If price falls by 2, who receives the saving?
@@ -87,22 +214,51 @@ Private saving: $(12-5)\times100-400=300$. Wage bill falls 1,200; foreign fees 9
 % 100--135
 \begin{frame}{WB: Access to compute}
 Compute access depends on infrastructure, scale, and financing. The availability of a model does not imply equal effective access.
-\bigskip What would distinguish a high resource cost from a high markup?
+
+\bigskip
+
+What would distinguish a high resource cost from a high markup?
 \dqBeamerSmallSource{WB (2025), printed pp. 44--48.}
 \end{frame}
 \begin{frame}{WB26: Adaptation and ownership}
 The report describes local-language adaptation and foreign ownership of some locally developed solutions. It emphasizes that domestic capability need not extend to every stage of the AI value chain.
-\bigskip Local use, local production, and local ownership are distinct.
+
+\bigskip
+
+Local use, local production, and local ownership are distinct.
 \dqBeamerSmallSource{WB26, printed pp. 80--83, especially pp. 82--83.}
 \end{frame}
 \begin{frame}{Actual procurement: Thailand}
 WB26 describes procurement reforms intended to expand startup and innovative-supplier participation. Compare with a single long-term integrated supplier contract.
-\medskip What should government observe before concluding that wider participation improves public value?
+
+\medskip
+
+What should government observe before concluding that wider participation improves public value?
 \dqBeamerSmallSource{WB26, p. 83; policy description, not an impact estimate.}
 \end{frame}
+
+%---------------------------------------------------------------------%
+\begin{frame}{Procurement as a market-design decision}
+
+Consider an integrated contract versus separable, interoperable contracts.
+
+\begin{itemize}
+\item Integration: compatibility, one accountable supplier, possible lock-in.
+\item Separation: entry and substitution, possible coordination costs.
+\end{itemize}
+
+Measure quality-adjusted lifecycle cost, bidder participation, delivery, and credible switching, not just the initial fee.
+
+\dqBeamerSmallSource{WB26, p.~83; comparison is illustrative, not a description of Thai contract terms.}
+
+\end{frame}
+
 \begin{frame}{Boundary: Evidence of rents}
 Concentration can reflect scale or superior quality as well as entry barriers. Prices can include real resource costs.
-\bigskip Need comparable quality-adjusted prices, costs, contract terms, entry, and switching evidence.
+
+\bigskip
+
+Need comparable quality-adjusted prices, costs, contract terms, entry, and switching evidence.
 \end{frame}
 %*********************************************************************%
 \section{FIVE \quad Apply, compare, revise}
@@ -123,7 +279,10 @@ In the inspection example the provider raises usage fee from 5 to 9, fixed fee u
 \end{frame}
 \begin{frame}{Feedback and closure}
 At fee 9, net saving $(12-9)\times100-400=-100$. Adoption no longer saves money under stated terms. Existing contracts may make exit costly.
-\medskip We can trace incidence, distinguish domestic value added from surplus, and compare outside options.
+
+\medskip
+
+We can trace incidence, distinguish domestic value added from surplus, and compare outside options.
 \end{frame}
 \begin{frame}{Anonymous mid-semester check}
 What can you now apply independently? What remains analytically unclear? Which activities yield most learning relative to effort? What one change would help?

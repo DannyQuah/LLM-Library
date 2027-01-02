@@ -6,9 +6,13 @@
 \begin{frame}[plain]\titlepage\end{frame}
 \begin{frame}{What we want to be able to work out today}
 Can AI change what governments can know and do without weakening their capacity to govern?
+
 \bigskip
+
 Map implementation chains, information asymmetry, evaluation design, human authority, and contestability.
+
 \medskip
+
 \textsl{Boundary:} Better prediction or higher yield need not establish better public outcomes.
 \end{frame}
 %*********************************************************************%
@@ -19,55 +23,120 @@ An agency receives a bonus for number of firms enrolled in an AI scheme. What mi
 \end{frame}
 \begin{frame}{Feedback}
 It may target easy-to-enrol firms rather than those with additional gains. Distinguish the public objective, agency metric, and causal comparison.
-\medskip How can AI change the agency's information without changing its incentives?
+
+\medskip
+
+How can AI change the agency's information without changing its incentives?
 \end{frame}
 %*********************************************************************%
 \section{TWO \quad Implementation and evidence}
 % 15--65
 \begin{frame}{The state as user, not only regulator}
 An AI system forecasts where services are needed. Someone must verify records, allocate staff, deliver services, resolve errors, and evaluate outcomes.
-\bigskip Which activity is actually improved?
+
+\bigskip
+
+Which activity is actually improved?
 \end{frame}
 \begin{frame}{Tool: An implementation chain}
-\begin{center}\begin{tikzpicture}[scale=.83,transform shape]\node[draw,rounded corners,align=center] (d) at (0,0) {Data\\and model};\node[draw,rounded corners,align=center] (a) at (3,0) {Agency\\decision};\node[draw,rounded corners,align=center] (f) at (6,0) {Frontline\\delivery};\node[draw,rounded corners,align=center] (h) at (9,0) {Household\\outcome};\draw[->,thick] (d)--(a);\draw[->,thick] (a)--(f);\draw[->,thick] (f)--(h);\end{tikzpicture}\end{center} At each arrow: information, authority, incentive, capacity, and error correction.
+\begin{center}\begin{tikzpicture}[scale=.83,transform shape]\node[draw,rounded corners,align=center] (d) at (0,0) {Data\\
+ and model};\node[draw,rounded corners,align=center] (a) at (3,0) {Agency\\
+ decision};\node[draw,rounded corners,align=center] (f) at (6,0) {Frontline\\
+ delivery};\node[draw,rounded corners,align=center] (h) at (9,0) {Household\\
+ outcome};\draw[->,thick] (d)--(a);\draw[->,thick] (a)--(f);\draw[->,thick] (f)--(h);\end{tikzpicture}\end{center}
+
+At each arrow: information, authority, incentive, capacity, and error correction.
 \end{frame}
 \begin{frame}{WB: Data as an organizational complement}
 Usable records require quality, access arrangements, interoperability, and governance. More data do not automatically improve administrative decisions.
-\bigskip Who can correct a mistaken record?
+
+\bigskip
+
+Who can correct a mistaken record?
 \dqBeamerSmallSource{WB (2025), pp. 57--68.}
 \end{frame}
 \begin{frame}{H: Governance and objectives}
 He connects China's digital infrastructure with industrial and social governance objectives. Better information can support public services or expand administrative control.
-\bigskip Whose objective is being optimized, and what limits its use?
+
+\bigskip
+
+Whose objective is being optimized, and what limits its use?
 \dqBeamerSmallSource{H, pp. 958--962.}
 \end{frame}
-\begin{frame}{PUNE: An actual public health intervention}
-Four TB units in Pune district. AI-guided microplans prioritize areas using notification data. Frontline teams screen and refer; the system does not diagnose patients.
-\medskip Compare an earlier routine campaign in the same units.
-\dqBeamerSmallSource{PUNE (2026), medRxiv preprint, doi:10.64898/2026.11.11.26367599.}
+
+%---------------------------------------------------------------------%
+\begin{frame}{Information is not implementation capacity}
+
+A district can identify 120 eligible cases needing outreach each week.
+
+It has capacity for 80 visits, 70 eligibility decisions, and 60 completed services.
+\[
+ Q=\min\{120,80,70,60\}=60.
+\]
+
+Better prediction identifies 150 cases. Holding everything else fixed, completions remain 60.
+
+\medskip
+
+Which complement should the agency investigate first?
+
 \end{frame}
-\begin{frame}{PUNE: Work with the denominator}
-\begin{center}\begin{tabular}{lrr}&AI-guided&Earlier routine\\\hline Screened&66,095&177,322\\Confirmed pulmonary TB&10&9\\All forms detected&15&32\end{tabular}\end{center} Is the first campaign more effective? Conjecture before calculating.
-\dqBeamerSmallSource{PUNE, abstract and Results.}
+
+%---------------------------------------------------------------------%
+\begin{frame}{A better indicator may induce worse behaviour}
+
+An office has 60 units of staff time.
+
+Easy cases require one unit of staff time; difficult cases require two. An office is rewarded for the number completed.
+
+\medskip
+
+Which cases will it prioritize? Does rewarding completions align incentives with serving eligible households in greatest need?
+
+\medskip
+
+Recall W07: objectives, observable indicators, and principal--agent problems.
+
 \end{frame}
-\begin{frame}{Feedback: Yield and totals answer different questions}
-Confirmed yield per 10,000 screened: about 1.51 versus 0.51. Number needed to screen: about 6,610 versus 19,702.\medskip More confirmed cases per person screened; 10 versus 9 confirmed in total. All-forms counts 15 versus 32. Not the same measure.
+
+%---------------------------------------------------------------------%
+\begin{frame}{A worked evaluation: separate the links}
+
+A new scheduling tool identifies 100 eligible households rather than 80. Completed services rise from 50 to 60.
+
+A comparable untreated office goes from 50 to 58.
+\[
+ (60-50)-(58-50)=2.
+\]
+
+Under parallel untreated changes in levels, two additional completions are attributable to the intervention.
+
+\medskip
+
+If staffing also changed, what does the comparison identify?
+
 \end{frame}
-\begin{frame}{PUNE: What makes the comparison difficult?}
-Earlier routine campaign: Dec 2024--Jan 2025. AI campaign: Apr--May 2026. Earlier campaign had mobile X-ray; screening and testing differ.
-\bigskip Which missing comparison would establish the effect of targeting itself?
-\dqBeamerSmallSource{PUNE, Methods and Results; nonrandomized comparison.}
+
+%---------------------------------------------------------------------%
+\begin{frame}{How does an excluded household become visible?}
+
+A model uses administrative records to estimate need. Households without records are not scored.
+
+A human officer can override the model, but only if someone notices the omission.
+
+\medskip
+
+Provide a route into the system, a correction mechanism, and an independent check of omitted cases. An override alone is not an access channel.
+
 \end{frame}
-\begin{frame}{Cost and uncertainty}
-Reported cost per confirmed case 66\% lower, calculated from programme unit screening costs. Confirmed yield rate ratio 2.98 (95\% CI 1.09--8.29).
-\medskip What costs, detection coverage, and uncertainty matter for scaling?
-\dqBeamerSmallSource{PUNE, abstract and outcomes.}
-\end{frame}
+
 \begin{frame}{The state in the causal chain}
 \dqDevelopmentChain[3]
   {Data and frontline implementation}
   {Access, quality, accountability}
+
 \medskip
+
 An accurate score has public value only through decisions, delivery, and outcomes.
 \end{frame}
 %*********************************************************************%
@@ -89,21 +158,107 @@ A: 20\% yield, 80 completions. B: 15\%, 120. Higher yield does not imply higher 
 %*********************************************************************%
 \section{FOUR \quad Accountable implementation}
 % 100--135
+\begin{frame}{PUNE: An actual public health intervention}
+Four TB units in Pune district. AI-guided microplans prioritize areas using notification data. Frontline teams screen and refer; the system does not diagnose patients.
+
+\medskip
+
+Compare an earlier routine campaign in the same units.
+\dqBeamerSmallSource{PUNE (2026), medRxiv preprint, doi:10.64898/2026.11.11.26367599.}
+\end{frame}
+\begin{frame}{PUNE: Work with the denominator}
+\begin{center}\begin{tabular}{lrr}&AI-guided&Earlier routine\\\hline Screened&66,095&177,322\\Confirmed pulmonary TB&10&9\\All forms detected&15&32\end{tabular}\end{center}
+
+Is the first campaign more effective? Conjecture before calculating.
+\dqBeamerSmallSource{PUNE, abstract and Results.}
+\end{frame}
+\begin{frame}{Feedback: Yield and totals answer different questions}
+Confirmed yield per 10,000 screened: about 1.51 versus 0.51. Number needed to screen: about 6,610 versus 19,702.
+
+\medskip
+
+More confirmed cases per person screened; 10 versus 9 confirmed in total. All-forms counts 15 versus 32. Not the same measure.
+\end{frame}
+\begin{frame}{PUNE: What makes the comparison difficult?}
+Earlier routine campaign: Dec 2024--Jan 2025. AI campaign: Apr--May 2026. Earlier campaign had mobile X-ray; screening and testing differ.
+
+\bigskip
+
+Which missing comparison would establish the effect of targeting itself?
+\dqBeamerSmallSource{PUNE, Methods and Results; nonrandomized comparison.}
+\end{frame}
+%---------------------------------------------------------------------%
+\begin{frame}{Cost and uncertainty}
+
+Reported cost per confirmed case: 66\% lower, using the same screening cost per person in both arms.
+
+Confirmed yield ratio: 2.98 (95\% CI 1.09--8.29); omit one AI-arm confirmed case and the interval includes 1.
+
+\medskip
+
+What do we need to know about full costs, missed cases, and comparable measurement?
+
+\dqBeamerSmallSource{PUNE, pp. 4--6; preprint, nonconcurrent comparison.}
+
+\end{frame}
+
+%---------------------------------------------------------------------%
+\begin{frame}{PUNE: The last mile is part of the intervention}
+
+\begin{itemize}
+\item Only 3 of 16 focus groups endorsed the screening target; it was often read as a workload quota.
+\item Navigation failed for 5 of 7 workers in one urban group.
+\item Median plan-access time: 54 seconds across three apps (37 workers fully timed).
+\end{itemize}
+
+The model's recommendation is not the service delivered.
+
+\dqBeamerSmallSource{PUNE, printed p.~5; reported implementation evidence.}
+
+\end{frame}
+
 \begin{frame}{Who decides?}
 The model supplies a priority recommendation. A designated officer decides resource allocation; frontline staff can flag errors.
-\bigskip Human responsibility must be operational, not merely stated.
+
+\bigskip
+
+Human responsibility must be operational, not merely stated.
 \end{frame}
 \begin{frame}{Contestability and information}
 A household omitted from the priority list may have no route to correction. Notification records may reflect prior service access.
-\bigskip Can the system detect people whose needs were previously invisible?
+
+\bigskip
+
+Can the system detect people whose needs were previously invisible?
 \end{frame}
 \begin{frame}{Evaluation design}
 Compare concurrent units with similar equipment, staffing, eligibility, and measurement. If feasible, randomize rollout across units; monitor spillovers.
-\medskip Evaluate total reach, yield, cost, equity, errors, and downstream outcomes.
+
+\medskip
+
+Evaluate total reach, yield, cost, equity, errors, and downstream outcomes.
 \end{frame}
+
+%---------------------------------------------------------------------%
+\begin{frame}{Evaluation should inform a decision}
+
+Before rollout, distinguish:
+\begin{enumerate}
+\item Technical: accuracy of the recommendation.
+\item Operational: time, cost, and fidelity of delivery.
+\item Public: reach, quality, errors, and distribution of outcomes.
+\end{enumerate}
+
+Compare like with like. Specify who sees the results, what is reviewed, and which decision follows.
+
+\end{frame}
+
 \begin{frame}{A stop or revision rule}
 Pre-specify unacceptable missed cases or error disparities, an independent review, a fallback process, and who can suspend the system.
-\bigskip Do not optimize one administrative metric at the expense of the public objective.
+
+\bigskip
+
+Do not optimize one administrative metric at the expense of the public objective.
 \end{frame}
 %*********************************************************************%
 \section{FIVE \quad Apply, compare, revise}
@@ -124,5 +279,8 @@ Suppose the outreach system misses eligible applicants who have no digital recor
 \end{frame}
 \begin{frame}{Feedback and closure}
 Add an alternative access channel, independent audit of omitted cases, human correction, and concurrent comparison.
-\bigskip We can now trace implementation, distinguish indicators from outcomes, and propose accountable evaluation. W09 assesses Weeks 04--08 tools.
+
+\bigskip
+
+We can now trace implementation, distinguish indicators from outcomes, and propose accountable evaluation. W09 assesses Weeks 04--08 tools.
 \end{frame}
